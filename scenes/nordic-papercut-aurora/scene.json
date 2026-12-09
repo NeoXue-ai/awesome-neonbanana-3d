@@ -1,0 +1,58 @@
+{
+  "id": "nordic-papercut-aurora",
+  "title": "Aurora Shadowbox",
+  "titleZh": "极光立体剪纸盒",
+  "category": "papercut",
+  "accent": "#34d399",
+  "ambientGlow": "rgba(52, 211, 153, 0.28)",
+  "aspectRatio": "3/4",
+  "maxTilt": 16,
+  "explodeSpread": 78,
+  "perspective": 1250,
+  "author": {
+    "name": "Neo Xue",
+    "github": "NeoXue-ai"
+  },
+  "model": "gemini-nano-banana-3",
+  "sourceType": "nano-banana-3-native",
+  "prompt": "Museum-grade physical backlit paper-cut shadowbox diorama, vertical 3:4 portrait composition with crisp tactile 4-plane depth separation: dark navy textured cardstock silhouette of pine branches and a leaping white paper stag across the lower foreground; behind it sits a layered warm-cream cardstock Nordic A-frame cabin with glowing amber windows perched on a cut-paper snow ridge; behind the ridge rises tiered frost-blue and indigo die-cut paper mountain peaks; deepest backdrop is a luminous emerald-green and violet aurora borealis ribbon glowing across a starry midnight-blue cotton paper sky.",
+  "decompositionNotes": "100% real gemini-nano-banana-3 peel-back clean plates + binary semantic alpha matte: unobstructed warm backlit nordic cabin behind die-cut stag & pine frame and seamless full-bleed backlit aurora paper sky backdrop.",
+  "layers": [
+    {
+      "file": "layer-0.png",
+      "label": "Backlit Aurora Paper Sky",
+      "labelZh": "透光极光星夜纸层",
+      "depth": -115,
+      "scale": 1.16,
+      "opacity": 1,
+      "blendMode": "normal"
+    },
+    {
+      "file": "layer-1.png",
+      "label": "Tiered Indigo Paper Peaks",
+      "labelZh": "叠层靛蓝剪纸雪峰",
+      "depth": -42,
+      "scale": 1.09,
+      "opacity": 1,
+      "blendMode": "normal"
+    },
+    {
+      "file": "layer-2.png",
+      "label": "Warm Backlit Nordic Cabin",
+      "labelZh": "暖光北欧木屋雪坡",
+      "depth": 46,
+      "scale": 1.04,
+      "opacity": 1,
+      "blendMode": "normal"
+    },
+    {
+      "file": "layer-3.png",
+      "label": "Die-Cut Stag & Pine Frame",
+      "labelZh": "前景白鹿松枝剪影",
+      "depth": 122,
+      "scale": 1.01,
+      "opacity": 1,
+      "blendMode": "normal"
+    }
+  ]
+}

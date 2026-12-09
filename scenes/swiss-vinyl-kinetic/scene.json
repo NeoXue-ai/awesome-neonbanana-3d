@@ -1,0 +1,58 @@
+{
+  "id": "swiss-vinyl-kinetic",
+  "title": "Kinetic Vinyl 07",
+  "titleZh": "新瑞士黑胶视觉",
+  "category": "editorial",
+  "accent": "#ef4444",
+  "ambientGlow": "rgba(239, 68, 68, 0.28)",
+  "aspectRatio": "3/4",
+  "maxTilt": 16,
+  "explodeSpread": 78,
+  "perspective": 1250,
+  "author": {
+    "name": "Neo Xue",
+    "github": "NeoXue-ai"
+  },
+  "model": "gemini-nano-banana-3",
+  "sourceType": "nano-banana-3-native",
+  "prompt": "Museum-grade Neo-Swiss exhibition poster art photographed as a tactile 3D physical installation, vertical 3:4 portrait composition with ultra-clean 4-plane depth separation: bold sculptural brushed-chrome 3D numerals \"07\" and a tilted crystal glass prism rod hovering in the lower foreground; suspended center-stage is a glossy jet-black 12-inch vinyl record with a crisp vermilion-red minimalist center label tilted dramatically in studio light; behind the vinyl curves a sculptural matte vermilion-red and warm-ivory architectural folded paper arc; far background is a clean archival warm off-white museum plaster wall with a crisp diagonal sunlight shadow.",
+  "decompositionNotes": "100% real gemini-nano-banana-3 peel-back clean plates + binary semantic alpha matte: unobstructed floating 12-inch vinyl disc behind chrome \"07\" & glass prism and seamless full-bleed archival sunlit gallery wall backdrop.",
+  "layers": [
+    {
+      "file": "layer-0.png",
+      "label": "Archival Sunlit Gallery Wall",
+      "labelZh": "斜阳美术馆纸墙",
+      "depth": -115,
+      "scale": 1.16,
+      "opacity": 1,
+      "blendMode": "normal"
+    },
+    {
+      "file": "layer-1.png",
+      "label": "Vermilion Sculptural Ribbon",
+      "labelZh": "朱红几何雕塑折面",
+      "depth": -42,
+      "scale": 1.09,
+      "opacity": 1,
+      "blendMode": "normal"
+    },
+    {
+      "file": "layer-2.png",
+      "label": "Floating 12-Inch Vinyl Disc",
+      "labelZh": "悬浮漆黑黑胶唱片",
+      "depth": 46,
+      "scale": 1.04,
+      "opacity": 1,
+      "blendMode": "normal"
+    },
+    {
+      "file": "layer-3.png",
+      "label": "Chrome \"07\" & Glass Prism",
+      "labelZh": "镀铬字体与光学棱镜",
+      "depth": 122,
+      "scale": 1.01,
+      "opacity": 1,
+      "blendMode": "normal"
+    }
+  ]
+}

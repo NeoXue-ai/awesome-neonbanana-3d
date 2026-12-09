@@ -30,19 +30,22 @@ function escapeCell(text) {
 function buildShowcaseTable(scenes, lang) {
   const isZh = lang === 'zh';
   const rows = [];
+  const perRow = scenes.length >= 12 ? 4 : 3;
+  const colWidth = perRow === 4 ? '25%' : '33%';
+  const imgWidth = perRow === 4 ? 190 : 240;
 
-  for (let i = 0; i < scenes.length; i += 3) {
-    const chunk = scenes.slice(i, i + 3);
+  for (let i = 0; i < scenes.length; i += perRow) {
+    const chunk = scenes.slice(i, i + perRow);
     const cols = chunk.map((scene) => {
       const title = isZh ? scene.titleZh || scene.title : scene.title;
       const layerWord = isZh ? `${scene.layers.length} 层透明 PNG` : `${scene.layers.length} RGBA layers`;
       const imgPath = `scenes/${scene.id}/preview.png`;
       const baseLive = isZh ? LIVE_URL_ZH : LIVE_URL;
       const deepLink = `${baseLive}?scene=${encodeURIComponent(scene.id)}&explode=1`;
-      return `<td align="center" width="33%"><a href="${deepLink}"><img src="${imgPath}" alt="${escapeCell(title)}" width="240" /></a><br/><b><a href="${deepLink}">${escapeCell(title)}</a></b><br/><code>${scene.category}</code> · <sub>${layerWord}</sub></td>`;
+      return `<td align="center" width="${colWidth}"><a href="${deepLink}"><img src="${imgPath}" alt="${escapeCell(title)}" width="${imgWidth}" /></a><br/><b><a href="${deepLink}">${escapeCell(title)}</a></b><br/><code>${scene.category}</code> · <sub>${layerWord}</sub></td>`;
     });
-    while (cols.length < 3) {
-      cols.push('<td width="33%"></td>');
+    while (cols.length < perRow) {
+      cols.push(`<td width="${colWidth}"></td>`);
     }
     rows.push(`  <tr>\n    ${cols.join('\n    ')}\n  </tr>`);
   }
@@ -100,6 +103,15 @@ function renderReadmeEn(scenes, resources) {
     ? `\n<p align="center">\n  <a href="${LIVE_URL}?scene=kyoto-lantern-bridge&explode=1">\n    <img src="assets/breakdown-workflow.png" alt="Nano Banana 3 1+4 Multi-Layer RGBA Decomposition Workflow" width="780" />\n  </a>\n</p>\n`
     : '';
 
+  const mosaicFile = fs.existsSync(path.join(ROOT, 'assets', 'gallery-20-mosaic.jpg'))
+    ? 'assets/gallery-20-mosaic.jpg'
+    : fs.existsSync(path.join(ROOT, 'assets', 'gallery-20-mosaic.png'))
+      ? 'assets/gallery-20-mosaic.png'
+      : '';
+  const mosaicBlock = mosaicFile
+    ? `\n<p align="center">\n  <a href="${LIVE_URL}">\n    <img src="${mosaicFile}" alt="20 Real Nano Banana 3 Multi-Layer 3D Masterpieces — Awesome NeonBanana 3D" width="780" />\n  </a>\n</p>\n`
+    : '';
+
   return `<div align="center">
 
 <h1>🍌 Awesome NeonBanana 3D</h1>
@@ -143,15 +155,18 @@ Stack those transparent slices along the Z-axis and any static AI image becomes 
 ${breakdownBlock}
 ---
 
-## 🖼️ Interactive 3D Showcase (100% Real \`gemini-nano-banana-3\`)
+## 🖼️ Interactive 3D Showcase (${scenes.length} Real \`gemini-nano-banana-3\` Masterpieces)
 
-> **Every artwork below was generated and peel-back decomposed directly with \`gemini-nano-banana-3\` into 4 pixel-aligned full-canvas RGBA PNG layers** (with complete inpainted backdrops behind occluded subjects!). Click any card to launch it exploded in 3D on **[neonbanana.xyz/nano-banana-3d-layers](${LIVE_URL})**.
-
+> **All ${scenes.length} artworks across 9 creative genres were generated and peel-back decomposed directly with \`gemini-nano-banana-3\` into 4 pixel-aligned full-canvas RGBA PNG layers** (with complete inpainted backdrops behind occluded subjects!). Click any card to launch it exploded in 3D on **[neonbanana.xyz/nano-banana-3d-layers](${LIVE_URL})**.
+${mosaicBlock}
 ${buildShowcaseTable(scenes, 'en')}
 
-### Depth Stack Anatomy
+<details>
+<summary><b>📐 Full Depth Stack Anatomy (${scenes.length} Scenes × 4 Layers)</b></summary>
 
 ${buildLayerRecipeList(scenes, 'en')}
+
+</details>
 
 ---
 
@@ -229,6 +244,15 @@ function renderReadmeZh(scenes, resources) {
     ? `\n<p align="center">\n  <a href="${LIVE_URL_ZH}?scene=kyoto-lantern-bridge&explode=1">\n    <img src="assets/breakdown-workflow.png" alt="NeonBanana / Nano Banana 3 1+4 透明分层拆解流程图" width="780" />\n  </a>\n</p>\n`
     : '';
 
+  const mosaicFileZh = fs.existsSync(path.join(ROOT, 'assets', 'gallery-20-mosaic.jpg'))
+    ? 'assets/gallery-20-mosaic.jpg'
+    : fs.existsSync(path.join(ROOT, 'assets', 'gallery-20-mosaic.png'))
+      ? 'assets/gallery-20-mosaic.png'
+      : '';
+  const mosaicBlockZh = mosaicFileZh
+    ? `\n<p align="center">\n  <a href="${LIVE_URL_ZH}">\n    <img src="${mosaicFileZh}" alt="20 组真机 Nano Banana 3 多层 3D 电影级作品全览" width="780" />\n  </a>\n</p>\n`
+    : '';
+
   return `<div align="center">
 
 <h1>🍌 Awesome NeonBanana 3D</h1>
@@ -272,15 +296,18 @@ ${heroMedia}
 ${breakdownBlockZh}
 ---
 
-## 🖼️ 精选多层 3D 交互画廊（100% 真机 \`gemini-nano-banana-3\` 生成拆层）
+## 🖼️ 精选多层 3D 交互画廊（${scenes.length} 组真机 \`gemini-nano-banana-3\` 电影级作品）
 
-> **以下全部 5 组电影级作品均由真机 \`gemini-nano-banana-3\` 生成并通过「逐层剥离补全 + 语义 Alpha 蒙版」拆解为 4 张全画布对齐透明 PNG**（连人物背后被遮挡的木桥、天台与吧台都完整无损补全！）。点击任意作品卡片直达 **[neonbanana.xyz/zh-TW/nano-banana-3d-layers](${LIVE_URL_ZH})** 实时旋转体验！
-
+> **以下全部 ${scenes.length} 组覆盖 9 大品类的电影级作品均由真机 \`gemini-nano-banana-3\` 生成并通过「逐层剥离补全 + 语义 Alpha 蒙版」拆解为 4 张全画布对齐透明 PNG**（连人物背后被遮挡的木桥、天台、星盘与拱门都完整无损补全！）。点击任意作品卡片直达 **[neonbanana.xyz/zh-TW/nano-banana-3d-layers](${LIVE_URL_ZH})** 实时旋转体验！
+${mosaicBlockZh}
 ${buildShowcaseTable(scenes, 'zh')}
 
-### 分层景深解剖
+<details>
+<summary><b>📐 查看全部 ${scenes.length} 组作品分层景深解剖（80 张透明 PNG）</b></summary>
 
 ${buildLayerRecipeList(scenes, 'zh')}
+
+</details>
 
 ---
 

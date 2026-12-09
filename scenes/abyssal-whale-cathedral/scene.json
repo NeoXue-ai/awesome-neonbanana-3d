@@ -1,0 +1,58 @@
+{
+  "id": "abyssal-whale-cathedral",
+  "title": "Abyssal Whale Cathedral",
+  "titleZh": "深海光鲸穹顶",
+  "category": "scifi",
+  "accent": "#22d3ee",
+  "ambientGlow": "rgba(34, 211, 238, 0.28)",
+  "aspectRatio": "3/4",
+  "maxTilt": 16,
+  "explodeSpread": 78,
+  "perspective": 1250,
+  "author": {
+    "name": "Neo Xue",
+    "github": "NeoXue-ai"
+  },
+  "model": "gemini-nano-banana-3",
+  "sourceType": "nano-banana-3-native",
+  "prompt": "Cinematic underwater sci-fi concept art, vertical 3:4 portrait composition with dramatic 4-plane depth separation: a lone deep-sea diver in a glowing retro brass-and-glass diving suit hovering in the lower-right foreground with rising golden air bubbles; framed by a weathered sunken gothic cathedral stone archway encrusted with glowing turquoise coral along the left and bottom edges; behind the archway a colossal bioluminescent sapphire whale glides diagonally past submerged stone pillars; far behind stretches a deep turquoise-to-indigo ocean abyss pierced by radiant sunlit caustic rays.",
+  "decompositionNotes": "100% real gemini-nano-banana-3 peel-back clean plates + binary semantic alpha matte: unobstructed sunken gothic archway behind deep-sea brass diver and seamless full-bleed abyssal sunbeam trench backdrop.",
+  "layers": [
+    {
+      "file": "layer-0.png",
+      "label": "Abyssal Sunbeam Trench",
+      "labelZh": "深海圣光海渊",
+      "depth": -115,
+      "scale": 1.16,
+      "opacity": 1,
+      "blendMode": "normal"
+    },
+    {
+      "file": "layer-1.png",
+      "label": "Bioluminescent Whale & Pillars",
+      "labelZh": "发光蓝鲸与古柱",
+      "depth": -42,
+      "scale": 1.09,
+      "opacity": 1,
+      "blendMode": "normal"
+    },
+    {
+      "file": "layer-2.png",
+      "label": "Sunken Gothic Archway",
+      "labelZh": "海底哥特石拱门",
+      "depth": 46,
+      "scale": 1.04,
+      "opacity": 1,
+      "blendMode": "normal"
+    },
+    {
+      "file": "layer-3.png",
+      "label": "Deep-Sea Brass Diver",
+      "labelZh": "复古铜盔潜水员",
+      "depth": 122,
+      "scale": 1.01,
+      "opacity": 1,
+      "blendMode": "normal"
+    }
+  ]
+}

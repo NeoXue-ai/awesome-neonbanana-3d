@@ -191,6 +191,7 @@ class AwesomeNanoBananaApp {
 
               <div class="nb-hero-switcher" role="group" aria-label="Featured scenes">
                 ${this.scenes
+                  .slice(0, 6)
                   .map((s, idx) => {
                     const label = this.lang === 'zh' ? s.titleZh || s.title : s.title;
                     return `
@@ -206,6 +207,11 @@ class AwesomeNanoBananaApp {
                     `;
                   })
                   .join('')}
+                ${
+                  this.scenes.length > 6
+                    ? `<a href="#gallery" class="nb-switch-pill" style="--pill-accent:#e5ff00"><span>+${this.scenes.length - 6} ${this.lang === 'zh' ? '全部作品 ↓' : 'more ↓'}</span></a>`
+                    : ''
+                }
               </div>
             </div>
 

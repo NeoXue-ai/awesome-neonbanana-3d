@@ -1,7 +1,239 @@
 {
-  "generatedAt": "2026-12-09T13:08:49.700Z",
-  "count": 5,
+  "generatedAt": "2026-12-09T13:34:13.712Z",
+  "count": 20,
   "scenes": [
+    {
+      "id": "kyoto-lantern-bridge",
+      "title": "Kyoto Lantern River",
+      "titleZh": "千灯古桥夜行",
+      "category": "anime",
+      "accent": "#fbbf24",
+      "ambientGlow": "rgba(251, 191, 36, 0.26)",
+      "aspectRatio": "3/4",
+      "maxTilt": 16,
+      "explodeSpread": 78,
+      "perspective": 1250,
+      "author": {
+        "name": "Neo Xue",
+        "github": "NeoXue-ai"
+      },
+      "model": "gemini-nano-banana-3",
+      "sourceType": "nano-banana-3-native",
+      "prompt": "Masterpiece Makoto Shinkai and Studio Ghibli anime film still, vertical 3:4 portrait composition with strong 4-plane depth separation: young girl in a crimson kimono standing beside a weathered wooden bridge railing overlooking glowing riverside bathhouses, warm floating river lanterns, misty forested mountains, and a starry Milky Way sky filled with golden sky lanterns.",
+      "decompositionNotes": "100% real gemini-nano-banana-3 peel-back clean plates + semantic alpha matte extraction: unobstructed wooden bridge behind the girl and seamless starry mountain valley behind the bathhouses.",
+      "layers": [
+        {
+          "file": "layer-0.png",
+          "label": "Milky Way & Sky Lanterns",
+          "labelZh": "星河天灯远山",
+          "depth": -115,
+          "scale": 1.16,
+          "opacity": 1,
+          "blendMode": "normal"
+        },
+        {
+          "file": "layer-1.png",
+          "label": "Lantern River & Bathhouses",
+          "labelZh": "灯火河岸汤屋",
+          "depth": -42,
+          "scale": 1.09,
+          "opacity": 1,
+          "blendMode": "normal"
+        },
+        {
+          "file": "layer-2.png",
+          "label": "Wooden Bridge Railing",
+          "labelZh": "古木桥栏栈道",
+          "depth": 46,
+          "scale": 1.04,
+          "opacity": 1,
+          "blendMode": "normal"
+        },
+        {
+          "file": "layer-3.png",
+          "label": "Girl in Crimson Kimono",
+          "labelZh": "红衣和服少女",
+          "depth": 122,
+          "scale": 1.01,
+          "opacity": 1,
+          "blendMode": "normal"
+        }
+      ]
+    },
+    {
+      "id": "dunhuang-flying-apsara",
+      "title": "Dunhuang Silk Apsara",
+      "titleZh": "敦煌飞天金箔舞",
+      "category": "fantasy",
+      "accent": "#f59e0b",
+      "ambientGlow": "rgba(245, 158, 11, 0.30)",
+      "aspectRatio": "3/4",
+      "maxTilt": 16,
+      "explodeSpread": 78,
+      "perspective": 1250,
+      "author": {
+        "name": "Neo Xue",
+        "github": "NeoXue-ai"
+      },
+      "model": "gemini-nano-banana-3",
+      "sourceType": "nano-banana-3-native",
+      "prompt": "Museum-grade Neo-Chinese Dunhuang mineral-pigment and antique gold-leaf fantasy painting, vertical 3:4 portrait composition with transcendent 4-plane depth separation: an ethereal Dunhuang celestial apsara dancer floating gracefully in the foreground playing a gilded wooden pipa lute, her flowing mineral-turquoise and vermilion silk ribbons sweeping cleanly across the air; framing the lower corners are ornate carved crimson-and-gold ancient Tang dynasty wooden eaves with drifting golden lotus petals; rising behind in midground are sunlit sandstone Mogao grotto cliffs glowing with warm niche lanterns and swirling painted clouds; deepest backdrop is an opulent lapis-lazuli blue and brushed gold-leaf desert twilight sky with a radiant crescent moon.",
+      "decompositionNotes": "100% real gemini-nano-banana-3 peel-back clean plates + binary semantic alpha matte: unobstructed tang crimson eaves & lotuses behind silk apsara & gilded pipa and seamless full-bleed lapis & gold-leaf moon sky backdrop.",
+      "layers": [
+        {
+          "file": "layer-0.png",
+          "label": "Lapis & Gold-Leaf Moon Sky",
+          "labelZh": "石青金箔新月苍穹",
+          "depth": -115,
+          "scale": 1.16,
+          "opacity": 1,
+          "blendMode": "normal"
+        },
+        {
+          "file": "layer-1.png",
+          "label": "Sunlit Mogao Cliff Grottoes",
+          "labelZh": "夕照莫高石窟云崖",
+          "depth": -42,
+          "scale": 1.09,
+          "opacity": 1,
+          "blendMode": "normal"
+        },
+        {
+          "file": "layer-2.png",
+          "label": "Tang Crimson Eaves & Lotuses",
+          "labelZh": "唐风朱金飞檐莲瓣",
+          "depth": 46,
+          "scale": 1.04,
+          "opacity": 1,
+          "blendMode": "normal"
+        },
+        {
+          "file": "layer-3.png",
+          "label": "Silk Apsara & Gilded Pipa",
+          "labelZh": "飞天仙子与流光琵琶",
+          "depth": 122,
+          "scale": 1.01,
+          "opacity": 1,
+          "blendMode": "normal"
+        }
+      ]
+    },
+    {
+      "id": "obsidian-chronograph-float",
+      "title": "Obsidian Tourbillon",
+      "titleZh": "黑曜悬浮陀飞轮",
+      "category": "product",
+      "accent": "#f59e0b",
+      "ambientGlow": "rgba(245, 158, 11, 0.28)",
+      "aspectRatio": "3/4",
+      "maxTilt": 16,
+      "explodeSpread": 78,
+      "perspective": 1250,
+      "author": {
+        "name": "Neo Xue",
+        "github": "NeoXue-ai"
+      },
+      "model": "gemini-nano-banana-3",
+      "sourceType": "nano-banana-3-native",
+      "prompt": "Ultra-luxury Swiss haute horlogerie commercial photography, vertical 3:4 portrait composition with razor-sharp 4-plane depth separation: floating exploded golden mechanical tourbillon gear ring and sapphire crystal bezel suspended closest to the camera; directly behind it floats a sculptural matte-black titanium skeleton chronograph wristwatch at a dynamic three-quarter angle with champagne-gold rim lighting; beneath and behind sits a chiseled black obsidian architectural monolith pedestal surrounded by crisp levitating water droplets; far backdrop is a moody charcoal velvet studio gradient with warm champagne volumetric light beams.",
+      "decompositionNotes": "100% real gemini-nano-banana-3 peel-back clean plates + binary semantic alpha matte: unobstructed black titanium chronograph behind exploded gold gear ring and seamless full-bleed champagne studio cyclorama backdrop.",
+      "layers": [
+        {
+          "file": "layer-0.png",
+          "label": "Champagne Studio Cyclorama",
+          "labelZh": "香槟金暗调影棚",
+          "depth": -115,
+          "scale": 1.16,
+          "opacity": 1,
+          "blendMode": "normal"
+        },
+        {
+          "file": "layer-1.png",
+          "label": "Obsidian Pedestal & Mist",
+          "labelZh": "黑曜石台与水珠",
+          "depth": -42,
+          "scale": 1.09,
+          "opacity": 1,
+          "blendMode": "normal"
+        },
+        {
+          "file": "layer-2.png",
+          "label": "Black Titanium Chronograph",
+          "labelZh": "黑钛镂空陀飞轮表",
+          "depth": 46,
+          "scale": 1.04,
+          "opacity": 1,
+          "blendMode": "normal"
+        },
+        {
+          "file": "layer-3.png",
+          "label": "Exploded Gold Gear Ring",
+          "labelZh": "悬浮金质齿轮环",
+          "depth": 122,
+          "scale": 1.01,
+          "opacity": 1,
+          "blendMode": "normal"
+        }
+      ]
+    },
+    {
+      "id": "abyssal-whale-cathedral",
+      "title": "Abyssal Whale Cathedral",
+      "titleZh": "深海光鲸穹顶",
+      "category": "scifi",
+      "accent": "#22d3ee",
+      "ambientGlow": "rgba(34, 211, 238, 0.28)",
+      "aspectRatio": "3/4",
+      "maxTilt": 16,
+      "explodeSpread": 78,
+      "perspective": 1250,
+      "author": {
+        "name": "Neo Xue",
+        "github": "NeoXue-ai"
+      },
+      "model": "gemini-nano-banana-3",
+      "sourceType": "nano-banana-3-native",
+      "prompt": "Cinematic underwater sci-fi concept art, vertical 3:4 portrait composition with dramatic 4-plane depth separation: a lone deep-sea diver in a glowing retro brass-and-glass diving suit hovering in the lower-right foreground with rising golden air bubbles; framed by a weathered sunken gothic cathedral stone archway encrusted with glowing turquoise coral along the left and bottom edges; behind the archway a colossal bioluminescent sapphire whale glides diagonally past submerged stone pillars; far behind stretches a deep turquoise-to-indigo ocean abyss pierced by radiant sunlit caustic rays.",
+      "decompositionNotes": "100% real gemini-nano-banana-3 peel-back clean plates + binary semantic alpha matte: unobstructed sunken gothic archway behind deep-sea brass diver and seamless full-bleed abyssal sunbeam trench backdrop.",
+      "layers": [
+        {
+          "file": "layer-0.png",
+          "label": "Abyssal Sunbeam Trench",
+          "labelZh": "深海圣光海渊",
+          "depth": -115,
+          "scale": 1.16,
+          "opacity": 1,
+          "blendMode": "normal"
+        },
+        {
+          "file": "layer-1.png",
+          "label": "Bioluminescent Whale & Pillars",
+          "labelZh": "发光蓝鲸与古柱",
+          "depth": -42,
+          "scale": 1.09,
+          "opacity": 1,
+          "blendMode": "normal"
+        },
+        {
+          "file": "layer-2.png",
+          "label": "Sunken Gothic Archway",
+          "labelZh": "海底哥特石拱门",
+          "depth": 46,
+          "scale": 1.04,
+          "opacity": 1,
+          "blendMode": "normal"
+        },
+        {
+          "file": "layer-3.png",
+          "label": "Deep-Sea Brass Diver",
+          "labelZh": "复古铜盔潜水员",
+          "depth": 122,
+          "scale": 1.01,
+          "opacity": 1,
+          "blendMode": "normal"
+        }
+      ]
+    },
     {
       "id": "cyber-shibuya-samurai",
       "title": "Cyber Shibuya Ronin",
@@ -54,6 +286,296 @@
           "label": "Cyber Ronin & Katana",
           "labelZh": "电光浪人与青色光刃",
           "depth": 124,
+          "scale": 1.01,
+          "opacity": 1,
+          "blendMode": "normal"
+        }
+      ]
+    },
+    {
+      "id": "neon-sneaker-portal",
+      "title": "Hyper-Volt Sneaker",
+      "titleZh": "跃迁荧光概念鞋",
+      "category": "product",
+      "accent": "#a3e635",
+      "ambientGlow": "rgba(163, 230, 53, 0.30)",
+      "aspectRatio": "3/4",
+      "maxTilt": 16,
+      "explodeSpread": 78,
+      "perspective": 1250,
+      "author": {
+        "name": "Neo Xue",
+        "github": "NeoXue-ai"
+      },
+      "model": "gemini-nano-banana-3",
+      "sourceType": "nano-banana-3-native",
+      "prompt": "High-impact futuristic streetwear product campaign photography, vertical 3:4 portrait composition with explosive 4-plane depth separation: floating translucent acid-lime crystal shards and chrome liquid droplets bursting toward the foreground lens; suspended heroically center-stage is an ultra-sculpted matte-white and neon-volt futuristic high-top sneaker leaping at a dynamic diagonal angle with sharp studio rim lighting; behind the sneaker glows a levitating circular acid-lime neon laser portal ring hovering above a glossy wet obsidian floor; far background is an obsidian cyclorama bathed in electric-lime and ultraviolet studio mist.",
+      "decompositionNotes": "100% real gemini-nano-banana-3 peel-back clean plates + binary semantic alpha matte: unobstructed sculpted hyper-volt sneaker behind flying crystal shards & chrome and seamless full-bleed obsidian ultraviolet studio backdrop.",
+      "layers": [
+        {
+          "file": "layer-0.png",
+          "label": "Obsidian Ultraviolet Studio",
+          "labelZh": "暗夜霓雾背景",
+          "depth": -115,
+          "scale": 1.16,
+          "opacity": 1,
+          "blendMode": "normal"
+        },
+        {
+          "file": "layer-1.png",
+          "label": "Acid-Lime Laser Portal & Floor",
+          "labelZh": "荧光激光环与湿地",
+          "depth": -42,
+          "scale": 1.09,
+          "opacity": 1,
+          "blendMode": "normal"
+        },
+        {
+          "file": "layer-2.png",
+          "label": "Sculpted Hyper-Volt Sneaker",
+          "labelZh": "悬浮荧光未来球鞋",
+          "depth": 46,
+          "scale": 1.04,
+          "opacity": 1,
+          "blendMode": "normal"
+        },
+        {
+          "file": "layer-3.png",
+          "label": "Flying Crystal Shards & Chrome",
+          "labelZh": "前景晶碎液态金属",
+          "depth": 122,
+          "scale": 1.01,
+          "opacity": 1,
+          "blendMode": "normal"
+        }
+      ]
+    },
+    {
+      "id": "nordic-papercut-aurora",
+      "title": "Aurora Shadowbox",
+      "titleZh": "极光立体剪纸盒",
+      "category": "papercut",
+      "accent": "#34d399",
+      "ambientGlow": "rgba(52, 211, 153, 0.28)",
+      "aspectRatio": "3/4",
+      "maxTilt": 16,
+      "explodeSpread": 78,
+      "perspective": 1250,
+      "author": {
+        "name": "Neo Xue",
+        "github": "NeoXue-ai"
+      },
+      "model": "gemini-nano-banana-3",
+      "sourceType": "nano-banana-3-native",
+      "prompt": "Museum-grade physical backlit paper-cut shadowbox diorama, vertical 3:4 portrait composition with crisp tactile 4-plane depth separation: dark navy textured cardstock silhouette of pine branches and a leaping white paper stag across the lower foreground; behind it sits a layered warm-cream cardstock Nordic A-frame cabin with glowing amber windows perched on a cut-paper snow ridge; behind the ridge rises tiered frost-blue and indigo die-cut paper mountain peaks; deepest backdrop is a luminous emerald-green and violet aurora borealis ribbon glowing across a starry midnight-blue cotton paper sky.",
+      "decompositionNotes": "100% real gemini-nano-banana-3 peel-back clean plates + binary semantic alpha matte: unobstructed warm backlit nordic cabin behind die-cut stag & pine frame and seamless full-bleed backlit aurora paper sky backdrop.",
+      "layers": [
+        {
+          "file": "layer-0.png",
+          "label": "Backlit Aurora Paper Sky",
+          "labelZh": "透光极光星夜纸层",
+          "depth": -115,
+          "scale": 1.16,
+          "opacity": 1,
+          "blendMode": "normal"
+        },
+        {
+          "file": "layer-1.png",
+          "label": "Tiered Indigo Paper Peaks",
+          "labelZh": "叠层靛蓝剪纸雪峰",
+          "depth": -42,
+          "scale": 1.09,
+          "opacity": 1,
+          "blendMode": "normal"
+        },
+        {
+          "file": "layer-2.png",
+          "label": "Warm Backlit Nordic Cabin",
+          "labelZh": "暖光北欧木屋雪坡",
+          "depth": 46,
+          "scale": 1.04,
+          "opacity": 1,
+          "blendMode": "normal"
+        },
+        {
+          "file": "layer-3.png",
+          "label": "Die-Cut Stag & Pine Frame",
+          "labelZh": "前景白鹿松枝剪影",
+          "depth": 122,
+          "scale": 1.01,
+          "opacity": 1,
+          "blendMode": "normal"
+        }
+      ]
+    },
+    {
+      "id": "orbital-crystal-astronaut",
+      "title": "Orbital Crystal Drift",
+      "titleZh": "晶碎星云宇航员",
+      "category": "scifi",
+      "accent": "#38bdf8",
+      "ambientGlow": "rgba(56, 189, 248, 0.28)",
+      "aspectRatio": "3/4",
+      "maxTilt": 17,
+      "explodeSpread": 82,
+      "perspective": 1250,
+      "author": {
+        "name": "Neo Xue",
+        "github": "NeoXue-ai"
+      },
+      "model": "gemini-nano-banana-3",
+      "sourceType": "nano-banana-3-native",
+      "prompt": "IMAX sci-fi cinema concept art vertical 3:4 portrait with 4-plane depth separation: weightless astronaut with reflective gold helmet visor floating in foreground, sweeping arc of shattered translucent glowing cyan crystal shards and asteroids, ringed turquoise gas giant planet in midground, and swirling emerald-and-gold cosmic nebula.",
+      "decompositionNotes": "100% real gemini-nano-banana-3 4-plane peel-back decomposition separating pure nebula, intact ringed gas giant, crystalline asteroid belt, and floating astronaut.",
+      "layers": [
+        {
+          "file": "layer-0.png",
+          "label": "Emerald & Gold Nebula",
+          "labelZh": "翡翠金星云深空",
+          "depth": -120,
+          "scale": 1.17,
+          "opacity": 1,
+          "blendMode": "normal"
+        },
+        {
+          "file": "layer-1.png",
+          "label": "Ringed Turquoise Planet",
+          "labelZh": "青色巨型光环行星",
+          "depth": -48,
+          "scale": 1.09,
+          "opacity": 1,
+          "blendMode": "normal"
+        },
+        {
+          "file": "layer-2.png",
+          "label": "Crystal Asteroid Ring",
+          "labelZh": "晶碎陨石与悬浮水晶",
+          "depth": 48,
+          "scale": 1.04,
+          "opacity": 1,
+          "blendMode": "normal"
+        },
+        {
+          "file": "layer-3.png",
+          "label": "Gold-Visor Astronaut",
+          "labelZh": "失重金面罩宇航员",
+          "depth": 126,
+          "scale": 1.01,
+          "opacity": 1,
+          "blendMode": "normal"
+        }
+      ]
+    },
+    {
+      "id": "ghibli-sea-train-station",
+      "title": "Shallow Sea Express",
+      "titleZh": "浅海云端列车站",
+      "category": "anime",
+      "accent": "#38bdf8",
+      "ambientGlow": "rgba(56, 189, 248, 0.28)",
+      "aspectRatio": "3/4",
+      "maxTilt": 16,
+      "explodeSpread": 78,
+      "perspective": 1250,
+      "author": {
+        "name": "Neo Xue",
+        "github": "NeoXue-ai"
+      },
+      "model": "gemini-nano-banana-3",
+      "sourceType": "nano-banana-3-native",
+      "prompt": "Nostalgic Studio Ghibli hand-painted anime film still, vertical 3:4 portrait composition with serene 4-plane depth separation: a young traveler wearing a straw hat and carrying a vintage yellow suitcase standing in the lower-left foreground on a mossy stone railway platform; directly behind glides a classic crimson-and-cream coastal passenger train car along submerged iron tracks kicking up sparkling turquoise spray; across the shallow mirror sea stands a rustic wooden station shelter, antique lamp post, and distant tiny island lighthouse; far behind towers an enormous sunlit summer cumulus cloud castle over a pastel apricot-and-cerulean twilight sky.",
+      "decompositionNotes": "100% real gemini-nano-banana-3 peel-back clean plates + binary semantic alpha matte: unobstructed crimson coastal sea train behind traveler on stone platform and seamless full-bleed giant summer cloud sky backdrop.",
+      "layers": [
+        {
+          "file": "layer-0.png",
+          "label": "Giant Summer Cloud Sky",
+          "labelZh": "盛夏积雨云霞天",
+          "depth": -115,
+          "scale": 1.16,
+          "opacity": 1,
+          "blendMode": "normal"
+        },
+        {
+          "file": "layer-1.png",
+          "label": "Sea Shelter & Island Lighthouse",
+          "labelZh": "浅海木亭与远方灯塔",
+          "depth": -42,
+          "scale": 1.09,
+          "opacity": 1,
+          "blendMode": "normal"
+        },
+        {
+          "file": "layer-2.png",
+          "label": "Crimson Coastal Sea Train",
+          "labelZh": "复古红白海上列车",
+          "depth": 46,
+          "scale": 1.04,
+          "opacity": 1,
+          "blendMode": "normal"
+        },
+        {
+          "file": "layer-3.png",
+          "label": "Traveler on Stone Platform",
+          "labelZh": "草帽旅人与石阶月台",
+          "depth": 122,
+          "scale": 1.01,
+          "opacity": 1,
+          "blendMode": "normal"
+        }
+      ]
+    },
+    {
+      "id": "swiss-vinyl-kinetic",
+      "title": "Kinetic Vinyl 07",
+      "titleZh": "新瑞士黑胶视觉",
+      "category": "editorial",
+      "accent": "#ef4444",
+      "ambientGlow": "rgba(239, 68, 68, 0.28)",
+      "aspectRatio": "3/4",
+      "maxTilt": 16,
+      "explodeSpread": 78,
+      "perspective": 1250,
+      "author": {
+        "name": "Neo Xue",
+        "github": "NeoXue-ai"
+      },
+      "model": "gemini-nano-banana-3",
+      "sourceType": "nano-banana-3-native",
+      "prompt": "Museum-grade Neo-Swiss exhibition poster art photographed as a tactile 3D physical installation, vertical 3:4 portrait composition with ultra-clean 4-plane depth separation: bold sculptural brushed-chrome 3D numerals \"07\" and a tilted crystal glass prism rod hovering in the lower foreground; suspended center-stage is a glossy jet-black 12-inch vinyl record with a crisp vermilion-red minimalist center label tilted dramatically in studio light; behind the vinyl curves a sculptural matte vermilion-red and warm-ivory architectural folded paper arc; far background is a clean archival warm off-white museum plaster wall with a crisp diagonal sunlight shadow.",
+      "decompositionNotes": "100% real gemini-nano-banana-3 peel-back clean plates + binary semantic alpha matte: unobstructed floating 12-inch vinyl disc behind chrome \"07\" & glass prism and seamless full-bleed archival sunlit gallery wall backdrop.",
+      "layers": [
+        {
+          "file": "layer-0.png",
+          "label": "Archival Sunlit Gallery Wall",
+          "labelZh": "斜阳美术馆纸墙",
+          "depth": -115,
+          "scale": 1.16,
+          "opacity": 1,
+          "blendMode": "normal"
+        },
+        {
+          "file": "layer-1.png",
+          "label": "Vermilion Sculptural Ribbon",
+          "labelZh": "朱红几何雕塑折面",
+          "depth": -42,
+          "scale": 1.09,
+          "opacity": 1,
+          "blendMode": "normal"
+        },
+        {
+          "file": "layer-2.png",
+          "label": "Floating 12-Inch Vinyl Disc",
+          "labelZh": "悬浮漆黑黑胶唱片",
+          "depth": 46,
+          "scale": 1.04,
+          "opacity": 1,
+          "blendMode": "normal"
+        },
+        {
+          "file": "layer-3.png",
+          "label": "Chrome \"07\" & Glass Prism",
+          "labelZh": "镀铬字体与光学棱镜",
+          "depth": 122,
           "scale": 1.01,
           "opacity": 1,
           "blendMode": "normal"
@@ -119,12 +641,12 @@
       ]
     },
     {
-      "id": "kyoto-lantern-bridge",
-      "title": "Kyoto Lantern River",
-      "titleZh": "千灯古桥夜行",
-      "category": "anime",
-      "accent": "#fbbf24",
-      "ambientGlow": "rgba(251, 191, 36, 0.26)",
+      "id": "tokyo-mecha-hangar",
+      "title": "Unit-09 Mecha Bay",
+      "titleZh": "零九号机甲整备库",
+      "category": "cyberpunk",
+      "accent": "#f43f5e",
+      "ambientGlow": "rgba(244, 63, 94, 0.26)",
       "aspectRatio": "3/4",
       "maxTilt": 16,
       "explodeSpread": 78,
@@ -135,13 +657,13 @@
       },
       "model": "gemini-nano-banana-3",
       "sourceType": "nano-banana-3-native",
-      "prompt": "Masterpiece Makoto Shinkai and Studio Ghibli anime film still, vertical 3:4 portrait composition with strong 4-plane depth separation: young girl in a crimson kimono standing beside a weathered wooden bridge railing overlooking glowing riverside bathhouses, warm floating river lanterns, misty forested mountains, and a starry Milky Way sky filled with golden sky lanterns.",
-      "decompositionNotes": "100% real gemini-nano-banana-3 peel-back clean plates + semantic alpha matte extraction: unobstructed wooden bridge behind the girl and seamless starry mountain valley behind the bathhouses.",
+      "prompt": "Epic anime sci-fi cinema still of a giant mecha hangar, vertical 3:4 portrait composition with monumental 4-plane depth separation: a tiny mechanic in an orange flight suit holding a glowing cyan tablet standing on a foreground metal walkway; framing the lower and side edges are heavy yellow-and-black industrial gantry steel railings and thick hanging hydraulic cables; towering in midground is the colossal weathered ivory-and-crimson head and chest armor of giant battle mecha Unit-09 with glowing emerald visor eyes inside scaffolding; far behind are cavernous concrete hangar walls illuminated by dramatic sunlit skylight dust shafts.",
+      "decompositionNotes": "100% real gemini-nano-banana-3 peel-back clean plates + binary semantic alpha matte: unobstructed yellow steel gantry & cables behind orange-suited mechanic and seamless full-bleed sunlit hangar concrete bay backdrop.",
       "layers": [
         {
           "file": "layer-0.png",
-          "label": "Milky Way & Sky Lanterns",
-          "labelZh": "星河天灯远山",
+          "label": "Sunlit Hangar Concrete Bay",
+          "labelZh": "天光机库巨墙",
           "depth": -115,
           "scale": 1.16,
           "opacity": 1,
@@ -149,8 +671,8 @@
         },
         {
           "file": "layer-1.png",
-          "label": "Lantern River & Bathhouses",
-          "labelZh": "灯火河岸汤屋",
+          "label": "Colossal Unit-09 Mecha",
+          "labelZh": "巨型零九号机甲",
           "depth": -42,
           "scale": 1.09,
           "opacity": 1,
@@ -158,8 +680,8 @@
         },
         {
           "file": "layer-2.png",
-          "label": "Wooden Bridge Railing",
-          "labelZh": "古木桥栏栈道",
+          "label": "Yellow Steel Gantry & Cables",
+          "labelZh": "工业黄黑栈桥线缆",
           "depth": 46,
           "scale": 1.04,
           "opacity": 1,
@@ -167,8 +689,414 @@
         },
         {
           "file": "layer-3.png",
-          "label": "Girl in Crimson Kimono",
-          "labelZh": "红衣和服少女",
+          "label": "Orange-Suited Mechanic",
+          "labelZh": "橙衣机甲整备师",
+          "depth": 122,
+          "scale": 1.01,
+          "opacity": 1,
+          "blendMode": "normal"
+        }
+      ]
+    },
+    {
+      "id": "baroque-perfume-garden",
+      "title": "Velvet Rose Elixir",
+      "titleZh": "丝绒玫瑰高定香水",
+      "category": "product",
+      "accent": "#e11d48",
+      "ambientGlow": "rgba(225, 29, 72, 0.28)",
+      "aspectRatio": "3/4",
+      "maxTilt": 16,
+      "explodeSpread": 78,
+      "perspective": 1250,
+      "author": {
+        "name": "Neo Xue",
+        "github": "NeoXue-ai"
+      },
+      "model": "gemini-nano-banana-3",
+      "sourceType": "nano-banana-3-native",
+      "prompt": "Haute couture Parisian luxury perfume campaign photography, vertical 3:4 portrait composition with sumptuous 4-plane depth separation: crisp floating crimson velvet rose petals and sparkling crystalline water droplets hovering closest to the lens; suspended majestically at center is a faceted emerald-and-gold cut-crystal haute couture perfume bottle filled with glowing amber elixir and topped with a sculpted gold crown cap; behind it stands an ornate dark-marble baroque archway entwined with lush dark-crimson roses illuminated by golden light beams; far backdrop is a moody nocturnal burgundy-and-antique-gold misty conservatory.",
+      "decompositionNotes": "100% real gemini-nano-banana-3 peel-back clean plates + binary semantic alpha matte: unobstructed emerald & gold crystal flacon behind drifting rose petals & dew and seamless full-bleed nocturnal burgundy conservatory backdrop.",
+      "layers": [
+        {
+          "file": "layer-0.png",
+          "label": "Nocturnal Burgundy Conservatory",
+          "labelZh": "暗夜酒红玫瑰温室",
+          "depth": -115,
+          "scale": 1.16,
+          "opacity": 1,
+          "blendMode": "normal"
+        },
+        {
+          "file": "layer-1.png",
+          "label": "Baroque Marble Rose Arch",
+          "labelZh": "巴洛克大理石花拱",
+          "depth": -42,
+          "scale": 1.09,
+          "opacity": 1,
+          "blendMode": "normal"
+        },
+        {
+          "file": "layer-2.png",
+          "label": "Emerald & Gold Crystal Flacon",
+          "labelZh": "祖母绿金冠水晶瓶",
+          "depth": 46,
+          "scale": 1.04,
+          "opacity": 1,
+          "blendMode": "normal"
+        },
+        {
+          "file": "layer-3.png",
+          "label": "Drifting Rose Petals & Dew",
+          "labelZh": "悬浮丝绒花瓣露珠",
+          "depth": 122,
+          "scale": 1.01,
+          "opacity": 1,
+          "blendMode": "normal"
+        }
+      ]
+    },
+    {
+      "id": "origami-koi-waterfall",
+      "title": "Origami Koi Cascade",
+      "titleZh": "折纸锦鲤跃龙门",
+      "category": "papercut",
+      "accent": "#fb7185",
+      "ambientGlow": "rgba(251, 113, 133, 0.28)",
+      "aspectRatio": "3/4",
+      "maxTilt": 16,
+      "explodeSpread": 78,
+      "perspective": 1250,
+      "author": {
+        "name": "Neo Xue",
+        "github": "NeoXue-ai"
+      },
+      "model": "gemini-nano-banana-3",
+      "sourceType": "nano-banana-3-native",
+      "prompt": "Gallery-grade Japanese sculptural origami and layered washi-paper craft artwork, vertical 3:4 portrait composition with dramatic 4-plane depth separation: two vivid vermilion-and-gold geometric folded origami koi fish leaping dynamically upward out of crisp white folded paper spray in the foreground; sweeping behind across the lower and side frame are sculpted tiered ivory-and-gold layered paper waterfall waves; in midground arch delicate paper-cut vermilion autumn maple branches and a miniature red arched bridge; deepest backdrop is a warm backlit cream washi-paper parchment sky featuring a glowing vermilion sun disc and scattered gold leaf flecks.",
+      "decompositionNotes": "100% real gemini-nano-banana-3 peel-back clean plates + binary semantic alpha matte: unobstructed sculpted paper waterfall waves behind leaping origami koi pair and seamless full-bleed backlit washi sun parchment backdrop.",
+      "layers": [
+        {
+          "file": "layer-0.png",
+          "label": "Backlit Washi Sun Parchment",
+          "labelZh": "透光和纸朱日金箔",
+          "depth": -115,
+          "scale": 1.16,
+          "opacity": 1,
+          "blendMode": "normal"
+        },
+        {
+          "file": "layer-1.png",
+          "label": "Paper-Cut Maple & Red Bridge",
+          "labelZh": "剪纸枫枝与朱红拱桥",
+          "depth": -42,
+          "scale": 1.09,
+          "opacity": 1,
+          "blendMode": "normal"
+        },
+        {
+          "file": "layer-2.png",
+          "label": "Sculpted Paper Waterfall Waves",
+          "labelZh": "叠层宣纸飞瀑浪花",
+          "depth": 46,
+          "scale": 1.04,
+          "opacity": 1,
+          "blendMode": "normal"
+        },
+        {
+          "file": "layer-3.png",
+          "label": "Leaping Origami Koi Pair",
+          "labelZh": "几何折纸金红双鲤",
+          "depth": 122,
+          "scale": 1.01,
+          "opacity": 1,
+          "blendMode": "normal"
+        }
+      ]
+    },
+    {
+      "id": "venice-floating-library",
+      "title": "Venice Sky Library",
+      "titleZh": "威尼斯空中书阁",
+      "category": "architecture",
+      "accent": "#fb923c",
+      "ambientGlow": "rgba(251, 146, 60, 0.26)",
+      "aspectRatio": "3/4",
+      "maxTilt": 16,
+      "explodeSpread": 78,
+      "perspective": 1250,
+      "author": {
+        "name": "Neo Xue",
+        "github": "NeoXue-ai"
+      },
+      "model": "gemini-nano-banana-3",
+      "sourceType": "nano-banana-3-native",
+      "prompt": "Breathtaking surreal architectural illustration, vertical 3:4 portrait composition with magical 4-plane depth separation: a sleek glossy vintage crimson-and-gold Venetian gondola prow with a warm glowing brass lantern gliding in the lower-right foreground; just behind it spans an ornate carved ivory marble Venetian balustrade bridge draped in sunlit ivy; rising dramatically in midground is an impossible multi-story Venetian terracotta palace library made of towering open-air arched bookshelves hovering above a mirror canal; far behind glows a warm golden-hour apricot and cerulean Italian sky with luminous cumulus clouds.",
+      "decompositionNotes": "100% real gemini-nano-banana-3 peel-back clean plates + binary semantic alpha matte: unobstructed ivory marble bridge & ivy behind crimson gondola & lantern and seamless full-bleed golden hour italian sky backdrop.",
+      "layers": [
+        {
+          "file": "layer-0.png",
+          "label": "Golden Hour Italian Sky",
+          "labelZh": "暖金威尼斯云空",
+          "depth": -115,
+          "scale": 1.16,
+          "opacity": 1,
+          "blendMode": "normal"
+        },
+        {
+          "file": "layer-1.png",
+          "label": "Impossible Canal Book Palace",
+          "labelZh": "水城拱廊空中书宫",
+          "depth": -42,
+          "scale": 1.09,
+          "opacity": 1,
+          "blendMode": "normal"
+        },
+        {
+          "file": "layer-2.png",
+          "label": "Ivory Marble Bridge & Ivy",
+          "labelZh": "雕花大理石桥栏",
+          "depth": 46,
+          "scale": 1.04,
+          "opacity": 1,
+          "blendMode": "normal"
+        },
+        {
+          "file": "layer-3.png",
+          "label": "Crimson Gondola & Lantern",
+          "labelZh": "红金贡多拉船头灯",
+          "depth": 122,
+          "scale": 1.01,
+          "opacity": 1,
+          "blendMode": "normal"
+        }
+      ]
+    },
+    {
+      "id": "celestial-clockwork-owl",
+      "title": "Clockwork Astral Owl",
+      "titleZh": "星盘齿轮圣枭",
+      "category": "fantasy",
+      "accent": "#eab308",
+      "ambientGlow": "rgba(234, 179, 8, 0.28)",
+      "aspectRatio": "3/4",
+      "maxTilt": 16,
+      "explodeSpread": 78,
+      "perspective": 1250,
+      "author": {
+        "name": "Neo Xue",
+        "github": "NeoXue-ai"
+      },
+      "model": "gemini-nano-banana-3",
+      "sourceType": "nano-banana-3-native",
+      "prompt": "Exquisite steampunk fantasy jewelry illustration, vertical 3:4 portrait composition with crisp 4-plane depth separation: a regal filigree antique-gold mechanical owl with luminous sapphire crystal eyes perched prominently in the foreground on a gilded branch; framing the middle foreground behind the owl are interlocking ornate brass astrolabe rings and engraved zodiac arcs; behind the rings rises a vaulted gothic astronomical observatory dome with floating miniature brass planets and warm candle lanterns; far backdrop is a deep royal-indigo celestial night sky etched with glowing golden constellations and nebula dust.",
+      "decompositionNotes": "100% real gemini-nano-banana-3 peel-back clean plates + binary semantic alpha matte: unobstructed engraved brass astrolabe rings behind filigree sapphire mechanical owl and seamless full-bleed constellation velvet sky backdrop.",
+      "layers": [
+        {
+          "file": "layer-0.png",
+          "label": "Constellation Velvet Sky",
+          "labelZh": "星图丝绒夜空",
+          "depth": -115,
+          "scale": 1.16,
+          "opacity": 1,
+          "blendMode": "normal"
+        },
+        {
+          "file": "layer-1.png",
+          "label": "Gothic Observatory & Orrery",
+          "labelZh": "哥特星象穹顶",
+          "depth": -42,
+          "scale": 1.09,
+          "opacity": 1,
+          "blendMode": "normal"
+        },
+        {
+          "file": "layer-2.png",
+          "label": "Engraved Brass Astrolabe Rings",
+          "labelZh": "雕花黄铜星盘环",
+          "depth": 46,
+          "scale": 1.04,
+          "opacity": 1,
+          "blendMode": "normal"
+        },
+        {
+          "file": "layer-3.png",
+          "label": "Filigree Sapphire Mechanical Owl",
+          "labelZh": "金丝蓝瞳机械猫头鹰",
+          "depth": 122,
+          "scale": 1.01,
+          "opacity": 1,
+          "blendMode": "normal"
+        }
+      ]
+    },
+    {
+      "id": "brutalist-desert-monolith",
+      "title": "Solar Desert Monolith",
+      "titleZh": "荒漠光影巨构",
+      "category": "architecture",
+      "accent": "#f97316",
+      "ambientGlow": "rgba(249, 115, 22, 0.28)",
+      "aspectRatio": "3/4",
+      "maxTilt": 16,
+      "explodeSpread": 78,
+      "perspective": 1250,
+      "author": {
+        "name": "Neo Xue",
+        "github": "NeoXue-ai"
+      },
+      "model": "gemini-nano-banana-3",
+      "sourceType": "nano-banana-3-native",
+      "prompt": "Epic Denis Villeneuve Dune-inspired architectural cinematography, vertical 3:4 portrait composition with monumental 4-plane depth separation: a lone hooded desert traveler in a wind-swept ivory linen cloak standing on a sharp sunlit golden sand crest in the lower foreground; framing the left and top edges rises a colossal cantilevered raw-concrete brutalist portal archway casting crisp geometric shadows; soaring in midground across rolling dunes stands a monumental triangular obsidian-and-sandstone desert monolith sanctuary; far behind burns an intense amber-apricot desert sunset sky with an enormous low golden sun disc and shimmering heat haze.",
+      "decompositionNotes": "100% real gemini-nano-banana-3 peel-back clean plates + binary semantic alpha matte: unobstructed brutalist concrete archway behind ivory-cloaked dune nomad and seamless full-bleed blazing amber solar sky backdrop.",
+      "layers": [
+        {
+          "file": "layer-0.png",
+          "label": "Blazing Amber Solar Sky",
+          "labelZh": "炽金大漠落日穹顶",
+          "depth": -115,
+          "scale": 1.16,
+          "opacity": 1,
+          "blendMode": "normal"
+        },
+        {
+          "file": "layer-1.png",
+          "label": "Triangular Obsidian Monolith",
+          "labelZh": "沙海黑曜三角巨构",
+          "depth": -42,
+          "scale": 1.09,
+          "opacity": 1,
+          "blendMode": "normal"
+        },
+        {
+          "file": "layer-2.png",
+          "label": "Brutalist Concrete Archway",
+          "labelZh": "粗野主义混凝土巨拱",
+          "depth": 46,
+          "scale": 1.04,
+          "opacity": 1,
+          "blendMode": "normal"
+        },
+        {
+          "file": "layer-3.png",
+          "label": "Ivory-Cloaked Dune Nomad",
+          "labelZh": "白袍旅人与沙丘脊线",
+          "depth": 122,
+          "scale": 1.01,
+          "opacity": 1,
+          "blendMode": "normal"
+        }
+      ]
+    },
+    {
+      "id": "mars-glass-greenhouse",
+      "title": "Olympus Glass Dome",
+      "titleZh": "火星玻璃温室穹顶",
+      "category": "scifi",
+      "accent": "#fb7185",
+      "ambientGlow": "rgba(251, 113, 133, 0.26)",
+      "aspectRatio": "3/4",
+      "maxTilt": 16,
+      "explodeSpread": 78,
+      "perspective": 1250,
+      "author": {
+        "name": "Neo Xue",
+        "github": "NeoXue-ai"
+      },
+      "model": "gemini-nano-banana-3",
+      "sourceType": "nano-banana-3-native",
+      "prompt": "Solarpunk sci-fi architectural concept painting, vertical 3:4 portrait composition with luminous 4-plane depth separation: a botanist in a sleek matte-white and terracotta-accented spacesuit inspecting glowing emerald ferns on a foreground steel walkway; framing the top and sides of the viewport are sweeping white hexagonal geodesic glass dome struts with sunlit dew condensation; inside the midground flourishes a multi-tiered botanical sanctuary with lush emerald terraces, cascading waterfalls, and warm LED grow arches; outside the glass stretches a dramatic rust-red Martian canyon panorama under a dusty rose twilight sky with two tiny moons.",
+      "decompositionNotes": "100% real gemini-nano-banana-3 peel-back clean plates + binary semantic alpha matte: unobstructed hexagonal geodesic glass ribs behind mars botanist & emerald ferns and seamless full-bleed martian canyon & twin moons backdrop.",
+      "layers": [
+        {
+          "file": "layer-0.png",
+          "label": "Martian Canyon & Twin Moons",
+          "labelZh": "火星红峡谷与双月",
+          "depth": -115,
+          "scale": 1.16,
+          "opacity": 1,
+          "blendMode": "normal"
+        },
+        {
+          "file": "layer-1.png",
+          "label": "Lush Hydroponic Terraces",
+          "labelZh": "生态绿植瀑布露台",
+          "depth": -42,
+          "scale": 1.09,
+          "opacity": 1,
+          "blendMode": "normal"
+        },
+        {
+          "file": "layer-2.png",
+          "label": "Hexagonal Geodesic Glass Ribs",
+          "labelZh": "六角穹顶钢骨玻璃",
+          "depth": 46,
+          "scale": 1.04,
+          "opacity": 1,
+          "blendMode": "normal"
+        },
+        {
+          "file": "layer-3.png",
+          "label": "Mars Botanist & Emerald Ferns",
+          "labelZh": "火星植物学家与荧光蕨",
+          "depth": 122,
+          "scale": 1.01,
+          "opacity": 1,
+          "blendMode": "normal"
+        }
+      ]
+    },
+    {
+      "id": "miniature-bonsai-terrarium",
+      "title": "Cloud Bonsai Jar",
+      "titleZh": "玻璃瓶云巅盆景",
+      "category": "diorama",
+      "accent": "#f472b6",
+      "ambientGlow": "rgba(244, 114, 182, 0.26)",
+      "aspectRatio": "3/4",
+      "maxTilt": 16,
+      "explodeSpread": 78,
+      "perspective": 1250,
+      "author": {
+        "name": "Neo Xue",
+        "github": "NeoXue-ai"
+      },
+      "model": "gemini-nano-banana-3",
+      "sourceType": "nano-banana-3-native",
+      "prompt": "Exquisite macro miniature diorama photography, vertical 3:4 portrait composition with enchanting 4-plane depth separation: a tiny glowing warm-amber paper lantern figurine resting on a mossy wooden desk corner in the lower-left foreground; framing the entire middle is a hand-blown crystal-clear round glass apothecary terrarium bottle with crisp cork stopper and delicate glass highlights; growing miraculously inside the jar is a miniature ancient twisted pink cherry-blossom bonsai tree cradling a tiny vermilion mountain shrine and sparkling crystal waterfall; far behind melts a dreamy sunlit Japanese woodcraft studio with creamy golden window bokeh.",
+      "decompositionNotes": "100% real gemini-nano-banana-3 peel-back clean plates + binary semantic alpha matte: unobstructed blown glass apothecary shell behind mossy desk & lantern spirit and seamless full-bleed golden studio window bokeh backdrop.",
+      "layers": [
+        {
+          "file": "layer-0.png",
+          "label": "Golden Studio Window Bokeh",
+          "labelZh": "暖阳木作窗景虚化",
+          "depth": -115,
+          "scale": 1.16,
+          "opacity": 1,
+          "blendMode": "normal"
+        },
+        {
+          "file": "layer-1.png",
+          "label": "Blown Glass Apothecary Shell",
+          "labelZh": "手吹水晶玻璃瓶壁",
+          "depth": -42,
+          "scale": 1.09,
+          "opacity": 1,
+          "blendMode": "normal"
+        },
+        {
+          "file": "layer-2.png",
+          "label": "Miniature Sakura Bonsai Shrine",
+          "labelZh": "微缩樱花盆景神社",
+          "depth": 46,
+          "scale": 1.04,
+          "opacity": 1,
+          "blendMode": "normal"
+        },
+        {
+          "file": "layer-3.png",
+          "label": "Mossy Desk & Lantern Spirit",
+          "labelZh": "苔藓木案与小灯灵",
           "depth": 122,
           "scale": 1.01,
           "opacity": 1,
@@ -228,64 +1156,6 @@
           "label": "Calico Cat & Sakura",
           "labelZh": "三花猫与飘落樱枝",
           "depth": 124,
-          "scale": 1.01,
-          "opacity": 1,
-          "blendMode": "normal"
-        }
-      ]
-    },
-    {
-      "id": "orbital-crystal-astronaut",
-      "title": "Orbital Crystal Drift",
-      "titleZh": "晶碎星云宇航员",
-      "category": "scifi",
-      "accent": "#38bdf8",
-      "ambientGlow": "rgba(56, 189, 248, 0.28)",
-      "aspectRatio": "3/4",
-      "maxTilt": 17,
-      "explodeSpread": 82,
-      "perspective": 1250,
-      "author": {
-        "name": "Neo Xue",
-        "github": "NeoXue-ai"
-      },
-      "model": "gemini-nano-banana-3",
-      "sourceType": "nano-banana-3-native",
-      "prompt": "IMAX sci-fi cinema concept art vertical 3:4 portrait with 4-plane depth separation: weightless astronaut with reflective gold helmet visor floating in foreground, sweeping arc of shattered translucent glowing cyan crystal shards and asteroids, ringed turquoise gas giant planet in midground, and swirling emerald-and-gold cosmic nebula.",
-      "decompositionNotes": "100% real gemini-nano-banana-3 4-plane peel-back decomposition separating pure nebula, intact ringed gas giant, crystalline asteroid belt, and floating astronaut.",
-      "layers": [
-        {
-          "file": "layer-0.png",
-          "label": "Emerald & Gold Nebula",
-          "labelZh": "翡翠金星云深空",
-          "depth": -120,
-          "scale": 1.17,
-          "opacity": 1,
-          "blendMode": "normal"
-        },
-        {
-          "file": "layer-1.png",
-          "label": "Ringed Turquoise Planet",
-          "labelZh": "青色巨型光环行星",
-          "depth": -48,
-          "scale": 1.09,
-          "opacity": 1,
-          "blendMode": "normal"
-        },
-        {
-          "file": "layer-2.png",
-          "label": "Crystal Asteroid Ring",
-          "labelZh": "晶碎陨石与悬浮水晶",
-          "depth": 48,
-          "scale": 1.04,
-          "opacity": 1,
-          "blendMode": "normal"
-        },
-        {
-          "file": "layer-3.png",
-          "label": "Gold-Visor Astronaut",
-          "labelZh": "失重金面罩宇航员",
-          "depth": 126,
           "scale": 1.01,
           "opacity": 1,
           "blendMode": "normal"

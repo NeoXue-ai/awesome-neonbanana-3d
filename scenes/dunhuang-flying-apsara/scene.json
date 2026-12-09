@@ -1,0 +1,58 @@
+{
+  "id": "dunhuang-flying-apsara",
+  "title": "Dunhuang Silk Apsara",
+  "titleZh": "敦煌飞天金箔舞",
+  "category": "fantasy",
+  "accent": "#f59e0b",
+  "ambientGlow": "rgba(245, 158, 11, 0.30)",
+  "aspectRatio": "3/4",
+  "maxTilt": 16,
+  "explodeSpread": 78,
+  "perspective": 1250,
+  "author": {
+    "name": "Neo Xue",
+    "github": "NeoXue-ai"
+  },
+  "model": "gemini-nano-banana-3",
+  "sourceType": "nano-banana-3-native",
+  "prompt": "Museum-grade Neo-Chinese Dunhuang mineral-pigment and antique gold-leaf fantasy painting, vertical 3:4 portrait composition with transcendent 4-plane depth separation: an ethereal Dunhuang celestial apsara dancer floating gracefully in the foreground playing a gilded wooden pipa lute, her flowing mineral-turquoise and vermilion silk ribbons sweeping cleanly across the air; framing the lower corners are ornate carved crimson-and-gold ancient Tang dynasty wooden eaves with drifting golden lotus petals; rising behind in midground are sunlit sandstone Mogao grotto cliffs glowing with warm niche lanterns and swirling painted clouds; deepest backdrop is an opulent lapis-lazuli blue and brushed gold-leaf desert twilight sky with a radiant crescent moon.",
+  "decompositionNotes": "100% real gemini-nano-banana-3 peel-back clean plates + binary semantic alpha matte: unobstructed tang crimson eaves & lotuses behind silk apsara & gilded pipa and seamless full-bleed lapis & gold-leaf moon sky backdrop.",
+  "layers": [
+    {
+      "file": "layer-0.png",
+      "label": "Lapis & Gold-Leaf Moon Sky",
+      "labelZh": "石青金箔新月苍穹",
+      "depth": -115,
+      "scale": 1.16,
+      "opacity": 1,
+      "blendMode": "normal"
+    },
+    {
+      "file": "layer-1.png",
+      "label": "Sunlit Mogao Cliff Grottoes",
+      "labelZh": "夕照莫高石窟云崖",
+      "depth": -42,
+      "scale": 1.09,
+      "opacity": 1,
+      "blendMode": "normal"
+    },
+    {
+      "file": "layer-2.png",
+      "label": "Tang Crimson Eaves & Lotuses",
+      "labelZh": "唐风朱金飞檐莲瓣",
+      "depth": 46,
+      "scale": 1.04,
+      "opacity": 1,
+      "blendMode": "normal"
+    },
+    {
+      "file": "layer-3.png",
+      "label": "Silk Apsara & Gilded Pipa",
+      "labelZh": "飞天仙子与流光琵琶",
+      "depth": 122,
+      "scale": 1.01,
+      "opacity": 1,
+      "blendMode": "normal"
+    }
+  ]
+}

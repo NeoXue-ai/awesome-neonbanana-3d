@@ -15,11 +15,41 @@ function main() {
     process.exit(1);
   }
 
+  const CURATED_ORDER = [
+    'kyoto-lantern-bridge',
+    'dunhuang-flying-apsara',
+    'obsidian-chronograph-float',
+    'abyssal-whale-cathedral',
+    'cyber-shibuya-samurai',
+    'neon-sneaker-portal',
+    'nordic-papercut-aurora',
+    'orbital-crystal-astronaut',
+    'ghibli-sea-train-station',
+    'swiss-vinyl-kinetic',
+    'jade-dragon-sanctuary',
+    'tokyo-mecha-hangar',
+    'baroque-perfume-garden',
+    'origami-koi-waterfall',
+    'venice-floating-library',
+    'celestial-clockwork-owl',
+    'brutalist-desert-monolith',
+    'mars-glass-greenhouse',
+    'miniature-bonsai-terrarium',
+    'midnight-sakura-ramen-cat',
+  ];
+
   const slugs = fs
     .readdirSync(SCENES_DIR, { withFileTypes: true })
     .filter((entry) => entry.isDirectory() && !entry.name.startsWith('.'))
     .map((entry) => entry.name)
-    .sort();
+    .sort((a, b) => {
+      const ia = CURATED_ORDER.indexOf(a);
+      const ib = CURATED_ORDER.indexOf(b);
+      if (ia !== -1 && ib !== -1) return ia - ib;
+      if (ia !== -1) return -1;
+      if (ib !== -1) return 1;
+      return a.localeCompare(b);
+    });
 
   if (slugs.length === 0) {
     console.error('Error: No scene folders found in scenes/.');

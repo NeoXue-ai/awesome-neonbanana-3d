@@ -1,0 +1,58 @@
+{
+  "id": "neon-sneaker-portal",
+  "title": "Hyper-Volt Sneaker",
+  "titleZh": "跃迁荧光概念鞋",
+  "category": "product",
+  "accent": "#a3e635",
+  "ambientGlow": "rgba(163, 230, 53, 0.30)",
+  "aspectRatio": "3/4",
+  "maxTilt": 16,
+  "explodeSpread": 78,
+  "perspective": 1250,
+  "author": {
+    "name": "Neo Xue",
+    "github": "NeoXue-ai"
+  },
+  "model": "gemini-nano-banana-3",
+  "sourceType": "nano-banana-3-native",
+  "prompt": "High-impact futuristic streetwear product campaign photography, vertical 3:4 portrait composition with explosive 4-plane depth separation: floating translucent acid-lime crystal shards and chrome liquid droplets bursting toward the foreground lens; suspended heroically center-stage is an ultra-sculpted matte-white and neon-volt futuristic high-top sneaker leaping at a dynamic diagonal angle with sharp studio rim lighting; behind the sneaker glows a levitating circular acid-lime neon laser portal ring hovering above a glossy wet obsidian floor; far background is an obsidian cyclorama bathed in electric-lime and ultraviolet studio mist.",
+  "decompositionNotes": "100% real gemini-nano-banana-3 peel-back clean plates + binary semantic alpha matte: unobstructed sculpted hyper-volt sneaker behind flying crystal shards & chrome and seamless full-bleed obsidian ultraviolet studio backdrop.",
+  "layers": [
+    {
+      "file": "layer-0.png",
+      "label": "Obsidian Ultraviolet Studio",
+      "labelZh": "暗夜霓雾背景",
+      "depth": -115,
+      "scale": 1.16,
+      "opacity": 1,
+      "blendMode": "normal"
+    },
+    {
+      "file": "layer-1.png",
+      "label": "Acid-Lime Laser Portal & Floor",
+      "labelZh": "荧光激光环与湿地",
+      "depth": -42,
+      "scale": 1.09,
+      "opacity": 1,
+      "blendMode": "normal"
+    },
+    {
+      "file": "layer-2.png",
+      "label": "Sculpted Hyper-Volt Sneaker",
+      "labelZh": "悬浮荧光未来球鞋",
+      "depth": 46,
+      "scale": 1.04,
+      "opacity": 1,
+      "blendMode": "normal"
+    },
+    {
+      "file": "layer-3.png",
+      "label": "Flying Crystal Shards & Chrome",
+      "labelZh": "前景晶碎液态金属",
+      "depth": 122,
+      "scale": 1.01,
+      "opacity": 1,
+      "blendMode": "normal"
+    }
+  ]
+}

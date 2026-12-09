@@ -1,0 +1,58 @@
+{
+  "id": "tokyo-mecha-hangar",
+  "title": "Unit-09 Mecha Bay",
+  "titleZh": "零九号机甲整备库",
+  "category": "cyberpunk",
+  "accent": "#f43f5e",
+  "ambientGlow": "rgba(244, 63, 94, 0.26)",
+  "aspectRatio": "3/4",
+  "maxTilt": 16,
+  "explodeSpread": 78,
+  "perspective": 1250,
+  "author": {
+    "name": "Neo Xue",
+    "github": "NeoXue-ai"
+  },
+  "model": "gemini-nano-banana-3",
+  "sourceType": "nano-banana-3-native",
+  "prompt": "Epic anime sci-fi cinema still of a giant mecha hangar, vertical 3:4 portrait composition with monumental 4-plane depth separation: a tiny mechanic in an orange flight suit holding a glowing cyan tablet standing on a foreground metal walkway; framing the lower and side edges are heavy yellow-and-black industrial gantry steel railings and thick hanging hydraulic cables; towering in midground is the colossal weathered ivory-and-crimson head and chest armor of giant battle mecha Unit-09 with glowing emerald visor eyes inside scaffolding; far behind are cavernous concrete hangar walls illuminated by dramatic sunlit skylight dust shafts.",
+  "decompositionNotes": "100% real gemini-nano-banana-3 peel-back clean plates + binary semantic alpha matte: unobstructed yellow steel gantry & cables behind orange-suited mechanic and seamless full-bleed sunlit hangar concrete bay backdrop.",
+  "layers": [
+    {
+      "file": "layer-0.png",
+      "label": "Sunlit Hangar Concrete Bay",
+      "labelZh": "天光机库巨墙",
+      "depth": -115,
+      "scale": 1.16,
+      "opacity": 1,
+      "blendMode": "normal"
+    },
+    {
+      "file": "layer-1.png",
+      "label": "Colossal Unit-09 Mecha",
+      "labelZh": "巨型零九号机甲",
+      "depth": -42,
+      "scale": 1.09,
+      "opacity": 1,
+      "blendMode": "normal"
+    },
+    {
+      "file": "layer-2.png",
+      "label": "Yellow Steel Gantry & Cables",
+      "labelZh": "工业黄黑栈桥线缆",
+      "depth": 46,
+      "scale": 1.04,
+      "opacity": 1,
+      "blendMode": "normal"
+    },
+    {
+      "file": "layer-3.png",
+      "label": "Orange-Suited Mechanic",
+      "labelZh": "橙衣机甲整备师",
+      "depth": 122,
+      "scale": 1.01,
+      "opacity": 1,
+      "blendMode": "normal"
+    }
+  ]
+}

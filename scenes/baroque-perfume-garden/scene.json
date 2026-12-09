@@ -1,0 +1,58 @@
+{
+  "id": "baroque-perfume-garden",
+  "title": "Velvet Rose Elixir",
+  "titleZh": "丝绒玫瑰高定香水",
+  "category": "product",
+  "accent": "#e11d48",
+  "ambientGlow": "rgba(225, 29, 72, 0.28)",
+  "aspectRatio": "3/4",
+  "maxTilt": 16,
+  "explodeSpread": 78,
+  "perspective": 1250,
+  "author": {
+    "name": "Neo Xue",
+    "github": "NeoXue-ai"
+  },
+  "model": "gemini-nano-banana-3",
+  "sourceType": "nano-banana-3-native",
+  "prompt": "Haute couture Parisian luxury perfume campaign photography, vertical 3:4 portrait composition with sumptuous 4-plane depth separation: crisp floating crimson velvet rose petals and sparkling crystalline water droplets hovering closest to the lens; suspended majestically at center is a faceted emerald-and-gold cut-crystal haute couture perfume bottle filled with glowing amber elixir and topped with a sculpted gold crown cap; behind it stands an ornate dark-marble baroque archway entwined with lush dark-crimson roses illuminated by golden light beams; far backdrop is a moody nocturnal burgundy-and-antique-gold misty conservatory.",
+  "decompositionNotes": "100% real gemini-nano-banana-3 peel-back clean plates + binary semantic alpha matte: unobstructed emerald & gold crystal flacon behind drifting rose petals & dew and seamless full-bleed nocturnal burgundy conservatory backdrop.",
+  "layers": [
+    {
+      "file": "layer-0.png",
+      "label": "Nocturnal Burgundy Conservatory",
+      "labelZh": "暗夜酒红玫瑰温室",
+      "depth": -115,
+      "scale": 1.16,
+      "opacity": 1,
+      "blendMode": "normal"
+    },
+    {
+      "file": "layer-1.png",
+      "label": "Baroque Marble Rose Arch",
+      "labelZh": "巴洛克大理石花拱",
+      "depth": -42,
+      "scale": 1.09,
+      "opacity": 1,
+      "blendMode": "normal"
+    },
+    {
+      "file": "layer-2.png",
+      "label": "Emerald & Gold Crystal Flacon",
+      "labelZh": "祖母绿金冠水晶瓶",
+      "depth": 46,
+      "scale": 1.04,
+      "opacity": 1,
+      "blendMode": "normal"
+    },
+    {
+      "file": "layer-3.png",
+      "label": "Drifting Rose Petals & Dew",
+      "labelZh": "悬浮丝绒花瓣露珠",
+      "depth": 122,
+      "scale": 1.01,
+      "opacity": 1,
+      "blendMode": "normal"
+    }
+  ]
+}

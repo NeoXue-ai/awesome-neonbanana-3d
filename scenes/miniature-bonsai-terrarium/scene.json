@@ -1,0 +1,58 @@
+{
+  "id": "miniature-bonsai-terrarium",
+  "title": "Cloud Bonsai Jar",
+  "titleZh": "玻璃瓶云巅盆景",
+  "category": "diorama",
+  "accent": "#f472b6",
+  "ambientGlow": "rgba(244, 114, 182, 0.26)",
+  "aspectRatio": "3/4",
+  "maxTilt": 16,
+  "explodeSpread": 78,
+  "perspective": 1250,
+  "author": {
+    "name": "Neo Xue",
+    "github": "NeoXue-ai"
+  },
+  "model": "gemini-nano-banana-3",
+  "sourceType": "nano-banana-3-native",
+  "prompt": "Exquisite macro miniature diorama photography, vertical 3:4 portrait composition with enchanting 4-plane depth separation: a tiny glowing warm-amber paper lantern figurine resting on a mossy wooden desk corner in the lower-left foreground; framing the entire middle is a hand-blown crystal-clear round glass apothecary terrarium bottle with crisp cork stopper and delicate glass highlights; growing miraculously inside the jar is a miniature ancient twisted pink cherry-blossom bonsai tree cradling a tiny vermilion mountain shrine and sparkling crystal waterfall; far behind melts a dreamy sunlit Japanese woodcraft studio with creamy golden window bokeh.",
+  "decompositionNotes": "100% real gemini-nano-banana-3 peel-back clean plates + binary semantic alpha matte: unobstructed blown glass apothecary shell behind mossy desk & lantern spirit and seamless full-bleed golden studio window bokeh backdrop.",
+  "layers": [
+    {
+      "file": "layer-0.png",
+      "label": "Golden Studio Window Bokeh",
+      "labelZh": "暖阳木作窗景虚化",
+      "depth": -115,
+      "scale": 1.16,
+      "opacity": 1,
+      "blendMode": "normal"
+    },
+    {
+      "file": "layer-1.png",
+      "label": "Blown Glass Apothecary Shell",
+      "labelZh": "手吹水晶玻璃瓶壁",
+      "depth": -42,
+      "scale": 1.09,
+      "opacity": 1,
+      "blendMode": "normal"
+    },
+    {
+      "file": "layer-2.png",
+      "label": "Miniature Sakura Bonsai Shrine",
+      "labelZh": "微缩樱花盆景神社",
+      "depth": 46,
+      "scale": 1.04,
+      "opacity": 1,
+      "blendMode": "normal"
+    },
+    {
+      "file": "layer-3.png",
+      "label": "Mossy Desk & Lantern Spirit",
+      "labelZh": "苔藓木案与小灯灵",
+      "depth": 122,
+      "scale": 1.01,
+      "opacity": 1,
+      "blendMode": "normal"
+    }
+  ]
+}

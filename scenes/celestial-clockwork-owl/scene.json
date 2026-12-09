@@ -1,0 +1,58 @@
+{
+  "id": "celestial-clockwork-owl",
+  "title": "Clockwork Astral Owl",
+  "titleZh": "星盘齿轮圣枭",
+  "category": "fantasy",
+  "accent": "#eab308",
+  "ambientGlow": "rgba(234, 179, 8, 0.28)",
+  "aspectRatio": "3/4",
+  "maxTilt": 16,
+  "explodeSpread": 78,
+  "perspective": 1250,
+  "author": {
+    "name": "Neo Xue",
+    "github": "NeoXue-ai"
+  },
+  "model": "gemini-nano-banana-3",
+  "sourceType": "nano-banana-3-native",
+  "prompt": "Exquisite steampunk fantasy jewelry illustration, vertical 3:4 portrait composition with crisp 4-plane depth separation: a regal filigree antique-gold mechanical owl with luminous sapphire crystal eyes perched prominently in the foreground on a gilded branch; framing the middle foreground behind the owl are interlocking ornate brass astrolabe rings and engraved zodiac arcs; behind the rings rises a vaulted gothic astronomical observatory dome with floating miniature brass planets and warm candle lanterns; far backdrop is a deep royal-indigo celestial night sky etched with glowing golden constellations and nebula dust.",
+  "decompositionNotes": "100% real gemini-nano-banana-3 peel-back clean plates + binary semantic alpha matte: unobstructed engraved brass astrolabe rings behind filigree sapphire mechanical owl and seamless full-bleed constellation velvet sky backdrop.",
+  "layers": [
+    {
+      "file": "layer-0.png",
+      "label": "Constellation Velvet Sky",
+      "labelZh": "星图丝绒夜空",
+      "depth": -115,
+      "scale": 1.16,
+      "opacity": 1,
+      "blendMode": "normal"
+    },
+    {
+      "file": "layer-1.png",
+      "label": "Gothic Observatory & Orrery",
+      "labelZh": "哥特星象穹顶",
+      "depth": -42,
+      "scale": 1.09,
+      "opacity": 1,
+      "blendMode": "normal"
+    },
+    {
+      "file": "layer-2.png",
+      "label": "Engraved Brass Astrolabe Rings",
+      "labelZh": "雕花黄铜星盘环",
+      "depth": 46,
+      "scale": 1.04,
+      "opacity": 1,
+      "blendMode": "normal"
+    },
+    {
+      "file": "layer-3.png",
+      "label": "Filigree Sapphire Mechanical Owl",
+      "labelZh": "金丝蓝瞳机械猫头鹰",
+      "depth": 122,
+      "scale": 1.01,
+      "opacity": 1,
+      "blendMode": "normal"
+    }
+  ]
+}

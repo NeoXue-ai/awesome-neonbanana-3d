@@ -1,0 +1,58 @@
+{
+  "id": "venice-floating-library",
+  "title": "Venice Sky Library",
+  "titleZh": "威尼斯空中书阁",
+  "category": "architecture",
+  "accent": "#fb923c",
+  "ambientGlow": "rgba(251, 146, 60, 0.26)",
+  "aspectRatio": "3/4",
+  "maxTilt": 16,
+  "explodeSpread": 78,
+  "perspective": 1250,
+  "author": {
+    "name": "Neo Xue",
+    "github": "NeoXue-ai"
+  },
+  "model": "gemini-nano-banana-3",
+  "sourceType": "nano-banana-3-native",
+  "prompt": "Breathtaking surreal architectural illustration, vertical 3:4 portrait composition with magical 4-plane depth separation: a sleek glossy vintage crimson-and-gold Venetian gondola prow with a warm glowing brass lantern gliding in the lower-right foreground; just behind it spans an ornate carved ivory marble Venetian balustrade bridge draped in sunlit ivy; rising dramatically in midground is an impossible multi-story Venetian terracotta palace library made of towering open-air arched bookshelves hovering above a mirror canal; far behind glows a warm golden-hour apricot and cerulean Italian sky with luminous cumulus clouds.",
+  "decompositionNotes": "100% real gemini-nano-banana-3 peel-back clean plates + binary semantic alpha matte: unobstructed ivory marble bridge & ivy behind crimson gondola & lantern and seamless full-bleed golden hour italian sky backdrop.",
+  "layers": [
+    {
+      "file": "layer-0.png",
+      "label": "Golden Hour Italian Sky",
+      "labelZh": "暖金威尼斯云空",
+      "depth": -115,
+      "scale": 1.16,
+      "opacity": 1,
+      "blendMode": "normal"
+    },
+    {
+      "file": "layer-1.png",
+      "label": "Impossible Canal Book Palace",
+      "labelZh": "水城拱廊空中书宫",
+      "depth": -42,
+      "scale": 1.09,
+      "opacity": 1,
+      "blendMode": "normal"
+    },
+    {
+      "file": "layer-2.png",
+      "label": "Ivory Marble Bridge & Ivy",
+      "labelZh": "雕花大理石桥栏",
+      "depth": 46,
+      "scale": 1.04,
+      "opacity": 1,
+      "blendMode": "normal"
+    },
+    {
+      "file": "layer-3.png",
+      "label": "Crimson Gondola & Lantern",
+      "labelZh": "红金贡多拉船头灯",
+      "depth": 122,
+      "scale": 1.01,
+      "opacity": 1,
+      "blendMode": "normal"
+    }
+  ]
+}

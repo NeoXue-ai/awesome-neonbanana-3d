@@ -1,0 +1,58 @@
+{
+  "id": "ghibli-sea-train-station",
+  "title": "Shallow Sea Express",
+  "titleZh": "浅海云端列车站",
+  "category": "anime",
+  "accent": "#38bdf8",
+  "ambientGlow": "rgba(56, 189, 248, 0.28)",
+  "aspectRatio": "3/4",
+  "maxTilt": 16,
+  "explodeSpread": 78,
+  "perspective": 1250,
+  "author": {
+    "name": "Neo Xue",
+    "github": "NeoXue-ai"
+  },
+  "model": "gemini-nano-banana-3",
+  "sourceType": "nano-banana-3-native",
+  "prompt": "Nostalgic Studio Ghibli hand-painted anime film still, vertical 3:4 portrait composition with serene 4-plane depth separation: a young traveler wearing a straw hat and carrying a vintage yellow suitcase standing in the lower-left foreground on a mossy stone railway platform; directly behind glides a classic crimson-and-cream coastal passenger train car along submerged iron tracks kicking up sparkling turquoise spray; across the shallow mirror sea stands a rustic wooden station shelter, antique lamp post, and distant tiny island lighthouse; far behind towers an enormous sunlit summer cumulus cloud castle over a pastel apricot-and-cerulean twilight sky.",
+  "decompositionNotes": "100% real gemini-nano-banana-3 peel-back clean plates + binary semantic alpha matte: unobstructed crimson coastal sea train behind traveler on stone platform and seamless full-bleed giant summer cloud sky backdrop.",
+  "layers": [
+    {
+      "file": "layer-0.png",
+      "label": "Giant Summer Cloud Sky",
+      "labelZh": "盛夏积雨云霞天",
+      "depth": -115,
+      "scale": 1.16,
+      "opacity": 1,
+      "blendMode": "normal"
+    },
+    {
+      "file": "layer-1.png",
+      "label": "Sea Shelter & Island Lighthouse",
+      "labelZh": "浅海木亭与远方灯塔",
+      "depth": -42,
+      "scale": 1.09,
+      "opacity": 1,
+      "blendMode": "normal"
+    },
+    {
+      "file": "layer-2.png",
+      "label": "Crimson Coastal Sea Train",
+      "labelZh": "复古红白海上列车",
+      "depth": 46,
+      "scale": 1.04,
+      "opacity": 1,
+      "blendMode": "normal"
+    },
+    {
+      "file": "layer-3.png",
+      "label": "Traveler on Stone Platform",
+      "labelZh": "草帽旅人与石阶月台",
+      "depth": 122,
+      "scale": 1.01,
+      "opacity": 1,
+      "blendMode": "normal"
+    }
+  ]
+}

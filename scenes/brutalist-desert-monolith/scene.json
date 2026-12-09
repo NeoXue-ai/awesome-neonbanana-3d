@@ -1,0 +1,58 @@
+{
+  "id": "brutalist-desert-monolith",
+  "title": "Solar Desert Monolith",
+  "titleZh": "荒漠光影巨构",
+  "category": "architecture",
+  "accent": "#f97316",
+  "ambientGlow": "rgba(249, 115, 22, 0.28)",
+  "aspectRatio": "3/4",
+  "maxTilt": 16,
+  "explodeSpread": 78,
+  "perspective": 1250,
+  "author": {
+    "name": "Neo Xue",
+    "github": "NeoXue-ai"
+  },
+  "model": "gemini-nano-banana-3",
+  "sourceType": "nano-banana-3-native",
+  "prompt": "Epic Denis Villeneuve Dune-inspired architectural cinematography, vertical 3:4 portrait composition with monumental 4-plane depth separation: a lone hooded desert traveler in a wind-swept ivory linen cloak standing on a sharp sunlit golden sand crest in the lower foreground; framing the left and top edges rises a colossal cantilevered raw-concrete brutalist portal archway casting crisp geometric shadows; soaring in midground across rolling dunes stands a monumental triangular obsidian-and-sandstone desert monolith sanctuary; far behind burns an intense amber-apricot desert sunset sky with an enormous low golden sun disc and shimmering heat haze.",
+  "decompositionNotes": "100% real gemini-nano-banana-3 peel-back clean plates + binary semantic alpha matte: unobstructed brutalist concrete archway behind ivory-cloaked dune nomad and seamless full-bleed blazing amber solar sky backdrop.",
+  "layers": [
+    {
+      "file": "layer-0.png",
+      "label": "Blazing Amber Solar Sky",
+      "labelZh": "炽金大漠落日穹顶",
+      "depth": -115,
+      "scale": 1.16,
+      "opacity": 1,
+      "blendMode": "normal"
+    },
+    {
+      "file": "layer-1.png",
+      "label": "Triangular Obsidian Monolith",
+      "labelZh": "沙海黑曜三角巨构",
+      "depth": -42,
+      "scale": 1.09,
+      "opacity": 1,
+      "blendMode": "normal"
+    },
+    {
+      "file": "layer-2.png",
+      "label": "Brutalist Concrete Archway",
+      "labelZh": "粗野主义混凝土巨拱",
+      "depth": 46,
+      "scale": 1.04,
+      "opacity": 1,
+      "blendMode": "normal"
+    },
+    {
+      "file": "layer-3.png",
+      "label": "Ivory-Cloaked Dune Nomad",
+      "labelZh": "白袍旅人与沙丘脊线",
+      "depth": 122,
+      "scale": 1.01,
+      "opacity": 1,
+      "blendMode": "normal"
+    }
+  ]
+}

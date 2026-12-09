@@ -1,0 +1,58 @@
+{
+  "id": "obsidian-chronograph-float",
+  "title": "Obsidian Tourbillon",
+  "titleZh": "黑曜悬浮陀飞轮",
+  "category": "product",
+  "accent": "#f59e0b",
+  "ambientGlow": "rgba(245, 158, 11, 0.28)",
+  "aspectRatio": "3/4",
+  "maxTilt": 16,
+  "explodeSpread": 78,
+  "perspective": 1250,
+  "author": {
+    "name": "Neo Xue",
+    "github": "NeoXue-ai"
+  },
+  "model": "gemini-nano-banana-3",
+  "sourceType": "nano-banana-3-native",
+  "prompt": "Ultra-luxury Swiss haute horlogerie commercial photography, vertical 3:4 portrait composition with razor-sharp 4-plane depth separation: floating exploded golden mechanical tourbillon gear ring and sapphire crystal bezel suspended closest to the camera; directly behind it floats a sculptural matte-black titanium skeleton chronograph wristwatch at a dynamic three-quarter angle with champagne-gold rim lighting; beneath and behind sits a chiseled black obsidian architectural monolith pedestal surrounded by crisp levitating water droplets; far backdrop is a moody charcoal velvet studio gradient with warm champagne volumetric light beams.",
+  "decompositionNotes": "100% real gemini-nano-banana-3 peel-back clean plates + binary semantic alpha matte: unobstructed black titanium chronograph behind exploded gold gear ring and seamless full-bleed champagne studio cyclorama backdrop.",
+  "layers": [
+    {
+      "file": "layer-0.png",
+      "label": "Champagne Studio Cyclorama",
+      "labelZh": "香槟金暗调影棚",
+      "depth": -115,
+      "scale": 1.16,
+      "opacity": 1,
+      "blendMode": "normal"
+    },
+    {
+      "file": "layer-1.png",
+      "label": "Obsidian Pedestal & Mist",
+      "labelZh": "黑曜石台与水珠",
+      "depth": -42,
+      "scale": 1.09,
+      "opacity": 1,
+      "blendMode": "normal"
+    },
+    {
+      "file": "layer-2.png",
+      "label": "Black Titanium Chronograph",
+      "labelZh": "黑钛镂空陀飞轮表",
+      "depth": 46,
+      "scale": 1.04,
+      "opacity": 1,
+      "blendMode": "normal"
+    },
+    {
+      "file": "layer-3.png",
+      "label": "Exploded Gold Gear Ring",
+      "labelZh": "悬浮金质齿轮环",
+      "depth": 122,
+      "scale": 1.01,
+      "opacity": 1,
+      "blendMode": "normal"
+    }
+  ]
+}

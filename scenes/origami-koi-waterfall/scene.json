@@ -1,0 +1,58 @@
+{
+  "id": "origami-koi-waterfall",
+  "title": "Origami Koi Cascade",
+  "titleZh": "折纸锦鲤跃龙门",
+  "category": "papercut",
+  "accent": "#fb7185",
+  "ambientGlow": "rgba(251, 113, 133, 0.28)",
+  "aspectRatio": "3/4",
+  "maxTilt": 16,
+  "explodeSpread": 78,
+  "perspective": 1250,
+  "author": {
+    "name": "Neo Xue",
+    "github": "NeoXue-ai"
+  },
+  "model": "gemini-nano-banana-3",
+  "sourceType": "nano-banana-3-native",
+  "prompt": "Gallery-grade Japanese sculptural origami and layered washi-paper craft artwork, vertical 3:4 portrait composition with dramatic 4-plane depth separation: two vivid vermilion-and-gold geometric folded origami koi fish leaping dynamically upward out of crisp white folded paper spray in the foreground; sweeping behind across the lower and side frame are sculpted tiered ivory-and-gold layered paper waterfall waves; in midground arch delicate paper-cut vermilion autumn maple branches and a miniature red arched bridge; deepest backdrop is a warm backlit cream washi-paper parchment sky featuring a glowing vermilion sun disc and scattered gold leaf flecks.",
+  "decompositionNotes": "100% real gemini-nano-banana-3 peel-back clean plates + binary semantic alpha matte: unobstructed sculpted paper waterfall waves behind leaping origami koi pair and seamless full-bleed backlit washi sun parchment backdrop.",
+  "layers": [
+    {
+      "file": "layer-0.png",
+      "label": "Backlit Washi Sun Parchment",
+      "labelZh": "透光和纸朱日金箔",
+      "depth": -115,
+      "scale": 1.16,
+      "opacity": 1,
+      "blendMode": "normal"
+    },
+    {
+      "file": "layer-1.png",
+      "label": "Paper-Cut Maple & Red Bridge",
+      "labelZh": "剪纸枫枝与朱红拱桥",
+      "depth": -42,
+      "scale": 1.09,
+      "opacity": 1,
+      "blendMode": "normal"
+    },
+    {
+      "file": "layer-2.png",
+      "label": "Sculpted Paper Waterfall Waves",
+      "labelZh": "叠层宣纸飞瀑浪花",
+      "depth": 46,
+      "scale": 1.04,
+      "opacity": 1,
+      "blendMode": "normal"
+    },
+    {
+      "file": "layer-3.png",
+      "label": "Leaping Origami Koi Pair",
+      "labelZh": "几何折纸金红双鲤",
+      "depth": 122,
+      "scale": 1.01,
+      "opacity": 1,
+      "blendMode": "normal"
+    }
+  ]
+}

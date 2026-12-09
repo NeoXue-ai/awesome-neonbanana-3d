@@ -1,0 +1,58 @@
+{
+  "id": "mars-glass-greenhouse",
+  "title": "Olympus Glass Dome",
+  "titleZh": "火星玻璃温室穹顶",
+  "category": "scifi",
+  "accent": "#fb7185",
+  "ambientGlow": "rgba(251, 113, 133, 0.26)",
+  "aspectRatio": "3/4",
+  "maxTilt": 16,
+  "explodeSpread": 78,
+  "perspective": 1250,
+  "author": {
+    "name": "Neo Xue",
+    "github": "NeoXue-ai"
+  },
+  "model": "gemini-nano-banana-3",
+  "sourceType": "nano-banana-3-native",
+  "prompt": "Solarpunk sci-fi architectural concept painting, vertical 3:4 portrait composition with luminous 4-plane depth separation: a botanist in a sleek matte-white and terracotta-accented spacesuit inspecting glowing emerald ferns on a foreground steel walkway; framing the top and sides of the viewport are sweeping white hexagonal geodesic glass dome struts with sunlit dew condensation; inside the midground flourishes a multi-tiered botanical sanctuary with lush emerald terraces, cascading waterfalls, and warm LED grow arches; outside the glass stretches a dramatic rust-red Martian canyon panorama under a dusty rose twilight sky with two tiny moons.",
+  "decompositionNotes": "100% real gemini-nano-banana-3 peel-back clean plates + binary semantic alpha matte: unobstructed hexagonal geodesic glass ribs behind mars botanist & emerald ferns and seamless full-bleed martian canyon & twin moons backdrop.",
+  "layers": [
+    {
+      "file": "layer-0.png",
+      "label": "Martian Canyon & Twin Moons",
+      "labelZh": "火星红峡谷与双月",
+      "depth": -115,
+      "scale": 1.16,
+      "opacity": 1,
+      "blendMode": "normal"
+    },
+    {
+      "file": "layer-1.png",
+      "label": "Lush Hydroponic Terraces",
+      "labelZh": "生态绿植瀑布露台",
+      "depth": -42,
+      "scale": 1.09,
+      "opacity": 1,
+      "blendMode": "normal"
+    },
+    {
+      "file": "layer-2.png",
+      "label": "Hexagonal Geodesic Glass Ribs",
+      "labelZh": "六角穹顶钢骨玻璃",
+      "depth": 46,
+      "scale": 1.04,
+      "opacity": 1,
+      "blendMode": "normal"
+    },
+    {
+      "file": "layer-3.png",
+      "label": "Mars Botanist & Emerald Ferns",
+      "labelZh": "火星植物学家与荧光蕨",
+      "depth": 122,
+      "scale": 1.01,
+      "opacity": 1,
+      "blendMode": "normal"
+    }
+  ]
+}
