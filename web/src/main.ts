@@ -26,6 +26,8 @@ class AwesomeNanoBananaApp {
 
   private detectInitialLang(): Lang {
     try {
+      const paramLang = new URLSearchParams(window.location.search).get('lang');
+      if (paramLang === 'en' || paramLang === 'zh') return paramLang;
       const saved = localStorage.getItem('nb3d_lang');
       if (saved === 'en' || saved === 'zh') return saved;
       if (navigator.language.toLowerCase().startsWith('zh')) return 'zh';
@@ -52,8 +54,23 @@ class AwesomeNanoBananaApp {
       const data = await loadGalleryData();
       this.scenes = data.scenes;
       this.resources = data.resources;
+
+      const params = new URLSearchParams(window.location.search);
+      const sceneParam = params.get('scene');
+      if (sceneParam) {
+        const idx = this.scenes.findIndex((s) => s.id === sceneParam);
+        if (idx >= 0) this.activeHeroIndex = idx;
+      }
+      if (params.get('explode') === '1') {
+        this.heroExploded = true;
+      }
+
       document.documentElement.lang = this.lang === 'zh' ? 'zh-CN' : 'en';
       this.render();
+
+      if (params.get('studio') === '1' && this.scenes[this.activeHeroIndex]) {
+        this.studio.open(this.scenes[this.activeHeroIndex], this.lang);
+      }
     } catch (err) {
       this.root.innerHTML = `<div class="nb-boot nb-boot-err">Failed to load gallery manifest: ${this.escape(
         err instanceof Error ? err.message : String(err),
@@ -125,7 +142,7 @@ class AwesomeNanoBananaApp {
             </button>
             <a
               class="nb-star-btn"
-              href="https://github.com/awesome-nano-banana-3d/awesome-nano-banana-3d"
+              href="https://github.com/NeoXue-ai/awesome-nano-banana-3d"
               target="_blank"
               rel="noopener noreferrer"
             >
@@ -385,7 +402,7 @@ class AwesomeNanoBananaApp {
           </div>
           <div class="nb-footer-links">
             <button type="button" class="nb-chip-btn" data-open-studio>${t.navStudio}</button>
-            <a class="nb-chip-btn" href="https://github.com/awesome-nano-banana-3d/awesome-nano-banana-3d/blob/main/CONTRIBUTING.md" target="_blank" rel="noopener noreferrer">${t.footerPr}</a>
+            <a class="nb-chip-btn" href="https://github.com/NeoXue-ai/awesome-nano-banana-3d/blob/main/CONTRIBUTING.md" target="_blank" rel="noopener noreferrer">${t.footerPr}</a>
           </div>
         </div>
       </footer>

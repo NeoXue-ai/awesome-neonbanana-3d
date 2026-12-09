@@ -12,6 +12,9 @@ import { fileURLToPath } from 'node:url';
 
 const __dirname = path.dirname(fileURLToPath(import.meta.url));
 const ROOT = path.resolve(__dirname, '..');
+const REPO_SLUG = 'NeoXue-ai/awesome-nano-banana-3d';
+const REPO_URL = `https://github.com/${REPO_SLUG}`;
+const LIVE_URL = 'https://neoxue-ai.github.io/awesome-nano-banana-3d/';
 
 function loadJson(relPath) {
   return JSON.parse(fs.readFileSync(path.join(ROOT, relPath), 'utf8'));
@@ -31,7 +34,8 @@ function buildShowcaseTable(scenes, lang) {
       const title = isZh ? scene.titleZh || scene.title : scene.title;
       const layerWord = isZh ? `${scene.layers.length} 层透明 PNG` : `${scene.layers.length} RGBA layers`;
       const imgPath = `scenes/${scene.id}/preview.png`;
-      return `<td align="center" width="33%"><a href="#-live-3d-gallery--diy-studio"><img src="${imgPath}" alt="${escapeCell(title)}" width="240" /></a><br/><b>${escapeCell(title)}</b><br/><code>${scene.category}</code> · <sub>${layerWord}</sub></td>`;
+      const deepLink = `${LIVE_URL}?scene=${encodeURIComponent(scene.id)}&explode=1${isZh ? '&lang=zh' : ''}`;
+      return `<td align="center" width="33%"><a href="${deepLink}"><img src="${imgPath}" alt="${escapeCell(title)}" width="240" /></a><br/><b><a href="${deepLink}">${escapeCell(title)}</a></b><br/><code>${scene.category}</code> · <sub>${layerWord}</sub></td>`;
     });
     while (cols.length < 3) {
       cols.push('<td width="33%"></td>');
@@ -84,8 +88,8 @@ function buildPromptRecipesMarkdown(resources, lang) {
 function renderReadmeEn(scenes, resources) {
   const hasHeroGif = fs.existsSync(path.join(ROOT, 'assets', 'hero-demo.gif'));
   const heroMedia = hasHeroGif
-    ? `<p align="center">\n  <img src="assets/hero-demo.gif" alt="Awesome Nano Banana 3D — Interactive Multi-Layer 3D Tilt & Exploded View Demo" width="760" />\n</p>`
-    : `<p align="center">\n  <img src="scenes/${scenes[0].id}/preview.png" alt="Awesome Nano Banana 3D Showcase" width="320" />\n</p>`;
+    ? `<p align="center">\n  <a href="${LIVE_URL}?explode=1">\n    <img src="assets/hero-demo.gif" alt="Awesome Nano Banana 3D — Interactive Multi-Layer 3D Tilt & Exploded View Demo" width="780" />\n  </a>\n</p>`
+    : `<p align="center">\n  <a href="${LIVE_URL}"><img src="scenes/${scenes[0].id}/preview.png" alt="Awesome Nano Banana 3D Showcase" width="320" /></a>\n</p>`;
 
   return `<div align="center">
 
@@ -95,17 +99,19 @@ function renderReadmeEn(scenes, resources) {
 <p>Curated artworks, prompt blueprints, CLI tooling, and open-source 2.5D/3D engines built around <strong>Google Nano Banana 3</strong> (<code>gemini-nano-banana-3</code> / Neon Banana) native <strong>Layer Decomposition</strong>.</p>
 
 <p>
+  <a href="${LIVE_URL}"><strong>🚀 Live 3D Gallery</strong></a> ·
+  <a href="${LIVE_URL}?studio=1"><strong>🛠️ Open DIY Studio</strong></a> ·
   <a href="README.md"><strong>English</strong></a> ·
   <a href="README.zh-CN.md">简体中文</a> ·
   <a href="CONTRIBUTING.md">Submit Your 3D Scene (PR)</a>
 </p>
 
 <p>
-  <img src="https://img.shields.io/badge/Awesome-Nano%20Banana%203D-eaff4a?style=flat-square&labelColor=09090b" alt="Awesome Nano Banana 3D" />
+  <a href="${LIVE_URL}"><img src="https://img.shields.io/badge/Live%20Demo-Interactive%203D%20Gallery-eaff4a?style=flat-square&labelColor=09090b" alt="Live 3D Gallery" /></a>
   <img src="https://img.shields.io/badge/Model-gemini--nano--banana--3-38bdf8?style=flat-square&labelColor=09090b" alt="Nano Banana 3" />
   <img src="https://img.shields.io/badge/Curated%203D%20Scenes-${scenes.length}-22c55e?style=flat-square&labelColor=09090b" alt="Scenes count" />
-  <img src="https://img.shields.io/badge/Runtime-%3C40KB%20Zero--WebGL-a855f7?style=flat-square&labelColor=09090b" alt="Lightweight Runtime" />
-  <img src="https://img.shields.io/badge/License-MIT-f4f4f5?style=flat-square&labelColor=09090b" alt="MIT License" />
+  <img src="https://img.shields.io/badge/Runtime-%3C25KB%20Zero--WebGL-a855f7?style=flat-square&labelColor=09090b" alt="Lightweight Runtime" />
+  <a href="${REPO_URL}/blob/main/LICENSE"><img src="https://img.shields.io/badge/License-MIT-f4f4f5?style=flat-square&labelColor=09090b" alt="MIT License" /></a>
 </p>
 
 </div>
@@ -143,7 +149,7 @@ ${buildLayerRecipeList(scenes, 'en')}
 Run the interactive museum gallery & drag-and-drop DIY studio locally in 10 seconds (or enable **GitHub Pages** via Actions using the included \`.github/workflows/deploy.yml\`):
 
 \`\`\`bash
-git clone https://github.com/<your-username>/awesome-nano-banana-3d.git
+git clone ${REPO_URL}.git
 cd awesome-nano-banana-3d
 npm install
 npm run dev
@@ -202,8 +208,8 @@ See [CONTRIBUTING.md](CONTRIBUTING.md) for the full 3-step guide.
 function renderReadmeZh(scenes, resources) {
   const hasHeroGif = fs.existsSync(path.join(ROOT, 'assets', 'hero-demo.gif'));
   const heroMedia = hasHeroGif
-    ? `<p align="center">\n  <img src="assets/hero-demo.gif" alt="Awesome Nano Banana 3D — 多层 3D 视差与分层爆炸视图演示" width="760" />\n</p>`
-    : `<p align="center">\n  <img src="scenes/${scenes[0].id}/preview.png" alt="Awesome Nano Banana 3D 精选画廊" width="320" />\n</p>`;
+    ? `<p align="center">\n  <a href="${LIVE_URL}?explode=1&lang=zh">\n    <img src="assets/hero-demo.gif" alt="Awesome Nano Banana 3D — 多层 3D 视差与分层爆炸视图演示" width="780" />\n  </a>\n</p>`
+    : `<p align="center">\n  <a href="${LIVE_URL}?lang=zh"><img src="scenes/${scenes[0].id}/preview.png" alt="Awesome Nano Banana 3D 精选画廊" width="320" /></a>\n</p>`;
 
   return `<div align="center">
 
@@ -213,17 +219,19 @@ function renderReadmeZh(scenes, resources) {
 <p>围绕 <strong>Google Nano Banana 3</strong>（<code>gemini-nano-banana-3</code>，社区常称 Neon Banana）原生<strong>图层分解（Layer Decomposition）</strong>新玩法打造的精选开源画廊、Prompt 配方、拆层 CLI 与轻量 3D 引擎合集。</p>
 
 <p>
+  <a href="${LIVE_URL}?lang=zh"><strong>🚀 在线体验 3D 画廊</strong></a> ·
+  <a href="${LIVE_URL}?studio=1&lang=zh"><strong>🛠️ 打开 DIY 3D 工坊</strong></a> ·
   <a href="README.md">English</a> ·
   <a href="README.zh-CN.md"><strong>简体中文</strong></a> ·
   <a href="CONTRIBUTING.md">提交你的 3D 作品 (PR)</a>
 </p>
 
 <p>
-  <img src="https://img.shields.io/badge/Awesome-Nano%20Banana%203D-eaff4a?style=flat-square&labelColor=09090b" alt="Awesome Nano Banana 3D" />
+  <a href="${LIVE_URL}?lang=zh"><img src="https://img.shields.io/badge/在线体验-3D%20交互画廊-eaff4a?style=flat-square&labelColor=09090b" alt="在线体验 3D 画廊" /></a>
   <img src="https://img.shields.io/badge/Model-gemini--nano--banana--3-38bdf8?style=flat-square&labelColor=09090b" alt="Nano Banana 3" />
   <img src="https://img.shields.io/badge/精选%203D%20场景-${scenes.length}-22c55e?style=flat-square&labelColor=09090b" alt="场景数量" />
-  <img src="https://img.shields.io/badge/运行时-%3C40KB%20零WebGL依赖-a855f7?style=flat-square&labelColor=09090b" alt="极简轻量" />
-  <img src="https://img.shields.io/badge/License-MIT-f4f4f5?style=flat-square&labelColor=09090b" alt="MIT 协议" />
+  <img src="https://img.shields.io/badge/运行时-%3C25KB%20零WebGL依赖-a855f7?style=flat-square&labelColor=09090b" alt="极简轻量" />
+  <a href="${REPO_URL}/blob/main/LICENSE"><img src="https://img.shields.io/badge/License-MIT-f4f4f5?style=flat-square&labelColor=09090b" alt="MIT 协议" /></a>
 </p>
 
 </div>
@@ -261,7 +269,7 @@ ${buildLayerRecipeList(scenes, 'zh')}
 只需 10 秒即可在本地跑起完整交互画廊，仓库同时内置 \`.github/workflows/deploy.yml\`，在 GitHub 仓库开启 Pages 即可自动上线：
 
 \`\`\`bash
-git clone https://github.com/<your-username>/awesome-nano-banana-3d.git
+git clone ${REPO_URL}.git
 cd awesome-nano-banana-3d
 npm install
 npm run dev

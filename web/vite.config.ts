@@ -55,6 +55,10 @@ function awesomeDataPlugin(): Plugin {
       const distDir = path.join(__dirname, 'dist');
       copyDirRecursive(path.join(ROOT, 'scenes'), path.join(distDir, 'scenes'));
       copyDirRecursive(path.join(ROOT, 'data'), path.join(distDir, 'data'));
+      const ogSrc = path.join(ROOT, 'assets', 'og-preview.png');
+      if (fs.existsSync(ogSrc)) {
+        fs.copyFileSync(ogSrc, path.join(distDir, 'og-preview.png'));
+      }
     },
   };
 }

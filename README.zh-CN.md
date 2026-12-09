@@ -6,23 +6,27 @@
 <p>围绕 <strong>Google Nano Banana 3</strong>（<code>gemini-nano-banana-3</code>，社区常称 Neon Banana）原生<strong>图层分解（Layer Decomposition）</strong>新玩法打造的精选开源画廊、Prompt 配方、拆层 CLI 与轻量 3D 引擎合集。</p>
 
 <p>
+  <a href="https://neoxue-ai.github.io/awesome-nano-banana-3d/?lang=zh"><strong>🚀 在线体验 3D 画廊</strong></a> ·
+  <a href="https://neoxue-ai.github.io/awesome-nano-banana-3d/?studio=1&lang=zh"><strong>🛠️ 打开 DIY 3D 工坊</strong></a> ·
   <a href="README.md">English</a> ·
   <a href="README.zh-CN.md"><strong>简体中文</strong></a> ·
   <a href="CONTRIBUTING.md">提交你的 3D 作品 (PR)</a>
 </p>
 
 <p>
-  <img src="https://img.shields.io/badge/Awesome-Nano%20Banana%203D-eaff4a?style=flat-square&labelColor=09090b" alt="Awesome Nano Banana 3D" />
+  <a href="https://neoxue-ai.github.io/awesome-nano-banana-3d/?lang=zh"><img src="https://img.shields.io/badge/在线体验-3D%20交互画廊-eaff4a?style=flat-square&labelColor=09090b" alt="在线体验 3D 画廊" /></a>
   <img src="https://img.shields.io/badge/Model-gemini--nano--banana--3-38bdf8?style=flat-square&labelColor=09090b" alt="Nano Banana 3" />
   <img src="https://img.shields.io/badge/精选%203D%20场景-5-22c55e?style=flat-square&labelColor=09090b" alt="场景数量" />
-  <img src="https://img.shields.io/badge/运行时-%3C40KB%20零WebGL依赖-a855f7?style=flat-square&labelColor=09090b" alt="极简轻量" />
-  <img src="https://img.shields.io/badge/License-MIT-f4f4f5?style=flat-square&labelColor=09090b" alt="MIT 协议" />
+  <img src="https://img.shields.io/badge/运行时-%3C25KB%20零WebGL依赖-a855f7?style=flat-square&labelColor=09090b" alt="极简轻量" />
+  <a href="https://github.com/NeoXue-ai/awesome-nano-banana-3d/blob/main/LICENSE"><img src="https://img.shields.io/badge/License-MIT-f4f4f5?style=flat-square&labelColor=09090b" alt="MIT 协议" /></a>
 </p>
 
 </div>
 
 <p align="center">
-  <img src="assets/hero-demo.gif" alt="Awesome Nano Banana 3D — 多层 3D 视差与分层爆炸视图演示" width="760" />
+  <a href="https://neoxue-ai.github.io/awesome-nano-banana-3d/?explode=1&lang=zh">
+    <img src="assets/hero-demo.gif" alt="Awesome Nano Banana 3D — 多层 3D 视差与分层爆炸视图演示" width="780" />
+  </a>
 </p>
 
 ---
@@ -45,13 +49,13 @@
 
 <table>
   <tr>
-    <td align="center" width="33%"><a href="#-live-3d-gallery--diy-studio"><img src="scenes/alpine-paper-diorama/preview.png" alt="极光雪山立体剪纸灯箱" width="240" /></a><br/><b>极光雪山立体剪纸灯箱</b><br/><code>papercut</code> · <sub>5 层透明 PNG</sub></td>
-    <td align="center" width="33%"><a href="#-live-3d-gallery--diy-studio"><img src="scenes/deep-sea-observatory/preview.png" alt="深海荧光观测舱" width="240" /></a><br/><b>深海荧光观测舱</b><br/><code>scifi</code> · <sub>5 层透明 PNG</sub></td>
-    <td align="center" width="33%"><a href="#-live-3d-gallery--diy-studio"><img src="scenes/floating-torii-island/preview.png" alt="云海浮岛鸟居" width="240" /></a><br/><b>云海浮岛鸟居</b><br/><code>diorama</code> · <sub>5 层透明 PNG</sub></td>
+    <td align="center" width="33%"><a href="https://neoxue-ai.github.io/awesome-nano-banana-3d/?scene=alpine-paper-diorama&explode=1&lang=zh"><img src="scenes/alpine-paper-diorama/preview.png" alt="极光雪山立体剪纸灯箱" width="240" /></a><br/><b><a href="https://neoxue-ai.github.io/awesome-nano-banana-3d/?scene=alpine-paper-diorama&explode=1&lang=zh">极光雪山立体剪纸灯箱</a></b><br/><code>papercut</code> · <sub>5 层透明 PNG</sub></td>
+    <td align="center" width="33%"><a href="https://neoxue-ai.github.io/awesome-nano-banana-3d/?scene=deep-sea-observatory&explode=1&lang=zh"><img src="scenes/deep-sea-observatory/preview.png" alt="深海荧光观测舱" width="240" /></a><br/><b><a href="https://neoxue-ai.github.io/awesome-nano-banana-3d/?scene=deep-sea-observatory&explode=1&lang=zh">深海荧光观测舱</a></b><br/><code>scifi</code> · <sub>5 层透明 PNG</sub></td>
+    <td align="center" width="33%"><a href="https://neoxue-ai.github.io/awesome-nano-banana-3d/?scene=floating-torii-island&explode=1&lang=zh"><img src="scenes/floating-torii-island/preview.png" alt="云海浮岛鸟居" width="240" /></a><br/><b><a href="https://neoxue-ai.github.io/awesome-nano-banana-3d/?scene=floating-torii-island&explode=1&lang=zh">云海浮岛鸟居</a></b><br/><code>diorama</code> · <sub>5 层透明 PNG</sub></td>
   </tr>
   <tr>
-    <td align="center" width="33%"><a href="#-live-3d-gallery--diy-studio"><img src="scenes/neon-tokyo-alley/preview.png" alt="雨夜新东京霓虹巷" width="240" /></a><br/><b>雨夜新东京霓虹巷</b><br/><code>cyberpunk</code> · <sub>5 层透明 PNG</sub></td>
-    <td align="center" width="33%"><a href="#-live-3d-gallery--diy-studio"><img src="scenes/swiss-vinyl-editorial/preview.png" alt="新瑞士黑胶立体海报" width="240" /></a><br/><b>新瑞士黑胶立体海报</b><br/><code>editorial</code> · <sub>5 层透明 PNG</sub></td>
+    <td align="center" width="33%"><a href="https://neoxue-ai.github.io/awesome-nano-banana-3d/?scene=neon-tokyo-alley&explode=1&lang=zh"><img src="scenes/neon-tokyo-alley/preview.png" alt="雨夜新东京霓虹巷" width="240" /></a><br/><b><a href="https://neoxue-ai.github.io/awesome-nano-banana-3d/?scene=neon-tokyo-alley&explode=1&lang=zh">雨夜新东京霓虹巷</a></b><br/><code>cyberpunk</code> · <sub>5 层透明 PNG</sub></td>
+    <td align="center" width="33%"><a href="https://neoxue-ai.github.io/awesome-nano-banana-3d/?scene=swiss-vinyl-editorial&explode=1&lang=zh"><img src="scenes/swiss-vinyl-editorial/preview.png" alt="新瑞士黑胶立体海报" width="240" /></a><br/><b><a href="https://neoxue-ai.github.io/awesome-nano-banana-3d/?scene=swiss-vinyl-editorial&explode=1&lang=zh">新瑞士黑胶立体海报</a></b><br/><code>editorial</code> · <sub>5 层透明 PNG</sub></td>
     <td width="33%"></td>
   </tr>
 </table>
@@ -76,7 +80,7 @@
 只需 10 秒即可在本地跑起完整交互画廊，仓库同时内置 `.github/workflows/deploy.yml`，在 GitHub 仓库开启 Pages 即可自动上线：
 
 ```bash
-git clone https://github.com/<your-username>/awesome-nano-banana-3d.git
+git clone https://github.com/NeoXue-ai/awesome-nano-banana-3d.git
 cd awesome-nano-banana-3d
 npm install
 npm run dev
