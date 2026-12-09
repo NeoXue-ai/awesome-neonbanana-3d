@@ -1,0 +1,58 @@
+{
+  "id": "kyoto-lantern-bridge",
+  "title": "Kyoto Lantern River",
+  "titleZh": "千灯古桥夜行",
+  "category": "anime",
+  "accent": "#fbbf24",
+  "ambientGlow": "rgba(251, 191, 36, 0.26)",
+  "aspectRatio": "3/4",
+  "maxTilt": 16,
+  "explodeSpread": 78,
+  "perspective": 1250,
+  "author": {
+    "name": "Neo Xue",
+    "github": "NeoXue-ai"
+  },
+  "model": "gemini-nano-banana-3",
+  "sourceType": "nano-banana-3-native",
+  "prompt": "Masterpiece Makoto Shinkai and Studio Ghibli anime film still, vertical 3:4 portrait composition with strong 4-plane depth separation: young girl in a crimson kimono standing beside a weathered wooden bridge railing overlooking glowing riverside bathhouses, warm floating river lanterns, misty forested mountains, and a starry Milky Way sky filled with golden sky lanterns.",
+  "decompositionNotes": "100% real gemini-nano-banana-3 peel-back clean plates + semantic alpha matte extraction: unobstructed wooden bridge behind the girl and seamless starry mountain valley behind the bathhouses.",
+  "layers": [
+    {
+      "file": "layer-0.png",
+      "label": "Milky Way & Sky Lanterns",
+      "labelZh": "星河天灯远山",
+      "depth": -115,
+      "scale": 1.16,
+      "opacity": 1,
+      "blendMode": "normal"
+    },
+    {
+      "file": "layer-1.png",
+      "label": "Lantern River & Bathhouses",
+      "labelZh": "灯火河岸汤屋",
+      "depth": -42,
+      "scale": 1.09,
+      "opacity": 1,
+      "blendMode": "normal"
+    },
+    {
+      "file": "layer-2.png",
+      "label": "Wooden Bridge Railing",
+      "labelZh": "古木桥栏栈道",
+      "depth": 46,
+      "scale": 1.04,
+      "opacity": 1,
+      "blendMode": "normal"
+    },
+    {
+      "file": "layer-3.png",
+      "label": "Girl in Crimson Kimono",
+      "labelZh": "红衣和服少女",
+      "depth": 122,
+      "scale": 1.01,
+      "opacity": 1,
+      "blendMode": "normal"
+    }
+  ]
+}

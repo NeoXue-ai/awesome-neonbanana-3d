@@ -13,9 +13,11 @@ export interface CopyDict {
   ctaStudio: string;
   ctaExplode: string;
   ctaAssemble: string;
+  ctaReel: string;
   ctaInspect: string;
   heroHintTilt: string;
   heroHintExplode: string;
+  heroHintReel: string;
   layerStripHint: string;
   galleryEyebrow: string;
   galleryTitle: string;
@@ -39,6 +41,7 @@ export interface CopyDict {
   cliTitle: string;
   modeTilt: string;
   modeExplode: string;
+  modeReel: string;
   modeScroll: string;
   spreadLabel: string;
   tiltLabel: string;
@@ -81,9 +84,11 @@ export const COPY: Record<Lang, CopyDict> = {
     ctaStudio: 'Open DIY Studio',
     ctaExplode: 'Explode Layers',
     ctaAssemble: 'Assemble 3D',
+    ctaReel: '2.5D Cinema Reel',
     ctaInspect: 'Full Inspector',
     heroHintTilt: 'Move pointer to tilt · Hover slices below to spotlight',
     heroHintExplode: 'Drag across canvas to orbit the exploded 3D stack',
+    heroHintReel: 'Playing 2.5D Cinema Parallax Drift · Zero AI Morphing',
     layerStripHint: 'Hover any layer to spotlight in Z-space',
     galleryEyebrow: 'CURATED MULTI-PLANE SHOWCASE',
     galleryTitle: 'Interactive 3D Gallery',
@@ -107,6 +112,7 @@ export const COPY: Record<Lang, CopyDict> = {
     cliTitle: 'Decompose via Nano Banana 3 CLI',
     modeTilt: 'Tilt 3D',
     modeExplode: 'Exploded Stack',
+    modeReel: '2.5D Cinema Reel',
     modeScroll: 'Scroll Parallax',
     spreadLabel: 'Explode Spread',
     tiltLabel: 'Tilt Intensity',
@@ -147,9 +153,11 @@ export const COPY: Record<Lang, CopyDict> = {
     ctaStudio: '打开 DIY 3D 工坊',
     ctaExplode: '一键分层爆炸',
     ctaAssemble: '合拢为 3D',
+    ctaReel: '2.5D 电影运镜',
     ctaInspect: '进入全功能舞台',
     heroHintTilt: '移动鼠标感受 3D 视差 · 悬停下方切片单独点亮图层',
     heroHintExplode: '在画布上左右拖动，自由旋转观察分层爆炸结构',
+    heroHintReel: '正在播放 2.5D 电影运镜视差 · 零 AI 变形',
     layerStripHint: '悬停任意图层缩略图，在三维空间中单独聚焦',
     galleryEyebrow: '精选多层 3D 示范作品',
     galleryTitle: '可交互 3D 画廊墙',
@@ -173,6 +181,7 @@ export const COPY: Record<Lang, CopyDict> = {
     cliTitle: '命令行一键拆层 (Nano Banana 3 CLI)',
     modeTilt: '3D 倾斜视差',
     modeExplode: '分层爆炸视图',
+    modeReel: '2.5D 电影运镜',
     modeScroll: '滚动视差剧场',
     spreadLabel: '分层展开间距',
     tiltLabel: '倾斜幅度',

@@ -42,6 +42,7 @@ export class InspectorModal {
           <div class="nb-mode-tabs" role="tablist">
             <button type="button" class="nb-mode-tab${initialMode === 'tilt' ? ' is-active' : ''}" data-mode="tilt">${t.modeTilt}</button>
             <button type="button" class="nb-mode-tab${initialMode === 'explode' ? ' is-active' : ''}" data-mode="explode">${t.modeExplode}</button>
+            <button type="button" class="nb-mode-tab${initialMode === 'reel' ? ' is-active' : ''}" data-mode="reel">${t.modeReel}</button>
             <button type="button" class="nb-mode-tab${initialMode === 'scroll' ? ' is-active' : ''}" data-mode="scroll">${t.modeScroll}</button>
           </div>
 

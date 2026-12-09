@@ -1,4 +1,5 @@
 export const ALLOWED_CATEGORIES = [
+  'anime',
   'cyberpunk',
   'diorama',
   'scifi',

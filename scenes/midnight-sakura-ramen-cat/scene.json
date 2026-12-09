@@ -1,0 +1,58 @@
+{
+  "id": "midnight-sakura-ramen-cat",
+  "title": "Midnight Sakura Ramen",
+  "titleZh": "樱夜拉面花猫",
+  "category": "diorama",
+  "accent": "#fb7185",
+  "ambientGlow": "rgba(251, 113, 133, 0.25)",
+  "aspectRatio": "3/4",
+  "maxTilt": 16,
+  "explodeSpread": 78,
+  "perspective": 1250,
+  "author": {
+    "name": "Neo Xue",
+    "github": "NeoXue-ai"
+  },
+  "model": "gemini-nano-banana-3",
+  "sourceType": "nano-banana-3-native",
+  "prompt": "Heartwarming Makoto Shinkai anime diorama in vertical 3:4 portrait with 4-plane depth separation: fluffy calico cat sitting on a polished wooden counter next to a steaming bowl of golden ramen, framed by overhanging sakura cherry blossom branches and glowing drifting petals, cozy lantern-lit wooden ramen shop facade, and starry midnight Kyoto cobblestone alley.",
+  "decompositionNotes": "100% real gemini-nano-banana-3 4-plane peel-back decomposition with unobstructed wooden counter and ramen bowl behind the cat plus clean midnight cobblestone alley backdrop.",
+  "layers": [
+    {
+      "file": "layer-0.png",
+      "label": "Starry Midnight Alley",
+      "labelZh": "星空石板古巷",
+      "depth": -114,
+      "scale": 1.16,
+      "opacity": 1,
+      "blendMode": "normal"
+    },
+    {
+      "file": "layer-1.png",
+      "label": "Lantern Ramen Facade",
+      "labelZh": "暖光木质拉面屋",
+      "depth": -44,
+      "scale": 1.09,
+      "opacity": 1,
+      "blendMode": "normal"
+    },
+    {
+      "file": "layer-2.png",
+      "label": "Counter & Steaming Ramen",
+      "labelZh": "木吧台与热气拉面",
+      "depth": 46,
+      "scale": 1.04,
+      "opacity": 1,
+      "blendMode": "normal"
+    },
+    {
+      "file": "layer-3.png",
+      "label": "Calico Cat & Sakura",
+      "labelZh": "三花猫与飘落樱枝",
+      "depth": 124,
+      "scale": 1.01,
+      "opacity": 1,
+      "blendMode": "normal"
+    }
+  ]
+}

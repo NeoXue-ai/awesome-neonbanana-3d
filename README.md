@@ -2,12 +2,12 @@
 
 <h1>🍌 Awesome Nano Banana 3D</h1>
 
-<p><strong>Multi-Layer Stitched 3D Images · Interactive Exploded-Layer Gallery · Zero-Backend DIY Studio</strong></p>
+<p><strong>Multi-Layer Stitched 3D Images · 2.5D Cinema Reel · Interactive Exploded-Layer Gallery · Zero-Backend DIY Studio</strong></p>
 <p>Curated artworks, prompt blueprints, CLI tooling, and open-source 2.5D/3D engines built around <strong>Google Nano Banana 3</strong> (<code>gemini-nano-banana-3</code> / Neon Banana) native <strong>Layer Decomposition</strong>.</p>
 
 <p>
-  <a href="https://neonbanana.xyz/3d"><strong>🚀 Live 3D Gallery (neonbanana.xyz/3d)</strong></a> ·
-  <a href="https://neonbanana.xyz/3d?studio=1"><strong>🛠️ DIY 3D Studio</strong></a> ·
+  <a href="https://neonbanana.xyz/nano-banana-3d-layers"><strong>🚀 Live 3D Gallery (neonbanana.xyz)</strong></a> ·
+  <a href="https://neonbanana.xyz/nano-banana-3d-layers?studio=1"><strong>🛠️ DIY 3D Studio</strong></a> ·
   <a href="https://neonbanana.xyz"><strong>⚡ NeonBanana AI Studio</strong></a> ·
   <a href="README.md"><strong>English</strong></a> ·
   <a href="README.zh-CN.md">简体中文</a> ·
@@ -15,7 +15,7 @@
 </p>
 
 <p>
-  <a href="https://neonbanana.xyz/3d"><img src="https://img.shields.io/badge/Live%20Demo-neonbanana.xyz%2F3d-e5ff00?style=flat-square&labelColor=050608" alt="Live 3D Gallery on neonbanana.xyz" /></a>
+  <a href="https://neonbanana.xyz/nano-banana-3d-layers"><img src="https://img.shields.io/badge/Live%20Demo-neonbanana.xyz-e5ff00?style=flat-square&labelColor=050608" alt="Live 3D Gallery on neonbanana.xyz" /></a>
   <img src="https://img.shields.io/badge/Model-gemini--nano--banana--3-38bdf8?style=flat-square&labelColor=050608" alt="Nano Banana 3" />
   <img src="https://img.shields.io/badge/Curated%203D%20Scenes-5-22c55e?style=flat-square&labelColor=050608" alt="Scenes count" />
   <img src="https://img.shields.io/badge/Runtime-%3C25KB%20Zero--WebGL-a855f7?style=flat-square&labelColor=050608" alt="Lightweight Runtime" />
@@ -25,7 +25,7 @@
 </div>
 
 <p align="center">
-  <a href="https://neonbanana.xyz/3d?explode=1">
+  <a href="https://neonbanana.xyz/nano-banana-3d-layers?explode=1">
     <img src="assets/hero-demo.gif" alt="Awesome Nano Banana 3D — Interactive Multi-Layer 3D Tilt & Exploded View Demo" width="780" />
   </a>
 </p>
@@ -37,48 +37,54 @@
 **Nano Banana 3** (launched December 2026) introduced native **Layer Decomposition** — splitting a single flat illustration or photograph into **3–6 full-canvas registered RGBA PNGs** with automatically inpainted backdrops (`Layer 0`) and isolated foreground subjects.
 
 Stack those transparent slices along the Z-axis and any static AI image becomes a **living 3D diorama**:
-- **60fps Tactile 3D Tilt & Gyroscope Parallax** — reacts smoothly to mouse movement, touch drag, and mobile tilt with dynamic specular sheen.
+- **Zero-AI-Morphing 2.5D Cinema Reel** — smooth theatrical dolly-in + figure-8 parallax camera drift over real painted brushstrokes.
 - **One-Click Exploded Layer View** — pull a 2D composition apart into floating isometric glass planes to inspect every layer's Z-depth and alpha cutout.
-- **Scroll-Driven Parallax Theatre** — preview cinematic scroll storytelling powered by differential plane velocities.
+- **60fps Tactile 3D Tilt & Gyroscope Parallax** — reacts smoothly to mouse movement, touch drag, and mobile tilt with dynamic specular sheen.
 - **Drop-In DIY Studio & Standalone Export** — drag your own Nano Banana 3 PNG layers into the browser, tune Z-depths, and export a **< 6KB self-contained `.html` 3D card** or a PR-ready `scene.json`.
+
+<p align="center">
+  <a href="https://neonbanana.xyz/nano-banana-3d-layers?scene=kyoto-lantern-bridge&explode=1">
+    <img src="assets/breakdown-workflow.png" alt="Nano Banana 3 1+4 Multi-Layer RGBA Decomposition Workflow" width="780" />
+  </a>
+</p>
 
 ---
 
-## 🖼️ Interactive Showcase Gallery
+## 🖼️ Interactive 3D Showcase (100% Real `gemini-nano-banana-3`)
 
-> **Note:** The starter collection below ships out-of-the-box with 5 multi-plane RGBA showcase packs so you can experience assembled 3D tilt, exploded view, and scroll parallax immediately. Run `npm run decompose` or open a PR to add native Nano Banana 3 decomposed artworks!
+> **Every artwork below was generated and peel-back decomposed directly with `gemini-nano-banana-3` into 4 pixel-aligned full-canvas RGBA PNG layers** (with complete inpainted backdrops behind occluded subjects!). Click any card to launch it exploded in 3D on **[neonbanana.xyz/nano-banana-3d-layers](https://neonbanana.xyz/nano-banana-3d-layers)**.
 
 <table>
   <tr>
-    <td align="center" width="33%"><a href="https://neonbanana.xyz/3d?scene=alpine-paper-diorama&explode=1"><img src="scenes/alpine-paper-diorama/preview.png" alt="Alpine Paper Shadowbox" width="240" /></a><br/><b><a href="https://neonbanana.xyz/3d?scene=alpine-paper-diorama&explode=1">Alpine Paper Shadowbox</a></b><br/><code>papercut</code> · <sub>5 RGBA layers</sub></td>
-    <td align="center" width="33%"><a href="https://neonbanana.xyz/3d?scene=deep-sea-observatory&explode=1"><img src="scenes/deep-sea-observatory/preview.png" alt="Deep Sea Observatory" width="240" /></a><br/><b><a href="https://neonbanana.xyz/3d?scene=deep-sea-observatory&explode=1">Deep Sea Observatory</a></b><br/><code>scifi</code> · <sub>5 RGBA layers</sub></td>
-    <td align="center" width="33%"><a href="https://neonbanana.xyz/3d?scene=floating-torii-island&explode=1"><img src="scenes/floating-torii-island/preview.png" alt="Floating Torii Island" width="240" /></a><br/><b><a href="https://neonbanana.xyz/3d?scene=floating-torii-island&explode=1">Floating Torii Island</a></b><br/><code>diorama</code> · <sub>5 RGBA layers</sub></td>
+    <td align="center" width="33%"><a href="https://neonbanana.xyz/nano-banana-3d-layers?scene=cyber-shibuya-samurai&explode=1"><img src="scenes/cyber-shibuya-samurai/preview.png" alt="Cyber Shibuya Ronin" width="240" /></a><br/><b><a href="https://neonbanana.xyz/nano-banana-3d-layers?scene=cyber-shibuya-samurai&explode=1">Cyber Shibuya Ronin</a></b><br/><code>cyberpunk</code> · <sub>4 RGBA layers</sub></td>
+    <td align="center" width="33%"><a href="https://neonbanana.xyz/nano-banana-3d-layers?scene=jade-dragon-sanctuary&explode=1"><img src="scenes/jade-dragon-sanctuary/preview.png" alt="Jade Dragon Sanctuary" width="240" /></a><br/><b><a href="https://neonbanana.xyz/nano-banana-3d-layers?scene=jade-dragon-sanctuary&explode=1">Jade Dragon Sanctuary</a></b><br/><code>fantasy</code> · <sub>4 RGBA layers</sub></td>
+    <td align="center" width="33%"><a href="https://neonbanana.xyz/nano-banana-3d-layers?scene=kyoto-lantern-bridge&explode=1"><img src="scenes/kyoto-lantern-bridge/preview.png" alt="Kyoto Lantern River" width="240" /></a><br/><b><a href="https://neonbanana.xyz/nano-banana-3d-layers?scene=kyoto-lantern-bridge&explode=1">Kyoto Lantern River</a></b><br/><code>anime</code> · <sub>4 RGBA layers</sub></td>
   </tr>
   <tr>
-    <td align="center" width="33%"><a href="https://neonbanana.xyz/3d?scene=neon-tokyo-alley&explode=1"><img src="scenes/neon-tokyo-alley/preview.png" alt="Neon Tokyo Rain Alley" width="240" /></a><br/><b><a href="https://neonbanana.xyz/3d?scene=neon-tokyo-alley&explode=1">Neon Tokyo Rain Alley</a></b><br/><code>cyberpunk</code> · <sub>5 RGBA layers</sub></td>
-    <td align="center" width="33%"><a href="https://neonbanana.xyz/3d?scene=swiss-vinyl-editorial&explode=1"><img src="scenes/swiss-vinyl-editorial/preview.png" alt="Swiss Vinyl Edition 03" width="240" /></a><br/><b><a href="https://neonbanana.xyz/3d?scene=swiss-vinyl-editorial&explode=1">Swiss Vinyl Edition 03</a></b><br/><code>editorial</code> · <sub>5 RGBA layers</sub></td>
+    <td align="center" width="33%"><a href="https://neonbanana.xyz/nano-banana-3d-layers?scene=midnight-sakura-ramen-cat&explode=1"><img src="scenes/midnight-sakura-ramen-cat/preview.png" alt="Midnight Sakura Ramen" width="240" /></a><br/><b><a href="https://neonbanana.xyz/nano-banana-3d-layers?scene=midnight-sakura-ramen-cat&explode=1">Midnight Sakura Ramen</a></b><br/><code>diorama</code> · <sub>4 RGBA layers</sub></td>
+    <td align="center" width="33%"><a href="https://neonbanana.xyz/nano-banana-3d-layers?scene=orbital-crystal-astronaut&explode=1"><img src="scenes/orbital-crystal-astronaut/preview.png" alt="Orbital Crystal Drift" width="240" /></a><br/><b><a href="https://neonbanana.xyz/nano-banana-3d-layers?scene=orbital-crystal-astronaut&explode=1">Orbital Crystal Drift</a></b><br/><code>scifi</code> · <sub>4 RGBA layers</sub></td>
     <td width="33%"></td>
   </tr>
 </table>
 
 ### Depth Stack Anatomy
 
-- **Alpine Paper Shadowbox** — [`scenes/alpine-paper-diorama/scene.json`](scenes/alpine-paper-diorama/scene.json)
-  - Depth stack: `L0: Aurora Backplate (-118px)` → `L1: Alpine Snow Peaks (-54px)` → `L2: Pine Ridge & Lake (+4px)` → `L3: Backlit A-Frame Cabin (+66px)` → `L4: Pine Vignette & Snow (+132px)`
-- **Deep Sea Observatory** — [`scenes/deep-sea-observatory/scene.json`](scenes/deep-sea-observatory/scene.json)
-  - Depth stack: `L0: Abyssal God-Rays (-118px)` → `L1: Bioluminescent Whale (-46px)` → `L2: Coral & Jellyfish (+12px)` → `L3: Brass Porthole Frame (+76px)` → `L4: Bubbles & Plankton (+132px)`
-- **Floating Torii Island** — [`scenes/floating-torii-island/scene.json`](scenes/floating-torii-island/scene.json)
-  - Depth stack: `L0: Twilight Cloud Sea (-112px)` → `L1: Sunlit Clouds & Cranes (-50px)` → `L2: Mossy Floating Island (+6px)` → `L3: Vermilion Torii & Lanterns (+68px)` → `L4: Drifting Sakura Petals (+130px)`
-- **Neon Tokyo Rain Alley** — [`scenes/neon-tokyo-alley/scene.json`](scenes/neon-tokyo-alley/scene.json)
-  - Depth stack: `L0: Midnight Megacity (-110px)` → `L1: Neon Kanji Billboards (-48px)` → `L2: Monorail Overpass (+8px)` → `L3: Banana Ramen Stall (+70px)` → `L4: Rain & Lens Bokeh (+128px)`
-- **Swiss Vinyl Edition 03** — [`scenes/swiss-vinyl-editorial/scene.json`](scenes/swiss-vinyl-editorial/scene.json)
-  - Depth stack: `L0: Chiaroscuro Concrete (-110px)` → `L1: Swiss Grid & Arc (-46px)` → `L2: Glossy Vinyl & Sleeve (+12px)` → `L3: Editorial Typography (+72px)` → `L4: Optical Glass Prism (+128px)`
+- **Cyber Shibuya Ronin** — [`scenes/cyber-shibuya-samurai/scene.json`](scenes/cyber-shibuya-samurai/scene.json)
+  - Depth stack: `L0: Lightning Megatower Sky (-116px)` → `L1: Holographic Koi Canyon (-44px)` → `L2: Wet Rooftop Parapet (+48px)` → `L3: Cyber Ronin & Katana (+124px)`
+- **Jade Dragon Sanctuary** — [`scenes/jade-dragon-sanctuary/scene.json`](scenes/jade-dragon-sanctuary/scene.json)
+  - Depth stack: `L0: Full Moon & Cloud Sea (-118px)` → `L1: Cliffside Celestial Palace (-44px)` → `L2: White-Jade Eastern Dragon (+46px)` → `L3: Crimson Pine & Talismans (+124px)`
+- **Kyoto Lantern River** — [`scenes/kyoto-lantern-bridge/scene.json`](scenes/kyoto-lantern-bridge/scene.json)
+  - Depth stack: `L0: Milky Way & Sky Lanterns (-115px)` → `L1: Lantern River & Bathhouses (-42px)` → `L2: Wooden Bridge Railing (+46px)` → `L3: Girl in Crimson Kimono (+122px)`
+- **Midnight Sakura Ramen** — [`scenes/midnight-sakura-ramen-cat/scene.json`](scenes/midnight-sakura-ramen-cat/scene.json)
+  - Depth stack: `L0: Starry Midnight Alley (-114px)` → `L1: Lantern Ramen Facade (-44px)` → `L2: Counter & Steaming Ramen (+46px)` → `L3: Calico Cat & Sakura (+124px)`
+- **Orbital Crystal Drift** — [`scenes/orbital-crystal-astronaut/scene.json`](scenes/orbital-crystal-astronaut/scene.json)
+  - Depth stack: `L0: Emerald & Gold Nebula (-120px)` → `L1: Ringed Turquoise Planet (-48px)` → `L2: Crystal Asteroid Ring (+48px)` → `L3: Gold-Visor Astronaut (+126px)`
 
 ---
 
 ## 🚀 Live 3D Gallery & DIY Studio
 
-Try the interactive museum gallery & drag-and-drop DIY studio live at **[neonbanana.xyz/3d](https://neonbanana.xyz/3d)** (powered by [NeonBanana.xyz](https://neonbanana.xyz)), or run it locally in 10 seconds:
+Try the interactive museum gallery & drag-and-drop DIY studio live at **[neonbanana.xyz/nano-banana-3d-layers](https://neonbanana.xyz/nano-banana-3d-layers)** (powered by [NeonBanana.xyz](https://neonbanana.xyz)), or run it locally in 10 seconds:
 
 ```bash
 git clone https://github.com/NeoXue-ai/awesome-nano-banana-3d.git
@@ -87,22 +93,24 @@ npm install
 npm run dev
 ```
 
-### Turn Any Image into a Multi-Layer 3D Scene (Nano Banana 3 CLI)
+### Turn Any Image into a Multi-Layer 3D Scene (Nano Banana 3 Peel-Back CLI)
 
 ```bash
-# Decompose a local image via gemini-nano-banana-3 and scaffold scenes/<slug>/
+# Peel-back decompose a local image via gemini-nano-banana-3 into 4 clean RGBA layers
 GEMINI_API_KEY=your_api_key npm run decompose -- \
   --slug cyber-lantern-street \
   --title "Cyber Lantern Street" \
   --category cyberpunk \
-  --layers 5 \
-  --input ./my-artwork.png
+  --input ./my-artwork.png \
+  --l3 "foreground cyberpunk samurai" \
+  --l2 "wet bridge railing" \
+  --l1 "neon canal storefronts"
 
 # Validate assets & sync READMEs
 npm run validate && npm run build-readme
 ```
 
-*(Pass `--dry-run` to inspect the exact Gemini `v1beta` Layer Decomposition request payload without spending quota.)*
+*(Also supports OpenAI/Gemini-compatible gateways via `TUZI_BASE_URL` + `TUZI_API_KEY`. Pass `--dry-run` to inspect the exact peel-back & semantic alpha matte pipeline without spending quota.)*
 
 ---
 

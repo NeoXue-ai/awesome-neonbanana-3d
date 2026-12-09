@@ -33,13 +33,13 @@ export async function loadGalleryData(): Promise<{
     })),
   }));
 
-  // Order hero-worthy iconic scenes first
+  // Order real Nano Banana 3 flagship film masterpieces first
   const priority = [
-    'swiss-vinyl-editorial',
-    'neon-tokyo-alley',
-    'deep-sea-observatory',
-    'alpine-paper-diorama',
-    'floating-torii-island',
+    'kyoto-lantern-bridge',
+    'cyber-shibuya-samurai',
+    'orbital-crystal-astronaut',
+    'jade-dragon-sanctuary',
+    'midnight-sakura-ramen-cat',
   ];
   scenes.sort((a, b) => {
     const ia = priority.indexOf(a.id);

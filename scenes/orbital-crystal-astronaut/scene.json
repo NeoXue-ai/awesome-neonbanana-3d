@@ -1,0 +1,58 @@
+{
+  "id": "orbital-crystal-astronaut",
+  "title": "Orbital Crystal Drift",
+  "titleZh": "晶碎星云宇航员",
+  "category": "scifi",
+  "accent": "#38bdf8",
+  "ambientGlow": "rgba(56, 189, 248, 0.28)",
+  "aspectRatio": "3/4",
+  "maxTilt": 17,
+  "explodeSpread": 82,
+  "perspective": 1250,
+  "author": {
+    "name": "Neo Xue",
+    "github": "NeoXue-ai"
+  },
+  "model": "gemini-nano-banana-3",
+  "sourceType": "nano-banana-3-native",
+  "prompt": "IMAX sci-fi cinema concept art vertical 3:4 portrait with 4-plane depth separation: weightless astronaut with reflective gold helmet visor floating in foreground, sweeping arc of shattered translucent glowing cyan crystal shards and asteroids, ringed turquoise gas giant planet in midground, and swirling emerald-and-gold cosmic nebula.",
+  "decompositionNotes": "100% real gemini-nano-banana-3 4-plane peel-back decomposition separating pure nebula, intact ringed gas giant, crystalline asteroid belt, and floating astronaut.",
+  "layers": [
+    {
+      "file": "layer-0.png",
+      "label": "Emerald & Gold Nebula",
+      "labelZh": "翡翠金星云深空",
+      "depth": -120,
+      "scale": 1.17,
+      "opacity": 1,
+      "blendMode": "normal"
+    },
+    {
+      "file": "layer-1.png",
+      "label": "Ringed Turquoise Planet",
+      "labelZh": "青色巨型光环行星",
+      "depth": -48,
+      "scale": 1.09,
+      "opacity": 1,
+      "blendMode": "normal"
+    },
+    {
+      "file": "layer-2.png",
+      "label": "Crystal Asteroid Ring",
+      "labelZh": "晶碎陨石与悬浮水晶",
+      "depth": 48,
+      "scale": 1.04,
+      "opacity": 1,
+      "blendMode": "normal"
+    },
+    {
+      "file": "layer-3.png",
+      "label": "Gold-Visor Astronaut",
+      "labelZh": "失重金面罩宇航员",
+      "depth": 126,
+      "scale": 1.01,
+      "opacity": 1,
+      "blendMode": "normal"
+    }
+  ]
+}

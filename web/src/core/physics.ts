@@ -51,12 +51,13 @@ export interface LayerTransformInput {
   totalLayers: number;
   depth: number;
   scale: number;
-  mode: 'tilt' | 'explode' | 'scroll';
+  mode: 'tilt' | 'explode' | 'reel' | 'scroll';
   explodeAmount: number; // 0..1
   explodeSpread: number; // px per step
   pointerX: number; // -1..1
   pointerY: number; // -1..1
   scrollProgress: number; // -1..1
+  reelTime?: number;
   spotlightIndex: number | null;
 }
 
@@ -80,12 +81,30 @@ export function computeLayerTransform(input: LayerTransformInput): LayerTransfor
     pointerX,
     pointerY,
     scrollProgress,
+    reelTime = 0,
     spotlightIndex,
   } = input;
 
   const centeredIndex = index - (totalLayers - 1) / 2;
   const focused = spotlightIndex !== null && spotlightIndex === index;
   const dimmed = spotlightIndex !== null && spotlightIndex !== index;
+
+  if (mode === 'reel') {
+    // Zero-AI-morphing 2.5D theatrical camera dolly + figure-8 parallax pan
+    const depthRatio = depth / 115;
+    const panX = Math.sin(reelTime * 0.72) * 26 * depthRatio;
+    const panY = Math.sin(reelTime * 1.44) * 11 * depthRatio;
+    const dolly = (Math.sin(reelTime * 0.55 - 0.6) * 0.5 + 0.5) * 0.085;
+    const layerZoom = scale + dolly * (0.45 + Math.max(0, depthRatio + 1) * 0.45);
+    const translateZ = depth * 0.45 + (focused ? 24 : 0);
+    return {
+      translateX: Number(panX.toFixed(2)),
+      translateY: Number(panY.toFixed(2)),
+      translateZ: Number(translateZ.toFixed(2)),
+      scale: Number(layerZoom.toFixed(4)),
+      dimmed,
+    };
+  }
 
   if (mode === 'explode' || explodeAmount > 0.001) {
     const t = mode === 'explode' ? clamp(explodeAmount, 0, 1) : clamp(explodeAmount, 0, 1);

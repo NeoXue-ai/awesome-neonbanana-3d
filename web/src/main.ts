@@ -12,7 +12,7 @@ class AwesomeNanoBananaApp {
   private resources: AwesomeResources | null = null;
   private lang: Lang = this.detectInitialLang();
   private activeHeroIndex = 0;
-  private heroExploded = false;
+  private heroMode: 'tilt' | 'explode' | 'reel' = 'reel';
   private activeCategory = 'all';
 
   private heroStage: Stage3D | null = null;
@@ -62,7 +62,9 @@ class AwesomeNanoBananaApp {
         if (idx >= 0) this.activeHeroIndex = idx;
       }
       if (params.get('explode') === '1') {
-        this.heroExploded = true;
+        this.heroMode = 'explode';
+      } else if (params.get('tilt') === '1') {
+        this.heroMode = 'tilt';
       }
 
       document.documentElement.lang = this.lang === 'zh' ? 'zh-CN' : 'en';
@@ -171,8 +173,11 @@ class AwesomeNanoBananaApp {
 
               <div class="nb-hero-ctas">
                 <button type="button" class="nb-btn-primary" data-hero-explode>
-                  <span class="nb-btn-glyph" aria-hidden="true">${this.heroExploded ? '▣' : '❖'}</span>
-                  <span>${this.heroExploded ? t.ctaAssemble : t.ctaExplode}</span>
+                  <span class="nb-btn-glyph" aria-hidden="true">${this.heroMode === 'explode' ? '▣' : '❖'}</span>
+                  <span>${this.heroMode === 'explode' ? t.ctaAssemble : t.ctaExplode}</span>
+                </button>
+                <button type="button" class="nb-btn-secondary${this.heroMode === 'reel' ? ' is-reel-on' : ''}" data-hero-reel>
+                  <span>▶ ${t.ctaReel}</span>
                 </button>
                 <button type="button" class="nb-btn-secondary" data-open-studio>
                   <span>${t.ctaStudio}</span>
@@ -207,7 +212,7 @@ class AwesomeNanoBananaApp {
                 <div class="nb-hero-stage-host" data-hero-stage-host></div>
                 <div class="nb-hero-caption">
                   <span class="nb-mono-pill">${this.escape(this.lang === 'zh' ? heroScene.titleZh || heroScene.title : heroScene.title)}</span>
-                  <span class="nb-caption-hint" data-hero-hint>${this.heroExploded ? t.heroHintExplode : t.heroHintTilt}</span>
+                  <span class="nb-caption-hint" data-hero-hint>${this.heroMode === 'explode' ? t.heroHintExplode : this.heroMode === 'reel' ? t.heroHintReel : t.heroHintTilt}</span>
                 </div>
               </div>
 
@@ -281,8 +286,8 @@ class AwesomeNanoBananaApp {
                           <button type="button" class="nb-card-btn" data-open-inspector="${scene.id}" data-open-mode="explode">
                             ❖ ${t.modeExplode}
                           </button>
-                          <button type="button" class="nb-card-btn nb-card-btn-ghost" data-open-inspector="${scene.id}" data-open-mode="scroll">
-                            ↕ ${t.modeScroll}
+                          <button type="button" class="nb-card-btn nb-card-btn-ghost" data-open-inspector="${scene.id}" data-open-mode="reel">
+                            ▶ ${t.modeReel}
                           </button>
                         </div>
                       </div>
@@ -413,7 +418,7 @@ class AwesomeNanoBananaApp {
     this.heroStage = new Stage3D({
       scene: heroScene,
       lang: this.lang,
-      mode: this.heroExploded ? 'explode' : 'tilt',
+      mode: this.heroMode,
       interactive: true,
       ambientBreathing: true,
       showLayerTags: true,
@@ -432,10 +437,10 @@ class AwesomeNanoBananaApp {
         btn.classList.remove('is-active');
       });
       btn.addEventListener('click', () => {
-        if (!this.heroExploded) {
-          this.heroExploded = true;
+        if (this.heroMode !== 'explode') {
+          this.heroMode = 'explode';
           this.heroStage?.setMode('explode');
-          this.updateHeroExplodeButton();
+          this.updateHeroModeButtons();
         }
         this.heroStage?.setSpotlight(idx);
       });
@@ -443,14 +448,21 @@ class AwesomeNanoBananaApp {
 
     // Hero Explode Toggle
     this.root.querySelector('[data-hero-explode]')?.addEventListener('click', () => {
-      this.heroExploded = !this.heroExploded;
-      this.heroStage?.setMode(this.heroExploded ? 'explode' : 'tilt');
-      this.updateHeroExplodeButton();
+      this.heroMode = this.heroMode === 'explode' ? 'tilt' : 'explode';
+      this.heroStage?.setMode(this.heroMode);
+      this.updateHeroModeButtons();
+    });
+
+    // Hero 2.5D Cinema Reel Toggle
+    this.root.querySelector('[data-hero-reel]')?.addEventListener('click', () => {
+      this.heroMode = this.heroMode === 'reel' ? 'tilt' : 'reel';
+      this.heroStage?.setMode(this.heroMode);
+      this.updateHeroModeButtons();
     });
 
     // Hero Full Inspector
     this.root.querySelector('[data-hero-inspect]')?.addEventListener('click', () => {
-      this.inspector.open(heroScene, this.lang, this.heroExploded ? 'explode' : 'tilt');
+      this.inspector.open(heroScene, this.lang, this.heroMode);
     });
 
     // Hero Scene Switcher
@@ -488,7 +500,7 @@ class AwesomeNanoBananaApp {
       btn.addEventListener('click', (e) => {
         e.stopPropagation();
         const id = btn.dataset.openInspector;
-        const mode = (btn.dataset.openMode as 'tilt' | 'explode' | 'scroll') || 'explode';
+        const mode = (btn.dataset.openMode as 'tilt' | 'explode' | 'reel' | 'scroll') || 'explode';
         const scene = this.scenes.find((s) => s.id === id);
         if (scene) this.inspector.open(scene, this.lang, mode);
       });
@@ -533,17 +545,26 @@ class AwesomeNanoBananaApp {
     }
   }
 
-  private updateHeroExplodeButton(): void {
+  private updateHeroModeButtons(): void {
     const t = COPY[this.lang];
-    const btn = this.root.querySelector('[data-hero-explode]');
+    const expBtn = this.root.querySelector('[data-hero-explode]');
+    const reelBtn = this.root.querySelector('[data-hero-reel]');
     const hint = this.root.querySelector('[data-hero-hint]');
-    if (btn) {
-      btn.innerHTML = `<span class="nb-btn-glyph" aria-hidden="true">${this.heroExploded ? '▣' : '❖'}</span><span>${
-        this.heroExploded ? t.ctaAssemble : t.ctaExplode
+    if (expBtn) {
+      expBtn.innerHTML = `<span class="nb-btn-glyph" aria-hidden="true">${this.heroMode === 'explode' ? '▣' : '❖'}</span><span>${
+        this.heroMode === 'explode' ? t.ctaAssemble : t.ctaExplode
       }</span>`;
     }
+    if (reelBtn) {
+      reelBtn.classList.toggle('is-reel-on', this.heroMode === 'reel');
+    }
     if (hint) {
-      hint.textContent = this.heroExploded ? t.heroHintExplode : t.heroHintTilt;
+      hint.textContent =
+        this.heroMode === 'explode'
+          ? t.heroHintExplode
+          : this.heroMode === 'reel'
+            ? t.heroHintReel
+            : t.heroHintTilt;
     }
   }
 

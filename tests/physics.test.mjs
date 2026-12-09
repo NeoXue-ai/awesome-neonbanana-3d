@@ -111,6 +111,43 @@ describe('3D stage physics math', () => {
     expect(fg.translateY).toBeLessThan(0);
   });
 
+  it('drives opposite-depth parallax pan and theatrical dolly zoom in reel mode', () => {
+    const bg = computeLayerTransform({
+      index: 0,
+      totalLayers: 4,
+      depth: -115,
+      scale: 1.12,
+      mode: 'reel',
+      explodeAmount: 0,
+      explodeSpread: 60,
+      pointerX: 0,
+      pointerY: 0,
+      scrollProgress: 0,
+      reelTime: 1.8,
+      spotlightIndex: 3,
+    });
+    const fg = computeLayerTransform({
+      index: 3,
+      totalLayers: 4,
+      depth: 122,
+      scale: 1.04,
+      mode: 'reel',
+      explodeAmount: 0,
+      explodeSpread: 60,
+      pointerX: 0,
+      pointerY: 0,
+      scrollProgress: 0,
+      reelTime: 1.8,
+      spotlightIndex: 3,
+    });
+    expect(bg.translateX).toBeLessThan(0);
+    expect(fg.translateX).toBeGreaterThan(0);
+    expect(fg.scale).toBeGreaterThan(1.04);
+    expect(bg.dimmed).toBe(true);
+    expect(fg.dimmed).toBe(false);
+    expect(fg.translateZ).toBeCloseTo(122 * 0.45 + 24, 1);
+  });
+
   it('handles non-finite clamps and ambient breathing gracefully', () => {
     expect(clamp(Number.NaN, -1, 1)).toBe(-1);
     const breath = computeAmbientBreathing(2.5, 6);

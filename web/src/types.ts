@@ -1,6 +1,6 @@
 export type Lang = 'en' | 'zh';
 
-export type StageMode = 'tilt' | 'explode' | 'scroll';
+export type StageMode = 'tilt' | 'explode' | 'reel' | 'scroll';
 
 export interface LayerSpec {
   file: string;

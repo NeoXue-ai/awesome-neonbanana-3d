@@ -15,7 +15,7 @@ const ROOT = path.resolve(__dirname, '..');
 const REPO_SLUG = 'NeoXue-ai/awesome-nano-banana-3d';
 const REPO_URL = `https://github.com/${REPO_SLUG}`;
 const SITE_URL = 'https://neonbanana.xyz';
-const LIVE_URL = 'https://neonbanana.xyz/3d';
+const LIVE_URL = 'https://neonbanana.xyz/nano-banana-3d-layers';
 
 function loadJson(relPath) {
   return JSON.parse(fs.readFileSync(path.join(ROOT, relPath), 'utf8'));
@@ -92,15 +92,20 @@ function renderReadmeEn(scenes, resources) {
     ? `<p align="center">\n  <a href="${LIVE_URL}?explode=1">\n    <img src="assets/hero-demo.gif" alt="Awesome Nano Banana 3D — Interactive Multi-Layer 3D Tilt & Exploded View Demo" width="780" />\n  </a>\n</p>`
     : `<p align="center">\n  <a href="${LIVE_URL}"><img src="scenes/${scenes[0].id}/preview.png" alt="Awesome Nano Banana 3D Showcase" width="320" /></a>\n</p>`;
 
+  const hasBreakdown = fs.existsSync(path.join(ROOT, 'assets', 'breakdown-workflow.png'));
+  const breakdownBlock = hasBreakdown
+    ? `\n<p align="center">\n  <a href="${LIVE_URL}?scene=kyoto-lantern-bridge&explode=1">\n    <img src="assets/breakdown-workflow.png" alt="Nano Banana 3 1+4 Multi-Layer RGBA Decomposition Workflow" width="780" />\n  </a>\n</p>\n`
+    : '';
+
   return `<div align="center">
 
 <h1>🍌 Awesome Nano Banana 3D</h1>
 
-<p><strong>Multi-Layer Stitched 3D Images · Interactive Exploded-Layer Gallery · Zero-Backend DIY Studio</strong></p>
+<p><strong>Multi-Layer Stitched 3D Images · 2.5D Cinema Reel · Interactive Exploded-Layer Gallery · Zero-Backend DIY Studio</strong></p>
 <p>Curated artworks, prompt blueprints, CLI tooling, and open-source 2.5D/3D engines built around <strong>Google Nano Banana 3</strong> (<code>gemini-nano-banana-3</code> / Neon Banana) native <strong>Layer Decomposition</strong>.</p>
 
 <p>
-  <a href="${LIVE_URL}"><strong>🚀 Live 3D Gallery (neonbanana.xyz/3d)</strong></a> ·
+  <a href="${LIVE_URL}"><strong>🚀 Live 3D Gallery (neonbanana.xyz)</strong></a> ·
   <a href="${LIVE_URL}?studio=1"><strong>🛠️ DIY 3D Studio</strong></a> ·
   <a href="${SITE_URL}"><strong>⚡ NeonBanana AI Studio</strong></a> ·
   <a href="README.md"><strong>English</strong></a> ·
@@ -109,7 +114,7 @@ function renderReadmeEn(scenes, resources) {
 </p>
 
 <p>
-  <a href="${LIVE_URL}"><img src="https://img.shields.io/badge/Live%20Demo-neonbanana.xyz%2F3d-e5ff00?style=flat-square&labelColor=050608" alt="Live 3D Gallery on neonbanana.xyz" /></a>
+  <a href="${LIVE_URL}"><img src="https://img.shields.io/badge/Live%20Demo-neonbanana.xyz-e5ff00?style=flat-square&labelColor=050608" alt="Live 3D Gallery on neonbanana.xyz" /></a>
   <img src="https://img.shields.io/badge/Model-gemini--nano--banana--3-38bdf8?style=flat-square&labelColor=050608" alt="Nano Banana 3" />
   <img src="https://img.shields.io/badge/Curated%203D%20Scenes-${scenes.length}-22c55e?style=flat-square&labelColor=050608" alt="Scenes count" />
   <img src="https://img.shields.io/badge/Runtime-%3C25KB%20Zero--WebGL-a855f7?style=flat-square&labelColor=050608" alt="Lightweight Runtime" />
@@ -127,16 +132,16 @@ ${heroMedia}
 **Nano Banana 3** (launched December 2026) introduced native **Layer Decomposition** — splitting a single flat illustration or photograph into **3–6 full-canvas registered RGBA PNGs** with automatically inpainted backdrops (\`Layer 0\`) and isolated foreground subjects.
 
 Stack those transparent slices along the Z-axis and any static AI image becomes a **living 3D diorama**:
-- **60fps Tactile 3D Tilt & Gyroscope Parallax** — reacts smoothly to mouse movement, touch drag, and mobile tilt with dynamic specular sheen.
+- **Zero-AI-Morphing 2.5D Cinema Reel** — smooth theatrical dolly-in + figure-8 parallax camera drift over real painted brushstrokes.
 - **One-Click Exploded Layer View** — pull a 2D composition apart into floating isometric glass planes to inspect every layer's Z-depth and alpha cutout.
-- **Scroll-Driven Parallax Theatre** — preview cinematic scroll storytelling powered by differential plane velocities.
+- **60fps Tactile 3D Tilt & Gyroscope Parallax** — reacts smoothly to mouse movement, touch drag, and mobile tilt with dynamic specular sheen.
 - **Drop-In DIY Studio & Standalone Export** — drag your own Nano Banana 3 PNG layers into the browser, tune Z-depths, and export a **< 6KB self-contained \`.html\` 3D card** or a PR-ready \`scene.json\`.
-
+${breakdownBlock}
 ---
 
-## 🖼️ Interactive Showcase Gallery
+## 🖼️ Interactive 3D Showcase (100% Real \`gemini-nano-banana-3\`)
 
-> **Note:** The starter collection below ships out-of-the-box with 5 multi-plane RGBA showcase packs so you can experience assembled 3D tilt, exploded view, and scroll parallax immediately. Run \`npm run decompose\` or open a PR to add native Nano Banana 3 decomposed artworks!
+> **Every artwork below was generated and peel-back decomposed directly with \`gemini-nano-banana-3\` into 4 pixel-aligned full-canvas RGBA PNG layers** (with complete inpainted backdrops behind occluded subjects!). Click any card to launch it exploded in 3D on **[neonbanana.xyz/nano-banana-3d-layers](${LIVE_URL})**.
 
 ${buildShowcaseTable(scenes, 'en')}
 
@@ -148,7 +153,7 @@ ${buildLayerRecipeList(scenes, 'en')}
 
 ## 🚀 Live 3D Gallery & DIY Studio
 
-Try the interactive museum gallery & drag-and-drop DIY studio live at **[neonbanana.xyz/3d](${LIVE_URL})** (powered by [NeonBanana.xyz](${SITE_URL})), or run it locally in 10 seconds:
+Try the interactive museum gallery & drag-and-drop DIY studio live at **[neonbanana.xyz/nano-banana-3d-layers](${LIVE_URL})** (powered by [NeonBanana.xyz](${SITE_URL})), or run it locally in 10 seconds:
 
 \`\`\`bash
 git clone ${REPO_URL}.git
@@ -157,22 +162,24 @@ npm install
 npm run dev
 \`\`\`
 
-### Turn Any Image into a Multi-Layer 3D Scene (Nano Banana 3 CLI)
+### Turn Any Image into a Multi-Layer 3D Scene (Nano Banana 3 Peel-Back CLI)
 
 \`\`\`bash
-# Decompose a local image via gemini-nano-banana-3 and scaffold scenes/<slug>/
+# Peel-back decompose a local image via gemini-nano-banana-3 into 4 clean RGBA layers
 GEMINI_API_KEY=your_api_key npm run decompose -- \\
   --slug cyber-lantern-street \\
   --title "Cyber Lantern Street" \\
   --category cyberpunk \\
-  --layers 5 \\
-  --input ./my-artwork.png
+  --input ./my-artwork.png \\
+  --l3 "foreground cyberpunk samurai" \\
+  --l2 "wet bridge railing" \\
+  --l1 "neon canal storefronts"
 
 # Validate assets & sync READMEs
 npm run validate && npm run build-readme
 \`\`\`
 
-*(Pass \`--dry-run\` to inspect the exact Gemini \`v1beta\` Layer Decomposition request payload without spending quota.)*
+*(Also supports OpenAI/Gemini-compatible gateways via \`TUZI_BASE_URL\` + \`TUZI_API_KEY\`. Pass \`--dry-run\` to inspect the exact peel-back & semantic alpha matte pipeline without spending quota.)*
 
 ---
 
@@ -213,15 +220,20 @@ function renderReadmeZh(scenes, resources) {
     ? `<p align="center">\n  <a href="${LIVE_URL}?explode=1&lang=zh">\n    <img src="assets/hero-demo.gif" alt="Awesome Nano Banana 3D — 多层 3D 视差与分层爆炸视图演示" width="780" />\n  </a>\n</p>`
     : `<p align="center">\n  <a href="${LIVE_URL}?lang=zh"><img src="scenes/${scenes[0].id}/preview.png" alt="Awesome Nano Banana 3D 精选画廊" width="320" /></a>\n</p>`;
 
+  const hasBreakdown = fs.existsSync(path.join(ROOT, 'assets', 'breakdown-workflow.png'));
+  const breakdownBlockZh = hasBreakdown
+    ? `\n<p align="center">\n  <a href="${LIVE_URL}?scene=kyoto-lantern-bridge&explode=1&lang=zh">\n    <img src="assets/breakdown-workflow.png" alt="Nano Banana 3 1+4 透明分层拆解流程图" width="780" />\n  </a>\n</p>\n`
+    : '';
+
   return `<div align="center">
 
 <h1>🍌 Awesome Nano Banana 3D</h1>
 
-<p><strong>多层图片拼接 3D 立体画 · 交互式分层爆炸画廊 · 零后端拖拽 DIY 工坊</strong></p>
+<p><strong>多层图片拼接 3D 立体画 · 2.5D 电影运镜 · 交互式分层爆炸画廊 · 零后端拖拽 DIY 工坊</strong></p>
 <p>围绕 <strong>Google Nano Banana 3</strong>（<code>gemini-nano-banana-3</code>，社区常称 Neon Banana）原生<strong>图层分解（Layer Decomposition）</strong>新玩法打造的精选开源画廊、Prompt 配方、拆层 CLI 与轻量 3D 引擎合集。</p>
 
 <p>
-  <a href="${LIVE_URL}?lang=zh"><strong>🚀 在线体验 3D 画廊 (neonbanana.xyz/3d)</strong></a> ·
+  <a href="${LIVE_URL}?lang=zh"><strong>🚀 在线体验 3D 画廊 (neonbanana.xyz)</strong></a> ·
   <a href="${LIVE_URL}?studio=1&lang=zh"><strong>🛠️ 打开 DIY 3D 工坊</strong></a> ·
   <a href="${SITE_URL}"><strong>⚡ NeonBanana 免费生图站</strong></a> ·
   <a href="README.md">English</a> ·
@@ -230,7 +242,7 @@ function renderReadmeZh(scenes, resources) {
 </p>
 
 <p>
-  <a href="${LIVE_URL}?lang=zh"><img src="https://img.shields.io/badge/在线体验-neonbanana.xyz%2F3d-e5ff00?style=flat-square&labelColor=050608" alt="在线体验 neonbanana.xyz/3d" /></a>
+  <a href="${LIVE_URL}?lang=zh"><img src="https://img.shields.io/badge/在线体验-neonbanana.xyz-e5ff00?style=flat-square&labelColor=050608" alt="在线体验 neonbanana.xyz 3D 画廊" /></a>
   <img src="https://img.shields.io/badge/Model-gemini--nano--banana--3-38bdf8?style=flat-square&labelColor=050608" alt="Nano Banana 3" />
   <img src="https://img.shields.io/badge/精选%203D%20场景-${scenes.length}-22c55e?style=flat-square&labelColor=050608" alt="场景数量" />
   <img src="https://img.shields.io/badge/运行时-%3C25KB%20零WebGL依赖-a855f7?style=flat-square&labelColor=050608" alt="极简轻量" />
@@ -248,16 +260,16 @@ ${heroMedia}
 2026 年 12 月发布的 **Nano Banana 3** 带来了原生 **Layer Decomposition（图层分解）** 能力：一键将一张 2D 平面图拆成 **3–6 张全画布对齐的透明 PNG（RGBA）**，不仅主体边缘干净透明，底层的背景（\`Layer 0\`）还会自动 Inpaint 补全被遮挡的区域。
 
 当你把这些透明图层按 Z 轴景深在浏览器中重新叠合，一张静态 AI 图瞬间变成**可触摸的立体微缩世界**：
+- **零 AI 变形的 2.5D 电影运镜（Cinema Reel）**：真实精绘笔触零闪烁，平滑推进与 8 字环绕运镜尽显电影纵深。
+- **一键「分层爆炸视图（Exploded View）」**：将 2D 画面斜向拉开成悬浮在三维空间的透明切片，直观展示每层的 Z 轴深度与发丝级透空结构。
 - **60fps 丝滑 3D 悬停与手机陀螺仪视差**：弹簧阻尼物理跟随 + 表面动态高光反射。
-- **一键「分层爆炸视图（Exploded View）」**：将 2D 画面斜向拉开成悬浮在三维空间的透明切片，直观展示每层的 Z 轴深度与透空结构，还能逐层点亮/隐藏。
-- **滚动视差故事模式（Scroll Parallax）**：实时演示网页上下滚动时前景、中景、背景错速推进的电影感。
 - **零后端拖拽 DIY 工坊 + 单文件导出**：直接把你的 Nano Banana 3 多层透明 PNG 拖进网页调景深，一键导出 **< 6KB 运行时的独立单文件 \`.html\` 3D 卡片**（可嵌入任意博客/作品集）或 PR 配置文件。
-
+${breakdownBlockZh}
 ---
 
-## 🖼️ 精选多层 3D 交互画廊
+## 🖼️ 精选多层 3D 交互画廊（100% 真机 \`gemini-nano-banana-3\` 生成拆层）
 
-> **说明**：仓库内置 5 组风格迥异的 5 层透明示范场景包，开箱即享 3D 倾斜、分层爆炸与滚动视差体验；欢迎使用内置 CLI 调用 Nano Banana 3 API 拆解你自己的作品并提 PR 入库！
+> **以下全部 5 组电影级作品均由真机 \`gemini-nano-banana-3\` 生成并通过「逐层剥离补全 + 语义 Alpha 蒙版」拆解为 4 张全画布对齐透明 PNG**（连人物背后被遮挡的木桥、天台与吧台都完整无损补全！）。点击任意作品卡片直达 **[neonbanana.xyz/nano-banana-3d-layers](${LIVE_URL}?lang=zh)** 实时旋转体验！
 
 ${buildShowcaseTable(scenes, 'zh')}
 
@@ -269,7 +281,7 @@ ${buildLayerRecipeList(scenes, 'zh')}
 
 ## 🚀 本地运行画廊与 DIY 工坊
 
-直接前往官网体验在线 3D 画廊与拖拽 DIY 工坊：**[neonbanana.xyz/3d](${LIVE_URL}?lang=zh)**（由 [NeonBanana.xyz](${SITE_URL}) 强力驱动），或在本地 10 秒跑起开发环境：
+直接前往官网体验在线 3D 画廊与拖拽 DIY 工坊：**[neonbanana.xyz/nano-banana-3d-layers](${LIVE_URL}?lang=zh)**（由 [NeonBanana.xyz](${SITE_URL}) 强力驱动），或在本地 10 秒跑起开发环境：
 
 \`\`\`bash
 git clone ${REPO_URL}.git
@@ -278,23 +290,25 @@ npm install
 npm run dev
 \`\`\`
 
-### 一键调用 Nano Banana 3 拆层并生成标准场景包
+### 一键调用 Nano Banana 3 逐层剥离拆层并生成标准场景包
 
 \`\`\`bash
-# 调用 gemini-nano-banana-3 自动拆分 5 层透明 PNG 并生成 scenes/<slug>/
+# 调用 gemini-nano-banana-3 逐层剥离补全并生成 4 层无绿边透明 PNG 场景包
 GEMINI_API_KEY=你的密钥 npm run decompose -- \\
   --slug cyber-lantern-street \\
   --title "Cyber Lantern Street" \\
   --title-zh "赛博灯笼街" \\
   --category cyberpunk \\
-  --layers 5 \\
-  --input ./my-artwork.png
+  --input ./my-artwork.png \\
+  --l3 "foreground cyberpunk samurai" \\
+  --l2 "wet bridge railing" \\
+  --l1 "neon canal storefronts"
 
 # 校验素材并自动同步中英双语 README
 npm run validate && npm run build-readme
 \`\`\`
 
-*（加上 \`--dry-run\` 可在零调用消耗下预览完整的 Gemini \`v1beta\` 图层分解请求体。）*
+*（同样兼容 \`TUZI_BASE_URL\` + \`TUZI_API_KEY\` 网关；加上 \`--dry-run\` 可在零调用消耗下预览完整的逐层剥离 + 语义 Alpha 蒙版流水线。）*
 
 ---
 

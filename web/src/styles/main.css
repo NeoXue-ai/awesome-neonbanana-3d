@@ -474,9 +474,15 @@ select {
   text-align: center;
 }
 
+.nb-btn-secondary.is-reel-on {
+  border-color: var(--scene-accent);
+  color: var(--scene-accent);
+  background: color-mix(in srgb, var(--scene-accent) 12%, transparent);
+}
+
 .nb-layer-strip {
   display: grid;
-  grid-template-columns: repeat(5, minmax(0, 1fr));
+  grid-template-columns: repeat(auto-fit, minmax(72px, 1fr));
   gap: 8px;
 }
 
@@ -1191,7 +1197,7 @@ select {
 
 .nb-mode-tabs {
   display: grid;
-  grid-template-columns: repeat(3, 1fr);
+  grid-template-columns: repeat(4, 1fr);
   gap: 6px;
   padding: 4px;
   border-radius: 12px;

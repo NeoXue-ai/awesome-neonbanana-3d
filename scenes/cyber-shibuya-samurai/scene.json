@@ -1,0 +1,58 @@
+{
+  "id": "cyber-shibuya-samurai",
+  "title": "Cyber Shibuya Ronin",
+  "titleZh": "赛博涩谷光刃浪人",
+  "category": "cyberpunk",
+  "accent": "#e5ff00",
+  "ambientGlow": "rgba(229, 255, 0, 0.24)",
+  "aspectRatio": "3/4",
+  "maxTilt": 16,
+  "explodeSpread": 78,
+  "perspective": 1250,
+  "author": {
+    "name": "Neo Xue",
+    "github": "NeoXue-ai"
+  },
+  "model": "gemini-nano-banana-3",
+  "sourceType": "nano-banana-3-native",
+  "prompt": "Cinema concept art vertical 3:4 portrait with 4-plane depth separation: cyberpunk female samurai runner in obsidian and acid-lime techwear holding a glowing cyan energy katana on a wet concrete rooftop parapet overlooking a rain-soaked Neo-Tokyo canyon of holographic koi, vertical kanji billboards, flying spinners, and lightning storm clouds.",
+  "decompositionNotes": "100% real gemini-nano-banana-3 4-plane peel-back decomposition with complete inpainted rooftop parapet behind the runner and volumetric lightning megatower backdrop.",
+  "layers": [
+    {
+      "file": "layer-0.png",
+      "label": "Lightning Megatower Sky",
+      "labelZh": "雷雨巨塔天际线",
+      "depth": -116,
+      "scale": 1.16,
+      "opacity": 1,
+      "blendMode": "normal"
+    },
+    {
+      "file": "layer-1.png",
+      "label": "Holographic Koi Canyon",
+      "labelZh": "霓虹锦鲤飞行峡谷",
+      "depth": -44,
+      "scale": 1.09,
+      "opacity": 1,
+      "blendMode": "normal"
+    },
+    {
+      "file": "layer-2.png",
+      "label": "Wet Rooftop Parapet",
+      "labelZh": "雨夜天台警戒护栏",
+      "depth": 48,
+      "scale": 1.04,
+      "opacity": 1,
+      "blendMode": "normal"
+    },
+    {
+      "file": "layer-3.png",
+      "label": "Cyber Ronin & Katana",
+      "labelZh": "电光浪人与青色光刃",
+      "depth": 124,
+      "scale": 1.01,
+      "opacity": 1,
+      "blendMode": "normal"
+    }
+  ]
+}

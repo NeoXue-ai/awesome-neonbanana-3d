@@ -1,241 +1,272 @@
 {
-  "generatedAt": "2026-12-09T12:23:12.114Z",
+  "generatedAt": "2026-12-09T13:00:12.829Z",
   "count": 5,
   "scenes": [
     {
-      "id": "alpine-paper-diorama",
-      "title": "Alpine Paper Shadowbox",
-      "titleZh": "极光雪山立体剪纸灯箱",
-      "category": "papercut",
-      "accent": "#34d399",
-      "ambientGlow": "rgba(52, 211, 153, 0.26)",
-      "aspectRatio": "4/5",
+      "id": "cyber-shibuya-samurai",
+      "title": "Cyber Shibuya Ronin",
+      "titleZh": "赛博涩谷光刃浪人",
+      "category": "cyberpunk",
+      "accent": "#e5ff00",
+      "ambientGlow": "rgba(229, 255, 0, 0.24)",
+      "aspectRatio": "3/4",
       "maxTilt": 16,
-      "explodeSpread": 74,
-      "perspective": 1200,
+      "explodeSpread": 78,
+      "perspective": 1250,
       "author": {
-        "name": "Awesome Nano Banana 3D",
-        "github": "awesome-nano-banana-3d"
+        "name": "Neo Xue",
+        "github": "NeoXue-ai"
       },
       "model": "gemini-nano-banana-3",
-      "sourceType": "starter-showcase",
-      "prompt": "Backlit Nordic paper-cut shadowbox diorama in 5 die-cut cotton cardstock depth planes: shimmering emerald and violet aurora borealis starry sky backplate, snow-capped alpine peaks with backlit ridges, pine forest ridge reflecting aurora on a glacial lake, glowing warm amber A-frame cabin on a snowy hillock, and dark silhouetted pine framing with falling snow.",
-      "decompositionNotes": "Inspired by physical laser-cut shadowbox lamps—each layer features clean die-cut silhouettes that pop dramatically in Exploded View.",
+      "sourceType": "nano-banana-3-native",
+      "prompt": "Cinema concept art vertical 3:4 portrait with 4-plane depth separation: cyberpunk female samurai runner in obsidian and acid-lime techwear holding a glowing cyan energy katana on a wet concrete rooftop parapet overlooking a rain-soaked Neo-Tokyo canyon of holographic koi, vertical kanji billboards, flying spinners, and lightning storm clouds.",
+      "decompositionNotes": "100% real gemini-nano-banana-3 4-plane peel-back decomposition with complete inpainted rooftop parapet behind the runner and volumetric lightning megatower backdrop.",
       "layers": [
         {
           "file": "layer-0.png",
-          "label": "Aurora Backplate",
-          "labelZh": "极光棉纸背板",
-          "depth": -118,
-          "scale": 1.18,
+          "label": "Lightning Megatower Sky",
+          "labelZh": "雷雨巨塔天际线",
+          "depth": -116,
+          "scale": 1.16,
           "opacity": 1,
           "blendMode": "normal"
         },
         {
           "file": "layer-1.png",
-          "label": "Alpine Snow Peaks",
-          "labelZh": "剪纸雪山远峰",
-          "depth": -54,
-          "scale": 1.1,
-          "opacity": 1,
-          "blendMode": "normal"
-        },
-        {
-          "file": "layer-2.png",
-          "label": "Pine Ridge & Lake",
-          "labelZh": "松林山脊与冰湖",
-          "depth": 4,
-          "scale": 1.05,
-          "opacity": 1,
-          "blendMode": "normal"
-        },
-        {
-          "file": "layer-3.png",
-          "label": "Backlit A-Frame Cabin",
-          "labelZh": "暖光尖顶木屋",
-          "depth": 66,
-          "scale": 1.01,
-          "opacity": 1,
-          "blendMode": "normal"
-        },
-        {
-          "file": "layer-4.png",
-          "label": "Pine Vignette & Snow",
-          "labelZh": "前景松枝框与飘雪",
-          "depth": 132,
-          "scale": 1.02,
-          "opacity": 0.98,
-          "blendMode": "normal"
-        }
-      ]
-    },
-    {
-      "id": "deep-sea-observatory",
-      "title": "Deep Sea Observatory",
-      "titleZh": "深海荧光观测舱",
-      "category": "scifi",
-      "accent": "#38bdf8",
-      "ambientGlow": "rgba(56, 189, 248, 0.28)",
-      "aspectRatio": "4/5",
-      "maxTilt": 17,
-      "explodeSpread": 72,
-      "perspective": 1200,
-      "author": {
-        "name": "Awesome Nano Banana 3D",
-        "github": "awesome-nano-banana-3d"
-      },
-      "model": "gemini-nano-banana-3",
-      "sourceType": "starter-showcase",
-      "prompt": "Looking out through a retro-futuristic brass submarine observatory porthole into a vast sunlit abyssal ocean trench: volumetric cyan god-rays in deep water, a giant bioluminescent humpback whale gliding across the light beam, glowing coral reefs and jellyfish below, machined brass circular viewport frame in foreground, and shimmering underwater bubbles.",
-      "decompositionNotes": "Uses an aperture-frame foreground layer (L3) to create dramatic window-box parallax looking into deep abyssal layers (L0–L2).",
-      "layers": [
-        {
-          "file": "layer-0.png",
-          "label": "Abyssal God-Rays",
-          "labelZh": "深海光柱海沟",
-          "depth": -118,
-          "scale": 1.18,
-          "opacity": 1,
-          "blendMode": "normal"
-        },
-        {
-          "file": "layer-1.png",
-          "label": "Bioluminescent Whale",
-          "labelZh": "深海荧光巨鲸",
-          "depth": -46,
+          "label": "Holographic Koi Canyon",
+          "labelZh": "霓虹锦鲤飞行峡谷",
+          "depth": -44,
           "scale": 1.09,
           "opacity": 1,
           "blendMode": "normal"
         },
         {
           "file": "layer-2.png",
-          "label": "Coral & Jellyfish",
-          "labelZh": "荧光珊瑚与水母",
-          "depth": 12,
+          "label": "Wet Rooftop Parapet",
+          "labelZh": "雨夜天台警戒护栏",
+          "depth": 48,
           "scale": 1.04,
           "opacity": 1,
           "blendMode": "normal"
         },
         {
           "file": "layer-3.png",
-          "label": "Brass Porthole Frame",
-          "labelZh": "黄铜观测舷窗框",
-          "depth": 76,
+          "label": "Cyber Ronin & Katana",
+          "labelZh": "电光浪人与青色光刃",
+          "depth": 124,
           "scale": 1.01,
           "opacity": 1,
           "blendMode": "normal"
-        },
-        {
-          "file": "layer-4.png",
-          "label": "Bubbles & Plankton",
-          "labelZh": "前景气泡与浮游光点",
-          "depth": 132,
-          "scale": 1.02,
-          "opacity": 0.9,
-          "blendMode": "screen"
         }
       ]
     },
     {
-      "id": "floating-torii-island",
-      "title": "Floating Torii Island",
-      "titleZh": "云海浮岛鸟居",
-      "category": "diorama",
-      "accent": "#fb7185",
-      "ambientGlow": "rgba(251, 113, 133, 0.26)",
-      "aspectRatio": "4/5",
+      "id": "jade-dragon-sanctuary",
+      "title": "Jade Dragon Sanctuary",
+      "titleZh": "云海玉龙仙阁",
+      "category": "fantasy",
+      "accent": "#f59e0b",
+      "ambientGlow": "rgba(245, 158, 11, 0.26)",
+      "aspectRatio": "3/4",
       "maxTilt": 16,
-      "explodeSpread": 70,
-      "perspective": 1200,
+      "explodeSpread": 80,
+      "perspective": 1250,
       "author": {
-        "name": "Awesome Nano Banana 3D",
-        "github": "awesome-nano-banana-3d"
+        "name": "Neo Xue",
+        "github": "NeoXue-ai"
       },
       "model": "gemini-nano-banana-3",
-      "sourceType": "starter-showcase",
-      "prompt": "Magical floating Japanese shrine island suspended above a golden-hour sea of twilight clouds, designed for 5-layer RGBA depth separation: luminous violet-to-apricot sky with crescent moon, drifting sunlit clouds and flying cranes, mossy volcanic floating rock with cascading twin waterfalls, vermilion Torii gate with glowing stone lanterns, and foreground drifting sakura petals.",
-      "decompositionNotes": "5 full-canvas RGBA layers showcasing sky-to-foreground depth separation ideal for miniature floating dioramas.",
+      "sourceType": "nano-banana-3-native",
+      "prompt": "Breathtaking Eastern fantasy anime painting in vertical 3:4 portrait with 4-plane depth separation: crimson-blossom pine branch and glowing golden paper talismans in foreground, majestic coiling white-jade and gold Eastern dragon emerging from mist, ancient Chinese cliffside palace with twin waterfalls, and a huge luminous full moon over an infinite golden sunset cloud sea.",
+      "decompositionNotes": "100% real gemini-nano-banana-3 4-plane peel-back decomposition isolating dragon whiskers, floating golden talismans, cliffside sanctuary waterfalls, and full-moon cloud sea.",
       "layers": [
         {
           "file": "layer-0.png",
-          "label": "Twilight Cloud Sea",
-          "labelZh": "暮色星月云海",
-          "depth": -112,
+          "label": "Full Moon & Cloud Sea",
+          "labelZh": "满月金色云海",
+          "depth": -118,
           "scale": 1.16,
           "opacity": 1,
           "blendMode": "normal"
         },
         {
           "file": "layer-1.png",
-          "label": "Sunlit Clouds & Cranes",
-          "labelZh": "流云与飞鹤",
-          "depth": -50,
+          "label": "Cliffside Celestial Palace",
+          "labelZh": "悬崖瀑布仙宫",
+          "depth": -44,
           "scale": 1.09,
           "opacity": 1,
           "blendMode": "normal"
         },
         {
           "file": "layer-2.png",
-          "label": "Mossy Floating Island",
-          "labelZh": "浮空青苔瀑布岛",
-          "depth": 6,
-          "scale": 1.05,
+          "label": "White-Jade Eastern Dragon",
+          "labelZh": "盘旋白玉金龙",
+          "depth": 46,
+          "scale": 1.04,
           "opacity": 1,
           "blendMode": "normal"
         },
         {
           "file": "layer-3.png",
-          "label": "Vermilion Torii & Lanterns",
-          "labelZh": "朱红鸟居与石灯笼",
-          "depth": 68,
+          "label": "Crimson Pine & Talismans",
+          "labelZh": "红花古松与发光金符",
+          "depth": 124,
           "scale": 1.01,
           "opacity": 1,
-          "blendMode": "normal"
-        },
-        {
-          "file": "layer-4.png",
-          "label": "Drifting Sakura Petals",
-          "labelZh": "前景飘落樱瓣",
-          "depth": 130,
-          "scale": 1.02,
-          "opacity": 0.96,
           "blendMode": "normal"
         }
       ]
     },
     {
-      "id": "neon-tokyo-alley",
-      "title": "Neon Tokyo Rain Alley",
-      "titleZh": "雨夜新东京霓虹巷",
-      "category": "cyberpunk",
-      "accent": "#eaff4a",
-      "ambientGlow": "rgba(234, 255, 74, 0.24)",
-      "aspectRatio": "4/5",
+      "id": "kyoto-lantern-bridge",
+      "title": "Kyoto Lantern River",
+      "titleZh": "千灯古桥夜行",
+      "category": "anime",
+      "accent": "#fbbf24",
+      "ambientGlow": "rgba(251, 191, 36, 0.26)",
+      "aspectRatio": "3/4",
       "maxTilt": 16,
-      "explodeSpread": 68,
-      "perspective": 1200,
+      "explodeSpread": 78,
+      "perspective": 1250,
       "author": {
-        "name": "Awesome Nano Banana 3D",
-        "github": "awesome-nano-banana-3d"
+        "name": "Neo Xue",
+        "github": "NeoXue-ai"
       },
       "model": "gemini-nano-banana-3",
-      "sourceType": "starter-showcase",
-      "prompt": "Rain-slicked Neo-Tokyo cyberpunk alley at midnight designed for 5-layer RGBA depth separation: misty towering brutalist skyline backdrop, glowing cyan and magenta vertical kanji billboards, elevated monorail overpass with speed light trails, iconic Neon Banana ramen stall with warm glowing lanterns in foreground, and diagonal luminous rain bokeh.",
-      "decompositionNotes": "5 full-canvas RGBA layers ordered from inpainted midnight skyline (L0) to screen-blended rain bokeh HUD (L4).",
+      "sourceType": "nano-banana-3-native",
+      "prompt": "Masterpiece Makoto Shinkai and Studio Ghibli anime film still, vertical 3:4 portrait composition with strong 4-plane depth separation: young girl in a crimson kimono standing beside a weathered wooden bridge railing overlooking glowing riverside bathhouses, warm floating river lanterns, misty forested mountains, and a starry Milky Way sky filled with golden sky lanterns.",
+      "decompositionNotes": "100% real gemini-nano-banana-3 peel-back clean plates + semantic alpha matte extraction: unobstructed wooden bridge behind the girl and seamless starry mountain valley behind the bathhouses.",
       "layers": [
         {
           "file": "layer-0.png",
-          "label": "Midnight Megacity",
-          "labelZh": "雨夜巨塔天际线",
-          "depth": -110,
+          "label": "Milky Way & Sky Lanterns",
+          "labelZh": "星河天灯远山",
+          "depth": -115,
           "scale": 1.16,
           "opacity": 1,
           "blendMode": "normal"
         },
         {
           "file": "layer-1.png",
-          "label": "Neon Kanji Billboards",
-          "labelZh": "赛博霓虹招牌",
+          "label": "Lantern River & Bathhouses",
+          "labelZh": "灯火河岸汤屋",
+          "depth": -42,
+          "scale": 1.09,
+          "opacity": 1,
+          "blendMode": "normal"
+        },
+        {
+          "file": "layer-2.png",
+          "label": "Wooden Bridge Railing",
+          "labelZh": "古木桥栏栈道",
+          "depth": 46,
+          "scale": 1.04,
+          "opacity": 1,
+          "blendMode": "normal"
+        },
+        {
+          "file": "layer-3.png",
+          "label": "Girl in Crimson Kimono",
+          "labelZh": "红衣和服少女",
+          "depth": 122,
+          "scale": 1.01,
+          "opacity": 1,
+          "blendMode": "normal"
+        }
+      ]
+    },
+    {
+      "id": "midnight-sakura-ramen-cat",
+      "title": "Midnight Sakura Ramen",
+      "titleZh": "樱夜拉面花猫",
+      "category": "diorama",
+      "accent": "#fb7185",
+      "ambientGlow": "rgba(251, 113, 133, 0.25)",
+      "aspectRatio": "3/4",
+      "maxTilt": 16,
+      "explodeSpread": 78,
+      "perspective": 1250,
+      "author": {
+        "name": "Neo Xue",
+        "github": "NeoXue-ai"
+      },
+      "model": "gemini-nano-banana-3",
+      "sourceType": "nano-banana-3-native",
+      "prompt": "Heartwarming Makoto Shinkai anime diorama in vertical 3:4 portrait with 4-plane depth separation: fluffy calico cat sitting on a polished wooden counter next to a steaming bowl of golden ramen, framed by overhanging sakura cherry blossom branches and glowing drifting petals, cozy lantern-lit wooden ramen shop facade, and starry midnight Kyoto cobblestone alley.",
+      "decompositionNotes": "100% real gemini-nano-banana-3 4-plane peel-back decomposition with unobstructed wooden counter and ramen bowl behind the cat plus clean midnight cobblestone alley backdrop.",
+      "layers": [
+        {
+          "file": "layer-0.png",
+          "label": "Starry Midnight Alley",
+          "labelZh": "星空石板古巷",
+          "depth": -114,
+          "scale": 1.16,
+          "opacity": 1,
+          "blendMode": "normal"
+        },
+        {
+          "file": "layer-1.png",
+          "label": "Lantern Ramen Facade",
+          "labelZh": "暖光木质拉面屋",
+          "depth": -44,
+          "scale": 1.09,
+          "opacity": 1,
+          "blendMode": "normal"
+        },
+        {
+          "file": "layer-2.png",
+          "label": "Counter & Steaming Ramen",
+          "labelZh": "木吧台与热气拉面",
+          "depth": 46,
+          "scale": 1.04,
+          "opacity": 1,
+          "blendMode": "normal"
+        },
+        {
+          "file": "layer-3.png",
+          "label": "Calico Cat & Sakura",
+          "labelZh": "三花猫与飘落樱枝",
+          "depth": 124,
+          "scale": 1.01,
+          "opacity": 1,
+          "blendMode": "normal"
+        }
+      ]
+    },
+    {
+      "id": "orbital-crystal-astronaut",
+      "title": "Orbital Crystal Drift",
+      "titleZh": "晶碎星云宇航员",
+      "category": "scifi",
+      "accent": "#38bdf8",
+      "ambientGlow": "rgba(56, 189, 248, 0.28)",
+      "aspectRatio": "3/4",
+      "maxTilt": 17,
+      "explodeSpread": 82,
+      "perspective": 1250,
+      "author": {
+        "name": "Neo Xue",
+        "github": "NeoXue-ai"
+      },
+      "model": "gemini-nano-banana-3",
+      "sourceType": "nano-banana-3-native",
+      "prompt": "IMAX sci-fi cinema concept art vertical 3:4 portrait with 4-plane depth separation: weightless astronaut with reflective gold helmet visor floating in foreground, sweeping arc of shattered translucent glowing cyan crystal shards and asteroids, ringed turquoise gas giant planet in midground, and swirling emerald-and-gold cosmic nebula.",
+      "decompositionNotes": "100% real gemini-nano-banana-3 4-plane peel-back decomposition separating pure nebula, intact ringed gas giant, crystalline asteroid belt, and floating astronaut.",
+      "layers": [
+        {
+          "file": "layer-0.png",
+          "label": "Emerald & Gold Nebula",
+          "labelZh": "翡翠金星云深空",
+          "depth": -120,
+          "scale": 1.17,
+          "opacity": 1,
+          "blendMode": "normal"
+        },
+        {
+          "file": "layer-1.png",
+          "label": "Ringed Turquoise Planet",
+          "labelZh": "青色巨型光环行星",
           "depth": -48,
           "scale": 1.09,
           "opacity": 1,
@@ -243,97 +274,21 @@
         },
         {
           "file": "layer-2.png",
-          "label": "Monorail Overpass",
-          "labelZh": "高架轻轨光轨",
-          "depth": 8,
+          "label": "Crystal Asteroid Ring",
+          "labelZh": "晶碎陨石与悬浮水晶",
+          "depth": 48,
           "scale": 1.04,
           "opacity": 1,
           "blendMode": "normal"
         },
         {
           "file": "layer-3.png",
-          "label": "Banana Ramen Stall",
-          "labelZh": "霓虹香蕉拉面亭",
-          "depth": 70,
+          "label": "Gold-Visor Astronaut",
+          "labelZh": "失重金面罩宇航员",
+          "depth": 126,
           "scale": 1.01,
           "opacity": 1,
           "blendMode": "normal"
-        },
-        {
-          "file": "layer-4.png",
-          "label": "Rain & Lens Bokeh",
-          "labelZh": "前景雨丝与光斑",
-          "depth": 128,
-          "scale": 1.02,
-          "opacity": 0.94,
-          "blendMode": "screen"
-        }
-      ]
-    },
-    {
-      "id": "swiss-vinyl-editorial",
-      "title": "Swiss Vinyl Edition 03",
-      "titleZh": "新瑞士黑胶立体海报",
-      "category": "editorial",
-      "accent": "#ff6b4a",
-      "ambientGlow": "rgba(255, 107, 74, 0.24)",
-      "aspectRatio": "4/5",
-      "maxTilt": 15,
-      "explodeSpread": 68,
-      "perspective": 1200,
-      "author": {
-        "name": "Awesome Nano Banana 3D",
-        "github": "awesome-nano-banana-3d"
-      },
-      "model": "gemini-nano-banana-3",
-      "sourceType": "starter-showcase",
-      "prompt": "Museum-grade Neo-Swiss exhibition poster composed in 5 floating spatial layers: warm chiaroscuro studio concrete backdrop with diagonal spotlight, precision Swiss grid and vermilion chromatic arc, floating glossy vinyl record emerging from a collector sleeve, oversized grotesque typography NANO 03, and a translucent iridescent optical glass prism in extreme foreground.",
-      "decompositionNotes": "Demonstrates Nano Banana 3 editable typography & graphic separation for luxury posters and product landing cards.",
-      "layers": [
-        {
-          "file": "layer-0.png",
-          "label": "Chiaroscuro Concrete",
-          "labelZh": "美术馆光束墙底",
-          "depth": -110,
-          "scale": 1.15,
-          "opacity": 1,
-          "blendMode": "normal"
-        },
-        {
-          "file": "layer-1.png",
-          "label": "Swiss Grid & Arc",
-          "labelZh": "瑞士网格与色弧",
-          "depth": -46,
-          "scale": 1.08,
-          "opacity": 1,
-          "blendMode": "normal"
-        },
-        {
-          "file": "layer-2.png",
-          "label": "Glossy Vinyl & Sleeve",
-          "labelZh": "悬浮黑胶与封套",
-          "depth": 12,
-          "scale": 1.04,
-          "opacity": 1,
-          "blendMode": "normal"
-        },
-        {
-          "file": "layer-3.png",
-          "label": "Editorial Typography",
-          "labelZh": "悬浮大字排版",
-          "depth": 72,
-          "scale": 1.01,
-          "opacity": 1,
-          "blendMode": "normal"
-        },
-        {
-          "file": "layer-4.png",
-          "label": "Optical Glass Prism",
-          "labelZh": "光学棱镜折射",
-          "depth": 128,
-          "scale": 1.02,
-          "opacity": 0.92,
-          "blendMode": "screen"
         }
       ]
     }

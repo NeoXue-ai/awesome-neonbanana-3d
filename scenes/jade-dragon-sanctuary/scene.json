@@ -1,0 +1,58 @@
+{
+  "id": "jade-dragon-sanctuary",
+  "title": "Jade Dragon Sanctuary",
+  "titleZh": "云海玉龙仙阁",
+  "category": "fantasy",
+  "accent": "#f59e0b",
+  "ambientGlow": "rgba(245, 158, 11, 0.26)",
+  "aspectRatio": "3/4",
+  "maxTilt": 16,
+  "explodeSpread": 80,
+  "perspective": 1250,
+  "author": {
+    "name": "Neo Xue",
+    "github": "NeoXue-ai"
+  },
+  "model": "gemini-nano-banana-3",
+  "sourceType": "nano-banana-3-native",
+  "prompt": "Breathtaking Eastern fantasy anime painting in vertical 3:4 portrait with 4-plane depth separation: crimson-blossom pine branch and glowing golden paper talismans in foreground, majestic coiling white-jade and gold Eastern dragon emerging from mist, ancient Chinese cliffside palace with twin waterfalls, and a huge luminous full moon over an infinite golden sunset cloud sea.",
+  "decompositionNotes": "100% real gemini-nano-banana-3 4-plane peel-back decomposition isolating dragon whiskers, floating golden talismans, cliffside sanctuary waterfalls, and full-moon cloud sea.",
+  "layers": [
+    {
+      "file": "layer-0.png",
+      "label": "Full Moon & Cloud Sea",
+      "labelZh": "满月金色云海",
+      "depth": -118,
+      "scale": 1.16,
+      "opacity": 1,
+      "blendMode": "normal"
+    },
+    {
+      "file": "layer-1.png",
+      "label": "Cliffside Celestial Palace",
+      "labelZh": "悬崖瀑布仙宫",
+      "depth": -44,
+      "scale": 1.09,
+      "opacity": 1,
+      "blendMode": "normal"
+    },
+    {
+      "file": "layer-2.png",
+      "label": "White-Jade Eastern Dragon",
+      "labelZh": "盘旋白玉金龙",
+      "depth": 46,
+      "scale": 1.04,
+      "opacity": 1,
+      "blendMode": "normal"
+    },
+    {
+      "file": "layer-3.png",
+      "label": "Crimson Pine & Talismans",
+      "labelZh": "红花古松与发光金符",
+      "depth": 124,
+      "scale": 1.01,
+      "opacity": 1,
+      "blendMode": "normal"
+    }
+  ]
+}

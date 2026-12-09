@@ -386,6 +386,11 @@ export class Stage3D {
       stageRx = this.curScrollProgress * 5.5;
       stageRy = -this.curScrollProgress * 3;
       stageScale = 1;
+    } else if (this.mode === 'reel') {
+      // Smooth cinema horizon drift & subtle camera breathing
+      stageRx = Math.sin(timeSec * 0.72) * 3.4;
+      stageRy = Math.cos(timeSec * 0.72) * 5.2;
+      stageScale = 1;
     } else {
       const exp = this.explodeAmount;
       const expPitch = this.curOrbitPitch - (this.isDraggingOrbit ? 0 : this.curNY * 6);
@@ -415,6 +420,7 @@ export class Stage3D {
         pointerX: this.curNX,
         pointerY: this.curNY,
         scrollProgress: this.curScrollProgress,
+        reelTime: timeSec,
         spotlightIndex: this.spotlightIndex,
       });
 
