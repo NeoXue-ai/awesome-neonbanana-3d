@@ -1,0 +1,173 @@
+<div align="center">
+
+<h1>🍌 Awesome Nano Banana 3D</h1>
+
+<p><strong>多层图片拼接 3D 立体画 · 交互式分层爆炸画廊 · 零后端拖拽 DIY 工坊</strong></p>
+<p>围绕 <strong>Google Nano Banana 3</strong>（<code>gemini-nano-banana-3</code>，社区常称 Neon Banana）原生<strong>图层分解（Layer Decomposition）</strong>新玩法打造的精选开源画廊、Prompt 配方、拆层 CLI 与轻量 3D 引擎合集。</p>
+
+<p>
+  <a href="README.md">English</a> ·
+  <a href="README.zh-CN.md"><strong>简体中文</strong></a> ·
+  <a href="CONTRIBUTING.md">提交你的 3D 作品 (PR)</a>
+</p>
+
+<p>
+  <img src="https://img.shields.io/badge/Awesome-Nano%20Banana%203D-eaff4a?style=flat-square&labelColor=09090b" alt="Awesome Nano Banana 3D" />
+  <img src="https://img.shields.io/badge/Model-gemini--nano--banana--3-38bdf8?style=flat-square&labelColor=09090b" alt="Nano Banana 3" />
+  <img src="https://img.shields.io/badge/精选%203D%20场景-5-22c55e?style=flat-square&labelColor=09090b" alt="场景数量" />
+  <img src="https://img.shields.io/badge/运行时-%3C40KB%20零WebGL依赖-a855f7?style=flat-square&labelColor=09090b" alt="极简轻量" />
+  <img src="https://img.shields.io/badge/License-MIT-f4f4f5?style=flat-square&labelColor=09090b" alt="MIT 协议" />
+</p>
+
+</div>
+
+<p align="center">
+  <img src="assets/hero-demo.gif" alt="Awesome Nano Banana 3D — 多层 3D 视差与分层爆炸视图演示" width="760" />
+</p>
+
+---
+
+## ✨ 为什么「多层拼出 3D」如此震撼？
+
+2026 年 12 月发布的 **Nano Banana 3** 带来了原生 **Layer Decomposition（图层分解）** 能力：一键将一张 2D 平面图拆成 **3–6 张全画布对齐的透明 PNG（RGBA）**，不仅主体边缘干净透明，底层的背景（`Layer 0`）还会自动 Inpaint 补全被遮挡的区域。
+
+当你把这些透明图层按 Z 轴景深在浏览器中重新叠合，一张静态 AI 图瞬间变成**可触摸的立体微缩世界**：
+- **60fps 丝滑 3D 悬停与手机陀螺仪视差**：弹簧阻尼物理跟随 + 表面动态高光反射。
+- **一键「分层爆炸视图（Exploded View）」**：将 2D 画面斜向拉开成悬浮在三维空间的透明切片，直观展示每层的 Z 轴深度与透空结构，还能逐层点亮/隐藏。
+- **滚动视差故事模式（Scroll Parallax）**：实时演示网页上下滚动时前景、中景、背景错速推进的电影感。
+- **零后端拖拽 DIY 工坊 + 单文件导出**：直接把你的 Nano Banana 3 多层透明 PNG 拖进网页调景深，一键导出 **< 6KB 运行时的独立单文件 `.html` 3D 卡片**（可嵌入任意博客/作品集）或 PR 配置文件。
+
+---
+
+## 🖼️ 精选多层 3D 交互画廊
+
+> **说明**：仓库内置 5 组风格迥异的 5 层透明示范场景包，开箱即享 3D 倾斜、分层爆炸与滚动视差体验；欢迎使用内置 CLI 调用 Nano Banana 3 API 拆解你自己的作品并提 PR 入库！
+
+<table>
+  <tr>
+    <td align="center" width="33%"><a href="#-live-3d-gallery--diy-studio"><img src="scenes/alpine-paper-diorama/preview.png" alt="极光雪山立体剪纸灯箱" width="240" /></a><br/><b>极光雪山立体剪纸灯箱</b><br/><code>papercut</code> · <sub>5 层透明 PNG</sub></td>
+    <td align="center" width="33%"><a href="#-live-3d-gallery--diy-studio"><img src="scenes/deep-sea-observatory/preview.png" alt="深海荧光观测舱" width="240" /></a><br/><b>深海荧光观测舱</b><br/><code>scifi</code> · <sub>5 层透明 PNG</sub></td>
+    <td align="center" width="33%"><a href="#-live-3d-gallery--diy-studio"><img src="scenes/floating-torii-island/preview.png" alt="云海浮岛鸟居" width="240" /></a><br/><b>云海浮岛鸟居</b><br/><code>diorama</code> · <sub>5 层透明 PNG</sub></td>
+  </tr>
+  <tr>
+    <td align="center" width="33%"><a href="#-live-3d-gallery--diy-studio"><img src="scenes/neon-tokyo-alley/preview.png" alt="雨夜新东京霓虹巷" width="240" /></a><br/><b>雨夜新东京霓虹巷</b><br/><code>cyberpunk</code> · <sub>5 层透明 PNG</sub></td>
+    <td align="center" width="33%"><a href="#-live-3d-gallery--diy-studio"><img src="scenes/swiss-vinyl-editorial/preview.png" alt="新瑞士黑胶立体海报" width="240" /></a><br/><b>新瑞士黑胶立体海报</b><br/><code>editorial</code> · <sub>5 层透明 PNG</sub></td>
+    <td width="33%"></td>
+  </tr>
+</table>
+
+### 分层景深解剖
+
+- **极光雪山立体剪纸灯箱 (Alpine Paper Shadowbox)** — [`scenes/alpine-paper-diorama/scene.json`](scenes/alpine-paper-diorama/scene.json)
+  - 景深分层: `L0: 极光棉纸背板 (-118px)` → `L1: 剪纸雪山远峰 (-54px)` → `L2: 松林山脊与冰湖 (+4px)` → `L3: 暖光尖顶木屋 (+66px)` → `L4: 前景松枝框与飘雪 (+132px)`
+- **深海荧光观测舱 (Deep Sea Observatory)** — [`scenes/deep-sea-observatory/scene.json`](scenes/deep-sea-observatory/scene.json)
+  - 景深分层: `L0: 深海光柱海沟 (-118px)` → `L1: 深海荧光巨鲸 (-46px)` → `L2: 荧光珊瑚与水母 (+12px)` → `L3: 黄铜观测舷窗框 (+76px)` → `L4: 前景气泡与浮游光点 (+132px)`
+- **云海浮岛鸟居 (Floating Torii Island)** — [`scenes/floating-torii-island/scene.json`](scenes/floating-torii-island/scene.json)
+  - 景深分层: `L0: 暮色星月云海 (-112px)` → `L1: 流云与飞鹤 (-50px)` → `L2: 浮空青苔瀑布岛 (+6px)` → `L3: 朱红鸟居与石灯笼 (+68px)` → `L4: 前景飘落樱瓣 (+130px)`
+- **雨夜新东京霓虹巷 (Neon Tokyo Rain Alley)** — [`scenes/neon-tokyo-alley/scene.json`](scenes/neon-tokyo-alley/scene.json)
+  - 景深分层: `L0: 雨夜巨塔天际线 (-110px)` → `L1: 赛博霓虹招牌 (-48px)` → `L2: 高架轻轨光轨 (+8px)` → `L3: 霓虹香蕉拉面亭 (+70px)` → `L4: 前景雨丝与光斑 (+128px)`
+- **新瑞士黑胶立体海报 (Swiss Vinyl Edition 03)** — [`scenes/swiss-vinyl-editorial/scene.json`](scenes/swiss-vinyl-editorial/scene.json)
+  - 景深分层: `L0: 美术馆光束墙底 (-110px)` → `L1: 瑞士网格与色弧 (-46px)` → `L2: 悬浮黑胶与封套 (+12px)` → `L3: 悬浮大字排版 (+72px)` → `L4: 光学棱镜折射 (+128px)`
+
+---
+
+## 🚀 本地运行画廊与 DIY 工坊
+
+只需 10 秒即可在本地跑起完整交互画廊，仓库同时内置 `.github/workflows/deploy.yml`，在 GitHub 仓库开启 Pages 即可自动上线：
+
+```bash
+git clone https://github.com/<your-username>/awesome-nano-banana-3d.git
+cd awesome-nano-banana-3d
+npm install
+npm run dev
+```
+
+### 一键调用 Nano Banana 3 拆层并生成标准场景包
+
+```bash
+# 调用 gemini-nano-banana-3 自动拆分 5 层透明 PNG 并生成 scenes/<slug>/
+GEMINI_API_KEY=你的密钥 npm run decompose -- \
+  --slug cyber-lantern-street \
+  --title "Cyber Lantern Street" \
+  --title-zh "赛博灯笼街" \
+  --category cyberpunk \
+  --layers 5 \
+  --input ./my-artwork.png
+
+# 校验素材并自动同步中英双语 README
+npm run validate && npm run build-readme
+```
+
+*（加上 `--dry-run` 可在零调用消耗下预览完整的 Gemini `v1beta` 图层分解请求体。）*
+
+---
+
+## 🎨 专为「清晰拆层」设计的 Prompt 配方
+
+想让 Nano Banana 3 拆出最干净、最立体的多层 3D 效果，关键是在提示词中明确**前景 / 中景 / 背景的景深分层与清晰轮廓**：
+
+<details>
+<summary><b>5 层清晰景深立体场景模板</b> — <code>Best for Exploded View</code></summary>
+
+```text
+Create a dramatic 4:5 vertical scene designed explicitly for 5-layer depth separation: (Layer 0) expansive atmospheric sky & distant horizon mist with zero foreground clutter, (Layer 1) silhouetted far architecture or mountain ridge, (Layer 2) luminous midground focal landscape, (Layer 3) razor-sharp hero subject centered with clean outer silhouette and rim lighting, (Layer 4) floating foreground framing elements, bokeh particles, or drifting petals at the edges. Cinema lighting, cohesive color grade, crisp object boundaries.
+```
+
+</details>
+
+<details>
+<summary><b>实体光影剪纸立体灯箱</b> — <code>Zero Matting Halo</code></summary>
+
+```text
+Luxury museum backlit paper-cut shadowbox diorama in 5 distinct depth planes, fine matte cotton cardstock texture, each plane clearly separated in Z-depth from glowing aurora backplate through layered mountain silhouettes, pine canopy, warm backlit cabin centerpiece, to a dark silhouetted foreground frame. Crisp die-cut edges ideal for clean RGBA layer decomposition.
+```
+
+</details>
+
+<details>
+<summary><b>新瑞士立体悬浮海报</b> — <code>Editable Text + Layers</code></summary>
+
+```text
+High-fashion Swiss editorial exhibition poster structured in 5 independent visual planes: subtle archival paper backdrop with diagonal spotlight, bold geometric color arc, floating glossy hero object with soft cast separation, razor-sharp oversized grotesque headline typography, and foreground translucent optical glass prism flare. Clean spatial separation for interactive 3D card parallax.
+```
+
+</details>
+
+---
+
+## 📚 Awesome 精选生态资源
+
+### 官方核心能力与示范
+
+- **[google-gemini/demolab — nano-banana-parallax](https://github.com/google-gemini/demolab)** `Official Skill` — Google 官方示范仓库中的 `nano-banana-parallax` 技能，基于 Nano Banana 3 原生透明图层一键打造 4K 多平面 2.5D 滚动视差叙事网页。
+- **[Google AI Studio & Gemini API (gemini-nano-banana-3)](https://ai.google.dev/)** `API & Docs` — Google AI Studio 与 Gemini API 入口，原生支持 3–6 层全画布 RGBA 图层分解（底层自动补全）、可编辑分层 SVG 与深度/法线感知图。
+- **[Google DeepMind / Official Blog](https://blog.google/)** `Announcement` — Google 官方发布介绍，详解 Nano Banana 3 的空间理解、光影自适应图层隔离与多层编辑工作流。
+
+### 开源 3D 渲染器与工作流工具
+
+- **[xikhar/playbanana3](https://github.com/xikhar/playbanana3)** `WebGL / 3D` — 纯浏览器端 3D 场景重建工具：结合 Nano Banana 3 深度图、表面法线与语义分割层实现实时重打光、物理互动及 Blender GLB 导出。
+- **[Programalyst/nano-banana-3d](https://github.com/Programalyst/nano-banana-3d)** `Image-to-3D` — 将 Nano Banana 多视角一致出图与混元 3D 串联的开源管线，从平面生成直通完整 3D 网格资产。
+- **[ketthub/Nano-banana-lab](https://github.com/ketthub/Nano-banana-lab)** `Local Lab` — 本地优先的无服务器图像实验台，支持并行批量生成与本地文件系统实时同步。
+
+### 社区 Prompt 精选库
+
+- **[nexu-io/awesome-nano-banana-3-prompts](https://github.com/nexu-io/awesome-nano-banana-3-prompts)** `NB3 Prompts` — 精选 Nano Banana 3 提示词库，涵盖 Smart Layers、透明 PNG、可编辑 SVG、字体色值锁定与 8K 高清玩法。
+- **[JimmyLv/awesome-nano-banana](https://github.com/JimmyLv/awesome-nano-banana)** `Community` — 社区早期标杆合集，系统整理了 Nano Banana 系列的创意编辑案例与工作流。
+- **[ZeroLu/awesome-nanobanana-pro](https://github.com/ZeroLu/awesome-nanobanana-pro)** `Gallery` — 多语言高密度 Prompt 案例画廊，收录大量 3D 微缩场景、等距剖面与商业视觉模板。
+
+---
+
+## 🤝 社区共建：3 步提交你的多层 3D 作品
+
+本仓库采用**单一数据源（Single-Source-of-Truth）**架构：
+1. 将多层透明 PNG 与 `scene.json` 放入 `scenes/<你的作品英文名>/`（也可在网页 DIY 工坊调好景深后一键导出 `scene.json`）。
+2. 运行 `npm run validate && npm run build-readme` 自动完成校验与 README 同步。
+3. 提交 Pull Request — GitHub Actions 会自动体检，合并后立即上线交互画廊！
+
+详细投稿指南见 [CONTRIBUTING.md](CONTRIBUTING.md)。
+
+---
+
+<p align="center">
+  如果这个新玩法给了你灵感，欢迎点一个 ⭐ Star 收藏并分享给更多创作者！
+</p>

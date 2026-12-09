@@ -1,0 +1,67 @@
+{
+  "id": "deep-sea-observatory",
+  "title": "Deep Sea Observatory",
+  "titleZh": "深海荧光观测舱",
+  "category": "scifi",
+  "accent": "#38bdf8",
+  "ambientGlow": "rgba(56, 189, 248, 0.28)",
+  "aspectRatio": "4/5",
+  "maxTilt": 17,
+  "explodeSpread": 72,
+  "perspective": 1200,
+  "author": {
+    "name": "Awesome Nano Banana 3D",
+    "github": "awesome-nano-banana-3d"
+  },
+  "model": "gemini-nano-banana-3",
+  "sourceType": "starter-showcase",
+  "prompt": "Looking out through a retro-futuristic brass submarine observatory porthole into a vast sunlit abyssal ocean trench: volumetric cyan god-rays in deep water, a giant bioluminescent humpback whale gliding across the light beam, glowing coral reefs and jellyfish below, machined brass circular viewport frame in foreground, and shimmering underwater bubbles.",
+  "decompositionNotes": "Uses an aperture-frame foreground layer (L3) to create dramatic window-box parallax looking into deep abyssal layers (L0–L2).",
+  "layers": [
+    {
+      "file": "layer-0.png",
+      "label": "Abyssal God-Rays",
+      "labelZh": "深海光柱海沟",
+      "depth": -118,
+      "scale": 1.18,
+      "opacity": 1,
+      "blendMode": "normal"
+    },
+    {
+      "file": "layer-1.png",
+      "label": "Bioluminescent Whale",
+      "labelZh": "深海荧光巨鲸",
+      "depth": -46,
+      "scale": 1.09,
+      "opacity": 1,
+      "blendMode": "normal"
+    },
+    {
+      "file": "layer-2.png",
+      "label": "Coral & Jellyfish",
+      "labelZh": "荧光珊瑚与水母",
+      "depth": 12,
+      "scale": 1.04,
+      "opacity": 1,
+      "blendMode": "normal"
+    },
+    {
+      "file": "layer-3.png",
+      "label": "Brass Porthole Frame",
+      "labelZh": "黄铜观测舷窗框",
+      "depth": 76,
+      "scale": 1.01,
+      "opacity": 1,
+      "blendMode": "normal"
+    },
+    {
+      "file": "layer-4.png",
+      "label": "Bubbles & Plankton",
+      "labelZh": "前景气泡与浮游光点",
+      "depth": 132,
+      "scale": 1.02,
+      "opacity": 0.9,
+      "blendMode": "screen"
+    }
+  ]
+}

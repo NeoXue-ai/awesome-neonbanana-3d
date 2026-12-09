@@ -1,0 +1,67 @@
+{
+  "id": "alpine-paper-diorama",
+  "title": "Alpine Paper Shadowbox",
+  "titleZh": "极光雪山立体剪纸灯箱",
+  "category": "papercut",
+  "accent": "#34d399",
+  "ambientGlow": "rgba(52, 211, 153, 0.26)",
+  "aspectRatio": "4/5",
+  "maxTilt": 16,
+  "explodeSpread": 74,
+  "perspective": 1200,
+  "author": {
+    "name": "Awesome Nano Banana 3D",
+    "github": "awesome-nano-banana-3d"
+  },
+  "model": "gemini-nano-banana-3",
+  "sourceType": "starter-showcase",
+  "prompt": "Backlit Nordic paper-cut shadowbox diorama in 5 die-cut cotton cardstock depth planes: shimmering emerald and violet aurora borealis starry sky backplate, snow-capped alpine peaks with backlit ridges, pine forest ridge reflecting aurora on a glacial lake, glowing warm amber A-frame cabin on a snowy hillock, and dark silhouetted pine framing with falling snow.",
+  "decompositionNotes": "Inspired by physical laser-cut shadowbox lamps—each layer features clean die-cut silhouettes that pop dramatically in Exploded View.",
+  "layers": [
+    {
+      "file": "layer-0.png",
+      "label": "Aurora Backplate",
+      "labelZh": "极光棉纸背板",
+      "depth": -118,
+      "scale": 1.18,
+      "opacity": 1,
+      "blendMode": "normal"
+    },
+    {
+      "file": "layer-1.png",
+      "label": "Alpine Snow Peaks",
+      "labelZh": "剪纸雪山远峰",
+      "depth": -54,
+      "scale": 1.1,
+      "opacity": 1,
+      "blendMode": "normal"
+    },
+    {
+      "file": "layer-2.png",
+      "label": "Pine Ridge & Lake",
+      "labelZh": "松林山脊与冰湖",
+      "depth": 4,
+      "scale": 1.05,
+      "opacity": 1,
+      "blendMode": "normal"
+    },
+    {
+      "file": "layer-3.png",
+      "label": "Backlit A-Frame Cabin",
+      "labelZh": "暖光尖顶木屋",
+      "depth": 66,
+      "scale": 1.01,
+      "opacity": 1,
+      "blendMode": "normal"
+    },
+    {
+      "file": "layer-4.png",
+      "label": "Pine Vignette & Snow",
+      "labelZh": "前景松枝框与飘雪",
+      "depth": 132,
+      "scale": 1.02,
+      "opacity": 0.98,
+      "blendMode": "normal"
+    }
+  ]
+}

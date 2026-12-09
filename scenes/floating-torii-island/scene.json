@@ -1,0 +1,67 @@
+{
+  "id": "floating-torii-island",
+  "title": "Floating Torii Island",
+  "titleZh": "云海浮岛鸟居",
+  "category": "diorama",
+  "accent": "#fb7185",
+  "ambientGlow": "rgba(251, 113, 133, 0.26)",
+  "aspectRatio": "4/5",
+  "maxTilt": 16,
+  "explodeSpread": 70,
+  "perspective": 1200,
+  "author": {
+    "name": "Awesome Nano Banana 3D",
+    "github": "awesome-nano-banana-3d"
+  },
+  "model": "gemini-nano-banana-3",
+  "sourceType": "starter-showcase",
+  "prompt": "Magical floating Japanese shrine island suspended above a golden-hour sea of twilight clouds, designed for 5-layer RGBA depth separation: luminous violet-to-apricot sky with crescent moon, drifting sunlit clouds and flying cranes, mossy volcanic floating rock with cascading twin waterfalls, vermilion Torii gate with glowing stone lanterns, and foreground drifting sakura petals.",
+  "decompositionNotes": "5 full-canvas RGBA layers showcasing sky-to-foreground depth separation ideal for miniature floating dioramas.",
+  "layers": [
+    {
+      "file": "layer-0.png",
+      "label": "Twilight Cloud Sea",
+      "labelZh": "暮色星月云海",
+      "depth": -112,
+      "scale": 1.16,
+      "opacity": 1,
+      "blendMode": "normal"
+    },
+    {
+      "file": "layer-1.png",
+      "label": "Sunlit Clouds & Cranes",
+      "labelZh": "流云与飞鹤",
+      "depth": -50,
+      "scale": 1.09,
+      "opacity": 1,
+      "blendMode": "normal"
+    },
+    {
+      "file": "layer-2.png",
+      "label": "Mossy Floating Island",
+      "labelZh": "浮空青苔瀑布岛",
+      "depth": 6,
+      "scale": 1.05,
+      "opacity": 1,
+      "blendMode": "normal"
+    },
+    {
+      "file": "layer-3.png",
+      "label": "Vermilion Torii & Lanterns",
+      "labelZh": "朱红鸟居与石灯笼",
+      "depth": 68,
+      "scale": 1.01,
+      "opacity": 1,
+      "blendMode": "normal"
+    },
+    {
+      "file": "layer-4.png",
+      "label": "Drifting Sakura Petals",
+      "labelZh": "前景飘落樱瓣",
+      "depth": 130,
+      "scale": 1.02,
+      "opacity": 0.96,
+      "blendMode": "normal"
+    }
+  ]
+}

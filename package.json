@@ -1,0 +1,22 @@
+{
+  "name": "awesome-nano-banana-3d",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Curated multi-layer 3D / 2.5D parallax artworks, interactive exploded-layer gallery, DIY studio, and Nano Banana 3 Layer Decomposition recipes.",
+  "scripts": {
+    "dev": "vite --config web/vite.config.ts",
+    "build": "npm run validate && npm run build-readme && tsc --project web/tsconfig.json --noEmit && vite build --config web/vite.config.ts",
+    "preview": "vite preview --config web/vite.config.ts",
+    "validate": "node scripts/validate-scenes.mjs",
+    "build-readme": "node scripts/build-readme.mjs",
+    "decompose": "node scripts/decompose.mjs",
+    "test": "vitest run"
+  },
+  "devDependencies": {
+    "sharp": "^0.34.1",
+    "typescript": "^5.8.2",
+    "vite": "^6.2.2",
+    "vitest": "^3.1.1"
+  }
+}

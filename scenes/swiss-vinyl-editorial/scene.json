@@ -1,0 +1,67 @@
+{
+  "id": "swiss-vinyl-editorial",
+  "title": "Swiss Vinyl Edition 03",
+  "titleZh": "新瑞士黑胶立体海报",
+  "category": "editorial",
+  "accent": "#ff6b4a",
+  "ambientGlow": "rgba(255, 107, 74, 0.24)",
+  "aspectRatio": "4/5",
+  "maxTilt": 15,
+  "explodeSpread": 68,
+  "perspective": 1200,
+  "author": {
+    "name": "Awesome Nano Banana 3D",
+    "github": "awesome-nano-banana-3d"
+  },
+  "model": "gemini-nano-banana-3",
+  "sourceType": "starter-showcase",
+  "prompt": "Museum-grade Neo-Swiss exhibition poster composed in 5 floating spatial layers: warm chiaroscuro studio concrete backdrop with diagonal spotlight, precision Swiss grid and vermilion chromatic arc, floating glossy vinyl record emerging from a collector sleeve, oversized grotesque typography NANO 03, and a translucent iridescent optical glass prism in extreme foreground.",
+  "decompositionNotes": "Demonstrates Nano Banana 3 editable typography & graphic separation for luxury posters and product landing cards.",
+  "layers": [
+    {
+      "file": "layer-0.png",
+      "label": "Chiaroscuro Concrete",
+      "labelZh": "美术馆光束墙底",
+      "depth": -110,
+      "scale": 1.15,
+      "opacity": 1,
+      "blendMode": "normal"
+    },
+    {
+      "file": "layer-1.png",
+      "label": "Swiss Grid & Arc",
+      "labelZh": "瑞士网格与色弧",
+      "depth": -46,
+      "scale": 1.08,
+      "opacity": 1,
+      "blendMode": "normal"
+    },
+    {
+      "file": "layer-2.png",
+      "label": "Glossy Vinyl & Sleeve",
+      "labelZh": "悬浮黑胶与封套",
+      "depth": 12,
+      "scale": 1.04,
+      "opacity": 1,
+      "blendMode": "normal"
+    },
+    {
+      "file": "layer-3.png",
+      "label": "Editorial Typography",
+      "labelZh": "悬浮大字排版",
+      "depth": 72,
+      "scale": 1.01,
+      "opacity": 1,
+      "blendMode": "normal"
+    },
+    {
+      "file": "layer-4.png",
+      "label": "Optical Glass Prism",
+      "labelZh": "光学棱镜折射",
+      "depth": 128,
+      "scale": 1.02,
+      "opacity": 0.92,
+      "blendMode": "screen"
+    }
+  ]
+}

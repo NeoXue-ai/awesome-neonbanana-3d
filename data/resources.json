@@ -1,0 +1,111 @@
+{
+  "categories": [
+    {
+      "id": "official",
+      "title": "Official Capabilities & Demos",
+      "titleZh": "官方核心能力与示范",
+      "items": [
+        {
+          "name": "google-gemini/demolab — nano-banana-parallax",
+          "url": "https://github.com/google-gemini/demolab",
+          "tag": "Official Skill",
+          "description": "Google Gemini's official agent skill for turning Nano Banana 3 transparent RGBA layers into scroll-driven 4K multi-plane 2.5D parallax storytelling sites.",
+          "descriptionZh": "Google 官方示范仓库中的 `nano-banana-parallax` 技能，基于 Nano Banana 3 原生透明图层一键打造 4K 多平面 2.5D 滚动视差叙事网页。"
+        },
+        {
+          "name": "Google AI Studio & Gemini API (gemini-nano-banana-3)",
+          "url": "https://ai.google.dev/",
+          "tag": "API & Docs",
+          "description": "Access native Layer Decomposition (3–6 full-canvas RGBA layers with inpainted Layer 0 backdrops), editable layered SVGs, and dense visual perception maps.",
+          "descriptionZh": "Google AI Studio 与 Gemini API 入口，原生支持 3–6 层全画布 RGBA 图层分解（底层自动补全）、可编辑分层 SVG 与深度/法线感知图。"
+        },
+        {
+          "name": "Google DeepMind / Official Blog",
+          "url": "https://blog.google/",
+          "tag": "Announcement",
+          "description": "Release deep-dive into Nano Banana 3 spatial understanding, shadow-aware object isolation, and multi-layer editing workflows.",
+          "descriptionZh": "Google 官方发布介绍，详解 Nano Banana 3 的空间理解、光影自适应图层隔离与多层编辑工作流。"
+        }
+      ]
+    },
+    {
+      "id": "3d-engines",
+      "title": "Open-Source 3D Viewers & Pipelines",
+      "titleZh": "开源 3D 渲染器与工作流工具",
+      "items": [
+        {
+          "name": "xikhar/playbanana3",
+          "url": "https://github.com/xikhar/playbanana3",
+          "tag": "WebGL / 3D",
+          "description": "Client-side browser 3D scene reconstruction powered by Nano Banana 3 depth maps, surface normals, and segmentation layers—complete with dynamic relighting and GLB export.",
+          "descriptionZh": "纯浏览器端 3D 场景重建工具：结合 Nano Banana 3 深度图、表面法线与语义分割层实现实时重打光、物理互动及 Blender GLB 导出。"
+        },
+        {
+          "name": "Programalyst/nano-banana-3d",
+          "url": "https://github.com/Programalyst/nano-banana-3d",
+          "tag": "Image-to-3D",
+          "description": "Open-source pipeline bridging Nano Banana consistent multi-view generation with Tencent Hunyuan3D to produce full 3D mesh assets.",
+          "descriptionZh": "将 Nano Banana 多视角一致出图与混元 3D 串联的开源管线，从平面生成直通完整 3D 网格资产。"
+        },
+        {
+          "name": "ketthub/Nano-banana-lab",
+          "url": "https://github.com/ketthub/Nano-banana-lab",
+          "tag": "Local Lab",
+          "description": "Local-first serverless workbench for Gemini image generation with parallel batch runs and direct filesystem sync.",
+          "descriptionZh": "本地优先的无服务器图像实验台，支持并行批量生成与本地文件系统实时同步。"
+        }
+      ]
+    },
+    {
+      "id": "awesome-ecosystem",
+      "title": "Prompt Libraries & Community Lists",
+      "titleZh": "社区 Prompt 精选库",
+      "items": [
+        {
+          "name": "nexu-io/awesome-nano-banana-3-prompts",
+          "url": "https://github.com/nexu-io/awesome-nano-banana-3-prompts",
+          "tag": "NB3 Prompts",
+          "description": "Curated Nano Banana 3 prompt library spanning Smart Layers, Precision Masking, Transparent PNGs, Editable SVG, and 8K upscaling.",
+          "descriptionZh": "精选 Nano Banana 3 提示词库，涵盖 Smart Layers、透明 PNG、可编辑 SVG、字体色值锁定与 8K 高清玩法。"
+        },
+        {
+          "name": "JimmyLv/awesome-nano-banana",
+          "url": "https://github.com/JimmyLv/awesome-nano-banana",
+          "tag": "Community",
+          "description": "Foundational community showcase tracking creative Nano Banana workflows, edits, and visual case studies.",
+          "descriptionZh": "社区早期标杆合集，系统整理了 Nano Banana 系列的创意编辑案例与工作流。"
+        },
+        {
+          "name": "ZeroLu/awesome-nanobanana-pro",
+          "url": "https://github.com/ZeroLu/awesome-nanobanana-pro",
+          "tag": "Gallery",
+          "description": "High-volume multi-language prompt engineering showcase covering 3D dioramas, isometric cutaways, and product visuals.",
+          "descriptionZh": "多语言高密度 Prompt 案例画廊，收录大量 3D 微缩场景、等距剖面与商业视觉模板。"
+        }
+      ]
+    }
+  ],
+  "promptRecipes": [
+    {
+      "id": "clean-5-plane-diorama",
+      "title": "5-Plane Layered Diorama Blueprint",
+      "titleZh": "5 层清晰景深立体场景模板",
+      "badge": "Best for Exploded View",
+      "prompt": "Create a dramatic 4:5 vertical scene designed explicitly for 5-layer depth separation: (Layer 0) expansive atmospheric sky & distant horizon mist with zero foreground clutter, (Layer 1) silhouetted far architecture or mountain ridge, (Layer 2) luminous midground focal landscape, (Layer 3) razor-sharp hero subject centered with clean outer silhouette and rim lighting, (Layer 4) floating foreground framing elements, bokeh particles, or drifting petals at the edges. Cinema lighting, cohesive color grade, crisp object boundaries."
+    },
+    {
+      "id": "shadowbox-papercut",
+      "title": "Physical Shadowbox Paper-Cut",
+      "titleZh": "实体光影剪纸立体灯箱",
+      "badge": "Zero Matting Halo",
+      "prompt": "Luxury museum backlit paper-cut shadowbox diorama in 5 distinct depth planes, fine matte cotton cardstock texture, each plane clearly separated in Z-depth from glowing aurora backplate through layered mountain silhouettes, pine canopy, warm backlit cabin centerpiece, to a dark silhouetted foreground frame. Crisp die-cut edges ideal for clean RGBA layer decomposition."
+    },
+    {
+      "id": "editorial-floating-poster",
+      "title": "Neo-Swiss Floating Typography Poster",
+      "titleZh": "新瑞士立体悬浮海报",
+      "badge": "Editable Text + Layers",
+      "prompt": "High-fashion Swiss editorial exhibition poster structured in 5 independent visual planes: subtle archival paper backdrop with diagonal spotlight, bold geometric color arc, floating glossy hero object with soft cast separation, razor-sharp oversized grotesque headline typography, and foreground translucent optical glass prism flare. Clean spatial separation for interactive 3D card parallax."
+    }
+  ]
+}

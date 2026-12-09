@@ -1,0 +1,341 @@
+{
+  "generatedAt": "2026-12-09T11:49:03.788Z",
+  "count": 5,
+  "scenes": [
+    {
+      "id": "alpine-paper-diorama",
+      "title": "Alpine Paper Shadowbox",
+      "titleZh": "极光雪山立体剪纸灯箱",
+      "category": "papercut",
+      "accent": "#34d399",
+      "ambientGlow": "rgba(52, 211, 153, 0.26)",
+      "aspectRatio": "4/5",
+      "maxTilt": 16,
+      "explodeSpread": 74,
+      "perspective": 1200,
+      "author": {
+        "name": "Awesome Nano Banana 3D",
+        "github": "awesome-nano-banana-3d"
+      },
+      "model": "gemini-nano-banana-3",
+      "sourceType": "starter-showcase",
+      "prompt": "Backlit Nordic paper-cut shadowbox diorama in 5 die-cut cotton cardstock depth planes: shimmering emerald and violet aurora borealis starry sky backplate, snow-capped alpine peaks with backlit ridges, pine forest ridge reflecting aurora on a glacial lake, glowing warm amber A-frame cabin on a snowy hillock, and dark silhouetted pine framing with falling snow.",
+      "decompositionNotes": "Inspired by physical laser-cut shadowbox lamps—each layer features clean die-cut silhouettes that pop dramatically in Exploded View.",
+      "layers": [
+        {
+          "file": "layer-0.png",
+          "label": "Aurora Backplate",
+          "labelZh": "极光棉纸背板",
+          "depth": -118,
+          "scale": 1.18,
+          "opacity": 1,
+          "blendMode": "normal"
+        },
+        {
+          "file": "layer-1.png",
+          "label": "Alpine Snow Peaks",
+          "labelZh": "剪纸雪山远峰",
+          "depth": -54,
+          "scale": 1.1,
+          "opacity": 1,
+          "blendMode": "normal"
+        },
+        {
+          "file": "layer-2.png",
+          "label": "Pine Ridge & Lake",
+          "labelZh": "松林山脊与冰湖",
+          "depth": 4,
+          "scale": 1.05,
+          "opacity": 1,
+          "blendMode": "normal"
+        },
+        {
+          "file": "layer-3.png",
+          "label": "Backlit A-Frame Cabin",
+          "labelZh": "暖光尖顶木屋",
+          "depth": 66,
+          "scale": 1.01,
+          "opacity": 1,
+          "blendMode": "normal"
+        },
+        {
+          "file": "layer-4.png",
+          "label": "Pine Vignette & Snow",
+          "labelZh": "前景松枝框与飘雪",
+          "depth": 132,
+          "scale": 1.02,
+          "opacity": 0.98,
+          "blendMode": "normal"
+        }
+      ]
+    },
+    {
+      "id": "deep-sea-observatory",
+      "title": "Deep Sea Observatory",
+      "titleZh": "深海荧光观测舱",
+      "category": "scifi",
+      "accent": "#38bdf8",
+      "ambientGlow": "rgba(56, 189, 248, 0.28)",
+      "aspectRatio": "4/5",
+      "maxTilt": 17,
+      "explodeSpread": 72,
+      "perspective": 1200,
+      "author": {
+        "name": "Awesome Nano Banana 3D",
+        "github": "awesome-nano-banana-3d"
+      },
+      "model": "gemini-nano-banana-3",
+      "sourceType": "starter-showcase",
+      "prompt": "Looking out through a retro-futuristic brass submarine observatory porthole into a vast sunlit abyssal ocean trench: volumetric cyan god-rays in deep water, a giant bioluminescent humpback whale gliding across the light beam, glowing coral reefs and jellyfish below, machined brass circular viewport frame in foreground, and shimmering underwater bubbles.",
+      "decompositionNotes": "Uses an aperture-frame foreground layer (L3) to create dramatic window-box parallax looking into deep abyssal layers (L0–L2).",
+      "layers": [
+        {
+          "file": "layer-0.png",
+          "label": "Abyssal God-Rays",
+          "labelZh": "深海光柱海沟",
+          "depth": -118,
+          "scale": 1.18,
+          "opacity": 1,
+          "blendMode": "normal"
+        },
+        {
+          "file": "layer-1.png",
+          "label": "Bioluminescent Whale",
+          "labelZh": "深海荧光巨鲸",
+          "depth": -46,
+          "scale": 1.09,
+          "opacity": 1,
+          "blendMode": "normal"
+        },
+        {
+          "file": "layer-2.png",
+          "label": "Coral & Jellyfish",
+          "labelZh": "荧光珊瑚与水母",
+          "depth": 12,
+          "scale": 1.04,
+          "opacity": 1,
+          "blendMode": "normal"
+        },
+        {
+          "file": "layer-3.png",
+          "label": "Brass Porthole Frame",
+          "labelZh": "黄铜观测舷窗框",
+          "depth": 76,
+          "scale": 1.01,
+          "opacity": 1,
+          "blendMode": "normal"
+        },
+        {
+          "file": "layer-4.png",
+          "label": "Bubbles & Plankton",
+          "labelZh": "前景气泡与浮游光点",
+          "depth": 132,
+          "scale": 1.02,
+          "opacity": 0.9,
+          "blendMode": "screen"
+        }
+      ]
+    },
+    {
+      "id": "floating-torii-island",
+      "title": "Floating Torii Island",
+      "titleZh": "云海浮岛鸟居",
+      "category": "diorama",
+      "accent": "#fb7185",
+      "ambientGlow": "rgba(251, 113, 133, 0.26)",
+      "aspectRatio": "4/5",
+      "maxTilt": 16,
+      "explodeSpread": 70,
+      "perspective": 1200,
+      "author": {
+        "name": "Awesome Nano Banana 3D",
+        "github": "awesome-nano-banana-3d"
+      },
+      "model": "gemini-nano-banana-3",
+      "sourceType": "starter-showcase",
+      "prompt": "Magical floating Japanese shrine island suspended above a golden-hour sea of twilight clouds, designed for 5-layer RGBA depth separation: luminous violet-to-apricot sky with crescent moon, drifting sunlit clouds and flying cranes, mossy volcanic floating rock with cascading twin waterfalls, vermilion Torii gate with glowing stone lanterns, and foreground drifting sakura petals.",
+      "decompositionNotes": "5 full-canvas RGBA layers showcasing sky-to-foreground depth separation ideal for miniature floating dioramas.",
+      "layers": [
+        {
+          "file": "layer-0.png",
+          "label": "Twilight Cloud Sea",
+          "labelZh": "暮色星月云海",
+          "depth": -112,
+          "scale": 1.16,
+          "opacity": 1,
+          "blendMode": "normal"
+        },
+        {
+          "file": "layer-1.png",
+          "label": "Sunlit Clouds & Cranes",
+          "labelZh": "流云与飞鹤",
+          "depth": -50,
+          "scale": 1.09,
+          "opacity": 1,
+          "blendMode": "normal"
+        },
+        {
+          "file": "layer-2.png",
+          "label": "Mossy Floating Island",
+          "labelZh": "浮空青苔瀑布岛",
+          "depth": 6,
+          "scale": 1.05,
+          "opacity": 1,
+          "blendMode": "normal"
+        },
+        {
+          "file": "layer-3.png",
+          "label": "Vermilion Torii & Lanterns",
+          "labelZh": "朱红鸟居与石灯笼",
+          "depth": 68,
+          "scale": 1.01,
+          "opacity": 1,
+          "blendMode": "normal"
+        },
+        {
+          "file": "layer-4.png",
+          "label": "Drifting Sakura Petals",
+          "labelZh": "前景飘落樱瓣",
+          "depth": 130,
+          "scale": 1.02,
+          "opacity": 0.96,
+          "blendMode": "normal"
+        }
+      ]
+    },
+    {
+      "id": "neon-tokyo-alley",
+      "title": "Neon Tokyo Rain Alley",
+      "titleZh": "雨夜新东京霓虹巷",
+      "category": "cyberpunk",
+      "accent": "#eaff4a",
+      "ambientGlow": "rgba(234, 255, 74, 0.24)",
+      "aspectRatio": "4/5",
+      "maxTilt": 16,
+      "explodeSpread": 68,
+      "perspective": 1200,
+      "author": {
+        "name": "Awesome Nano Banana 3D",
+        "github": "awesome-nano-banana-3d"
+      },
+      "model": "gemini-nano-banana-3",
+      "sourceType": "starter-showcase",
+      "prompt": "Rain-slicked Neo-Tokyo cyberpunk alley at midnight designed for 5-layer RGBA depth separation: misty towering brutalist skyline backdrop, glowing cyan and magenta vertical kanji billboards, elevated monorail overpass with speed light trails, iconic Neon Banana ramen stall with warm glowing lanterns in foreground, and diagonal luminous rain bokeh.",
+      "decompositionNotes": "5 full-canvas RGBA layers ordered from inpainted midnight skyline (L0) to screen-blended rain bokeh HUD (L4).",
+      "layers": [
+        {
+          "file": "layer-0.png",
+          "label": "Midnight Megacity",
+          "labelZh": "雨夜巨塔天际线",
+          "depth": -110,
+          "scale": 1.16,
+          "opacity": 1,
+          "blendMode": "normal"
+        },
+        {
+          "file": "layer-1.png",
+          "label": "Neon Kanji Billboards",
+          "labelZh": "赛博霓虹招牌",
+          "depth": -48,
+          "scale": 1.09,
+          "opacity": 1,
+          "blendMode": "normal"
+        },
+        {
+          "file": "layer-2.png",
+          "label": "Monorail Overpass",
+          "labelZh": "高架轻轨光轨",
+          "depth": 8,
+          "scale": 1.04,
+          "opacity": 1,
+          "blendMode": "normal"
+        },
+        {
+          "file": "layer-3.png",
+          "label": "Banana Ramen Stall",
+          "labelZh": "霓虹香蕉拉面亭",
+          "depth": 70,
+          "scale": 1.01,
+          "opacity": 1,
+          "blendMode": "normal"
+        },
+        {
+          "file": "layer-4.png",
+          "label": "Rain & Lens Bokeh",
+          "labelZh": "前景雨丝与光斑",
+          "depth": 128,
+          "scale": 1.02,
+          "opacity": 0.94,
+          "blendMode": "screen"
+        }
+      ]
+    },
+    {
+      "id": "swiss-vinyl-editorial",
+      "title": "Swiss Vinyl Edition 03",
+      "titleZh": "新瑞士黑胶立体海报",
+      "category": "editorial",
+      "accent": "#ff6b4a",
+      "ambientGlow": "rgba(255, 107, 74, 0.24)",
+      "aspectRatio": "4/5",
+      "maxTilt": 15,
+      "explodeSpread": 68,
+      "perspective": 1200,
+      "author": {
+        "name": "Awesome Nano Banana 3D",
+        "github": "awesome-nano-banana-3d"
+      },
+      "model": "gemini-nano-banana-3",
+      "sourceType": "starter-showcase",
+      "prompt": "Museum-grade Neo-Swiss exhibition poster composed in 5 floating spatial layers: warm chiaroscuro studio concrete backdrop with diagonal spotlight, precision Swiss grid and vermilion chromatic arc, floating glossy vinyl record emerging from a collector sleeve, oversized grotesque typography NANO 03, and a translucent iridescent optical glass prism in extreme foreground.",
+      "decompositionNotes": "Demonstrates Nano Banana 3 editable typography & graphic separation for luxury posters and product landing cards.",
+      "layers": [
+        {
+          "file": "layer-0.png",
+          "label": "Chiaroscuro Concrete",
+          "labelZh": "美术馆光束墙底",
+          "depth": -110,
+          "scale": 1.15,
+          "opacity": 1,
+          "blendMode": "normal"
+        },
+        {
+          "file": "layer-1.png",
+          "label": "Swiss Grid & Arc",
+          "labelZh": "瑞士网格与色弧",
+          "depth": -46,
+          "scale": 1.08,
+          "opacity": 1,
+          "blendMode": "normal"
+        },
+        {
+          "file": "layer-2.png",
+          "label": "Glossy Vinyl & Sleeve",
+          "labelZh": "悬浮黑胶与封套",
+          "depth": 12,
+          "scale": 1.04,
+          "opacity": 1,
+          "blendMode": "normal"
+        },
+        {
+          "file": "layer-3.png",
+          "label": "Editorial Typography",
+          "labelZh": "悬浮大字排版",
+          "depth": 72,
+          "scale": 1.01,
+          "opacity": 1,
+          "blendMode": "normal"
+        },
+        {
+          "file": "layer-4.png",
+          "label": "Optical Glass Prism",
+          "labelZh": "光学棱镜折射",
+          "depth": 128,
+          "scale": 1.02,
+          "opacity": 0.92,
+          "blendMode": "screen"
+        }
+      ]
+    }
+  ]
+}
