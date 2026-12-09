@@ -26,7 +26,7 @@ function copyDirRecursive(src: string, dest: string) {
  */
 function awesomeDataPlugin(): Plugin {
   return {
-    name: 'awesome-nano-banana-assets',
+    name: 'awesome-neonbanana-assets',
     configureServer(server) {
       server.middlewares.use((req, res, next) => {
         const urlPath = (req.url || '').split('?')[0];

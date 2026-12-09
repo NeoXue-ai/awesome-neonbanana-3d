@@ -12,10 +12,12 @@ import { fileURLToPath } from 'node:url';
 
 const __dirname = path.dirname(fileURLToPath(import.meta.url));
 const ROOT = path.resolve(__dirname, '..');
-const REPO_SLUG = 'NeoXue-ai/awesome-nano-banana-3d';
+const REPO_SLUG = 'NeoXue-ai/awesome-neonbanana-3d';
 const REPO_URL = `https://github.com/${REPO_SLUG}`;
 const SITE_URL = 'https://neonbanana.xyz';
 const LIVE_URL = 'https://neonbanana.xyz/nano-banana-3d-layers';
+const LIVE_URL_ZH = 'https://neonbanana.xyz/zh-TW/nano-banana-3d-layers';
+const GUIDE_URL = 'https://neonbanana.xyz/blog/how-to-make-3d-images-with-nano-banana-3';
 
 function loadJson(relPath) {
   return JSON.parse(fs.readFileSync(path.join(ROOT, relPath), 'utf8'));
@@ -35,7 +37,8 @@ function buildShowcaseTable(scenes, lang) {
       const title = isZh ? scene.titleZh || scene.title : scene.title;
       const layerWord = isZh ? `${scene.layers.length} 层透明 PNG` : `${scene.layers.length} RGBA layers`;
       const imgPath = `scenes/${scene.id}/preview.png`;
-      const deepLink = `${LIVE_URL}?scene=${encodeURIComponent(scene.id)}&explode=1${isZh ? '&lang=zh' : ''}`;
+      const baseLive = isZh ? LIVE_URL_ZH : LIVE_URL;
+      const deepLink = `${baseLive}?scene=${encodeURIComponent(scene.id)}&explode=1`;
       return `<td align="center" width="33%"><a href="${deepLink}"><img src="${imgPath}" alt="${escapeCell(title)}" width="240" /></a><br/><b><a href="${deepLink}">${escapeCell(title)}</a></b><br/><code>${scene.category}</code> · <sub>${layerWord}</sub></td>`;
     });
     while (cols.length < 3) {
@@ -89,8 +92,8 @@ function buildPromptRecipesMarkdown(resources, lang) {
 function renderReadmeEn(scenes, resources) {
   const hasHeroGif = fs.existsSync(path.join(ROOT, 'assets', 'hero-demo.gif'));
   const heroMedia = hasHeroGif
-    ? `<p align="center">\n  <a href="${LIVE_URL}?explode=1">\n    <img src="assets/hero-demo.gif" alt="Awesome Nano Banana 3D — Interactive Multi-Layer 3D Tilt & Exploded View Demo" width="780" />\n  </a>\n</p>`
-    : `<p align="center">\n  <a href="${LIVE_URL}"><img src="scenes/${scenes[0].id}/preview.png" alt="Awesome Nano Banana 3D Showcase" width="320" /></a>\n</p>`;
+    ? `<p align="center">\n  <a href="${LIVE_URL}?explode=1">\n    <img src="assets/hero-demo.gif" alt="Awesome NeonBanana 3D — Interactive Multi-Layer 3D Tilt & Exploded View Demo" width="780" />\n  </a>\n</p>`
+    : `<p align="center">\n  <a href="${LIVE_URL}"><img src="scenes/${scenes[0].id}/preview.png" alt="Awesome NeonBanana 3D Showcase" width="320" /></a>\n</p>`;
 
   const hasBreakdown = fs.existsSync(path.join(ROOT, 'assets', 'breakdown-workflow.png'));
   const breakdownBlock = hasBreakdown
@@ -99,14 +102,15 @@ function renderReadmeEn(scenes, resources) {
 
   return `<div align="center">
 
-<h1>🍌 Awesome Nano Banana 3D</h1>
+<h1>🍌 Awesome NeonBanana 3D</h1>
 
 <p><strong>Multi-Layer Stitched 3D Images · 2.5D Cinema Reel · Interactive Exploded-Layer Gallery · Zero-Backend DIY Studio</strong></p>
-<p>Curated artworks, prompt blueprints, CLI tooling, and open-source 2.5D/3D engines built around <strong>Google Nano Banana 3</strong> (<code>gemini-nano-banana-3</code> / Neon Banana) native <strong>Layer Decomposition</strong>.</p>
+<p>Open-source companion to <strong><a href="${SITE_URL}">NeonBanana.xyz</a></strong> — curated artworks, prompt blueprints, peel-back CLI tooling, and 60fps 2.5D/3D engines built for <strong>NeonBanana / Nano Banana 3</strong> (<code>gemini-nano-banana-3</code>) native <strong>Layer Decomposition</strong>.</p>
 
 <p>
   <a href="${LIVE_URL}"><strong>🚀 Live 3D Gallery (neonbanana.xyz)</strong></a> ·
   <a href="${LIVE_URL}?studio=1"><strong>🛠️ DIY 3D Studio</strong></a> ·
+  <a href="${GUIDE_URL}"><strong>📖 3D Layers Guide</strong></a> ·
   <a href="${SITE_URL}"><strong>⚡ NeonBanana AI Studio</strong></a> ·
   <a href="README.md"><strong>English</strong></a> ·
   <a href="README.zh-CN.md">简体中文</a> ·
@@ -157,7 +161,7 @@ Try the interactive museum gallery & drag-and-drop DIY studio live at **[neonban
 
 \`\`\`bash
 git clone ${REPO_URL}.git
-cd awesome-nano-banana-3d
+cd awesome-neonbanana-3d
 npm install
 npm run dev
 \`\`\`
@@ -217,24 +221,25 @@ See [CONTRIBUTING.md](CONTRIBUTING.md) for the full 3-step guide.
 function renderReadmeZh(scenes, resources) {
   const hasHeroGif = fs.existsSync(path.join(ROOT, 'assets', 'hero-demo.gif'));
   const heroMedia = hasHeroGif
-    ? `<p align="center">\n  <a href="${LIVE_URL}?explode=1&lang=zh">\n    <img src="assets/hero-demo.gif" alt="Awesome Nano Banana 3D — 多层 3D 视差与分层爆炸视图演示" width="780" />\n  </a>\n</p>`
-    : `<p align="center">\n  <a href="${LIVE_URL}?lang=zh"><img src="scenes/${scenes[0].id}/preview.png" alt="Awesome Nano Banana 3D 精选画廊" width="320" /></a>\n</p>`;
+    ? `<p align="center">\n  <a href="${LIVE_URL_ZH}?explode=1">\n    <img src="assets/hero-demo.gif" alt="Awesome NeonBanana 3D — 多层 3D 视差与分层爆炸视图演示" width="780" />\n  </a>\n</p>`
+    : `<p align="center">\n  <a href="${LIVE_URL_ZH}"><img src="scenes/${scenes[0].id}/preview.png" alt="Awesome NeonBanana 3D 精选画廊" width="320" /></a>\n</p>`;
 
   const hasBreakdown = fs.existsSync(path.join(ROOT, 'assets', 'breakdown-workflow.png'));
   const breakdownBlockZh = hasBreakdown
-    ? `\n<p align="center">\n  <a href="${LIVE_URL}?scene=kyoto-lantern-bridge&explode=1&lang=zh">\n    <img src="assets/breakdown-workflow.png" alt="Nano Banana 3 1+4 透明分层拆解流程图" width="780" />\n  </a>\n</p>\n`
+    ? `\n<p align="center">\n  <a href="${LIVE_URL_ZH}?scene=kyoto-lantern-bridge&explode=1">\n    <img src="assets/breakdown-workflow.png" alt="NeonBanana / Nano Banana 3 1+4 透明分层拆解流程图" width="780" />\n  </a>\n</p>\n`
     : '';
 
   return `<div align="center">
 
-<h1>🍌 Awesome Nano Banana 3D</h1>
+<h1>🍌 Awesome NeonBanana 3D</h1>
 
 <p><strong>多层图片拼接 3D 立体画 · 2.5D 电影运镜 · 交互式分层爆炸画廊 · 零后端拖拽 DIY 工坊</strong></p>
-<p>围绕 <strong>Google Nano Banana 3</strong>（<code>gemini-nano-banana-3</code>，社区常称 Neon Banana）原生<strong>图层分解（Layer Decomposition）</strong>新玩法打造的精选开源画廊、Prompt 配方、拆层 CLI 与轻量 3D 引擎合集。</p>
+<p><strong><a href="${SITE_URL}">NeonBanana.xyz</a></strong> 官方配套开源项目 — 围绕 <strong>NeonBanana / Nano Banana 3</strong>（<code>gemini-nano-banana-3</code>）原生<strong>图层分解（Layer Decomposition）</strong>新玩法打造的精选画廊、Prompt 配方、逐层剥离 CLI 与轻量 3D 引擎合集。</p>
 
 <p>
-  <a href="${LIVE_URL}?lang=zh"><strong>🚀 在线体验 3D 画廊 (neonbanana.xyz)</strong></a> ·
-  <a href="${LIVE_URL}?studio=1&lang=zh"><strong>🛠️ 打开 DIY 3D 工坊</strong></a> ·
+  <a href="${LIVE_URL_ZH}"><strong>🚀 在线体验 3D 画廊 (neonbanana.xyz)</strong></a> ·
+  <a href="${LIVE_URL_ZH}?studio=1"><strong>🛠️ 打开 DIY 3D 工坊</strong></a> ·
+  <a href="${GUIDE_URL}"><strong>📖 3D 拆层完整教程</strong></a> ·
   <a href="${SITE_URL}"><strong>⚡ NeonBanana 免费生图站</strong></a> ·
   <a href="README.md">English</a> ·
   <a href="README.zh-CN.md"><strong>简体中文</strong></a> ·
@@ -242,7 +247,7 @@ function renderReadmeZh(scenes, resources) {
 </p>
 
 <p>
-  <a href="${LIVE_URL}?lang=zh"><img src="https://img.shields.io/badge/在线体验-neonbanana.xyz-e5ff00?style=flat-square&labelColor=050608" alt="在线体验 neonbanana.xyz 3D 画廊" /></a>
+  <a href="${LIVE_URL_ZH}"><img src="https://img.shields.io/badge/在线体验-neonbanana.xyz-e5ff00?style=flat-square&labelColor=050608" alt="在线体验 neonbanana.xyz 3D 画廊" /></a>
   <img src="https://img.shields.io/badge/Model-gemini--nano--banana--3-38bdf8?style=flat-square&labelColor=050608" alt="Nano Banana 3" />
   <img src="https://img.shields.io/badge/精选%203D%20场景-${scenes.length}-22c55e?style=flat-square&labelColor=050608" alt="场景数量" />
   <img src="https://img.shields.io/badge/运行时-%3C25KB%20零WebGL依赖-a855f7?style=flat-square&labelColor=050608" alt="极简轻量" />
@@ -269,7 +274,7 @@ ${breakdownBlockZh}
 
 ## 🖼️ 精选多层 3D 交互画廊（100% 真机 \`gemini-nano-banana-3\` 生成拆层）
 
-> **以下全部 5 组电影级作品均由真机 \`gemini-nano-banana-3\` 生成并通过「逐层剥离补全 + 语义 Alpha 蒙版」拆解为 4 张全画布对齐透明 PNG**（连人物背后被遮挡的木桥、天台与吧台都完整无损补全！）。点击任意作品卡片直达 **[neonbanana.xyz/nano-banana-3d-layers](${LIVE_URL}?lang=zh)** 实时旋转体验！
+> **以下全部 5 组电影级作品均由真机 \`gemini-nano-banana-3\` 生成并通过「逐层剥离补全 + 语义 Alpha 蒙版」拆解为 4 张全画布对齐透明 PNG**（连人物背后被遮挡的木桥、天台与吧台都完整无损补全！）。点击任意作品卡片直达 **[neonbanana.xyz/zh-TW/nano-banana-3d-layers](${LIVE_URL_ZH})** 实时旋转体验！
 
 ${buildShowcaseTable(scenes, 'zh')}
 
@@ -281,11 +286,11 @@ ${buildLayerRecipeList(scenes, 'zh')}
 
 ## 🚀 本地运行画廊与 DIY 工坊
 
-直接前往官网体验在线 3D 画廊与拖拽 DIY 工坊：**[neonbanana.xyz/nano-banana-3d-layers](${LIVE_URL}?lang=zh)**（由 [NeonBanana.xyz](${SITE_URL}) 强力驱动），或在本地 10 秒跑起开发环境：
+直接前往官网体验在线 3D 画廊与拖拽 DIY 工坊：**[neonbanana.xyz/zh-TW/nano-banana-3d-layers](${LIVE_URL_ZH})**（由 [NeonBanana.xyz](${SITE_URL}) 强力驱动），或在本地 10 秒跑起开发环境：
 
 \`\`\`bash
 git clone ${REPO_URL}.git
-cd awesome-nano-banana-3d
+cd awesome-neonbanana-3d
 npm install
 npm run dev
 \`\`\`

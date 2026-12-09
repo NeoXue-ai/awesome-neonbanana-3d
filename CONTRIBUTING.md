@@ -1,4 +1,4 @@
-# Contributing to `awesome-nano-banana-3d` 🍌🧊
+# Contributing to `awesome-neonbanana-3d` 🍌🧊
 
 We love community multi-layer 3D artworks, Nano Banana 3 Layer Decomposition recipes, and open-source parallax tools!
 

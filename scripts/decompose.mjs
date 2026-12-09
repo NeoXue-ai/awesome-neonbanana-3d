@@ -4,7 +4,7 @@
  *
  * Implements the exact production-verified "Peel-Back Clean Plates + Semantic
  * Alpha Matte" pipeline used to generate every film-grade 4-layer RGBA showcase
- * in awesome-nano-banana-3d — zero green-screen spill, 100% original pixels,
+ * in awesome-neonbanana-3d — zero green-screen spill, 100% original pixels,
  * and complete background inpainting behind occluded foreground subjects!
  *
  * Works with:

@@ -110,8 +110,10 @@ class AwesomeNanoBananaApp {
   --slug cyber-lantern-street \\
   --title "Cyber Lantern Street" \\
   --category cyberpunk \\
-  --layers 5 \\
-  --input ./artwork.png`;
+  --input ./artwork.png \\
+  --l3 "foreground cyberpunk samurai" \\
+  --l2 "wet bridge railing" \\
+  --l1 "neon canal storefronts"`;
 
     this.root.innerHTML = `
       <div class="nb-ambient-bg" aria-hidden="true"></div>
@@ -127,7 +129,7 @@ class AwesomeNanoBananaApp {
                 <path d="M13 24L32 14L51 24L32 34Z" stroke="#38bdf8" stroke-width="2.5" opacity="0.8"/>
               </svg>
             </span>
-            <span class="nb-brand-text">awesome-nano-banana-<strong>3d</strong></span>
+            <span class="nb-brand-text">awesome-neonbanana-<strong>3d</strong></span>
           </a>
 
           <nav class="nb-nav-links" aria-label="Primary">
@@ -144,7 +146,7 @@ class AwesomeNanoBananaApp {
             </button>
             <a
               class="nb-star-btn"
-              href="https://github.com/NeoXue-ai/awesome-nano-banana-3d"
+              href="https://github.com/NeoXue-ai/awesome-neonbanana-3d"
               target="_blank"
               rel="noopener noreferrer"
             >
@@ -402,12 +404,12 @@ class AwesomeNanoBananaApp {
       <footer class="nb-footer">
         <div class="nb-container nb-footer-inner">
           <div>
-            <strong>🍌 awesome-nano-banana-3d</strong>
+            <strong>🍌 awesome-neonbanana-3d</strong>
             <p>${t.footerTagline}</p>
           </div>
           <div class="nb-footer-links">
             <button type="button" class="nb-chip-btn" data-open-studio>${t.navStudio}</button>
-            <a class="nb-chip-btn" href="https://github.com/NeoXue-ai/awesome-nano-banana-3d/blob/main/CONTRIBUTING.md" target="_blank" rel="noopener noreferrer">${t.footerPr}</a>
+            <a class="nb-chip-btn" href="https://github.com/NeoXue-ai/awesome-neonbanana-3d/blob/main/CONTRIBUTING.md" target="_blank" rel="noopener noreferrer">${t.footerPr}</a>
           </div>
         </div>
       </footer>

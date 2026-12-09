@@ -1,13 +1,14 @@
 <div align="center">
 
-<h1>🍌 Awesome Nano Banana 3D</h1>
+<h1>🍌 Awesome NeonBanana 3D</h1>
 
 <p><strong>Multi-Layer Stitched 3D Images · 2.5D Cinema Reel · Interactive Exploded-Layer Gallery · Zero-Backend DIY Studio</strong></p>
-<p>Curated artworks, prompt blueprints, CLI tooling, and open-source 2.5D/3D engines built around <strong>Google Nano Banana 3</strong> (<code>gemini-nano-banana-3</code> / Neon Banana) native <strong>Layer Decomposition</strong>.</p>
+<p>Open-source companion to <strong><a href="https://neonbanana.xyz">NeonBanana.xyz</a></strong> — curated artworks, prompt blueprints, peel-back CLI tooling, and 60fps 2.5D/3D engines built for <strong>NeonBanana / Nano Banana 3</strong> (<code>gemini-nano-banana-3</code>) native <strong>Layer Decomposition</strong>.</p>
 
 <p>
   <a href="https://neonbanana.xyz/nano-banana-3d-layers"><strong>🚀 Live 3D Gallery (neonbanana.xyz)</strong></a> ·
   <a href="https://neonbanana.xyz/nano-banana-3d-layers?studio=1"><strong>🛠️ DIY 3D Studio</strong></a> ·
+  <a href="https://neonbanana.xyz/blog/how-to-make-3d-images-with-nano-banana-3"><strong>📖 3D Layers Guide</strong></a> ·
   <a href="https://neonbanana.xyz"><strong>⚡ NeonBanana AI Studio</strong></a> ·
   <a href="README.md"><strong>English</strong></a> ·
   <a href="README.zh-CN.md">简体中文</a> ·
@@ -19,14 +20,14 @@
   <img src="https://img.shields.io/badge/Model-gemini--nano--banana--3-38bdf8?style=flat-square&labelColor=050608" alt="Nano Banana 3" />
   <img src="https://img.shields.io/badge/Curated%203D%20Scenes-5-22c55e?style=flat-square&labelColor=050608" alt="Scenes count" />
   <img src="https://img.shields.io/badge/Runtime-%3C25KB%20Zero--WebGL-a855f7?style=flat-square&labelColor=050608" alt="Lightweight Runtime" />
-  <a href="https://github.com/NeoXue-ai/awesome-nano-banana-3d/blob/main/LICENSE"><img src="https://img.shields.io/badge/License-MIT-f4f4f5?style=flat-square&labelColor=050608" alt="MIT License" /></a>
+  <a href="https://github.com/NeoXue-ai/awesome-neonbanana-3d/blob/main/LICENSE"><img src="https://img.shields.io/badge/License-MIT-f4f4f5?style=flat-square&labelColor=050608" alt="MIT License" /></a>
 </p>
 
 </div>
 
 <p align="center">
   <a href="https://neonbanana.xyz/nano-banana-3d-layers?explode=1">
-    <img src="assets/hero-demo.gif" alt="Awesome Nano Banana 3D — Interactive Multi-Layer 3D Tilt & Exploded View Demo" width="780" />
+    <img src="assets/hero-demo.gif" alt="Awesome NeonBanana 3D — Interactive Multi-Layer 3D Tilt & Exploded View Demo" width="780" />
   </a>
 </p>
 
@@ -87,8 +88,8 @@ Stack those transparent slices along the Z-axis and any static AI image becomes 
 Try the interactive museum gallery & drag-and-drop DIY studio live at **[neonbanana.xyz/nano-banana-3d-layers](https://neonbanana.xyz/nano-banana-3d-layers)** (powered by [NeonBanana.xyz](https://neonbanana.xyz)), or run it locally in 10 seconds:
 
 ```bash
-git clone https://github.com/NeoXue-ai/awesome-nano-banana-3d.git
-cd awesome-nano-banana-3d
+git clone https://github.com/NeoXue-ai/awesome-neonbanana-3d.git
+cd awesome-neonbanana-3d
 npm install
 npm run dev
 ```

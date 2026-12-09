@@ -150,7 +150,7 @@ export class StudioModal {
       author: { name: 'Studio Creator', github: '' },
       model: 'gemini-nano-banana-3',
       sourceType: 'studio',
-      prompt: 'Custom multi-layer RGBA scene assembled in Awesome Nano Banana 3D Studio.',
+      prompt: 'Custom multi-layer RGBA scene assembled in Awesome NeonBanana 3D Studio.',
       layers: this.state.layers,
     });
 

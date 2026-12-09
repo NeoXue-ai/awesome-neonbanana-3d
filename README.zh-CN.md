@@ -1,13 +1,14 @@
 <div align="center">
 
-<h1>🍌 Awesome Nano Banana 3D</h1>
+<h1>🍌 Awesome NeonBanana 3D</h1>
 
 <p><strong>多层图片拼接 3D 立体画 · 2.5D 电影运镜 · 交互式分层爆炸画廊 · 零后端拖拽 DIY 工坊</strong></p>
-<p>围绕 <strong>Google Nano Banana 3</strong>（<code>gemini-nano-banana-3</code>，社区常称 Neon Banana）原生<strong>图层分解（Layer Decomposition）</strong>新玩法打造的精选开源画廊、Prompt 配方、拆层 CLI 与轻量 3D 引擎合集。</p>
+<p><strong><a href="https://neonbanana.xyz">NeonBanana.xyz</a></strong> 官方配套开源项目 — 围绕 <strong>NeonBanana / Nano Banana 3</strong>（<code>gemini-nano-banana-3</code>）原生<strong>图层分解（Layer Decomposition）</strong>新玩法打造的精选画廊、Prompt 配方、逐层剥离 CLI 与轻量 3D 引擎合集。</p>
 
 <p>
-  <a href="https://neonbanana.xyz/nano-banana-3d-layers?lang=zh"><strong>🚀 在线体验 3D 画廊 (neonbanana.xyz)</strong></a> ·
-  <a href="https://neonbanana.xyz/nano-banana-3d-layers?studio=1&lang=zh"><strong>🛠️ 打开 DIY 3D 工坊</strong></a> ·
+  <a href="https://neonbanana.xyz/zh-TW/nano-banana-3d-layers"><strong>🚀 在线体验 3D 画廊 (neonbanana.xyz)</strong></a> ·
+  <a href="https://neonbanana.xyz/zh-TW/nano-banana-3d-layers?studio=1"><strong>🛠️ 打开 DIY 3D 工坊</strong></a> ·
+  <a href="https://neonbanana.xyz/blog/how-to-make-3d-images-with-nano-banana-3"><strong>📖 3D 拆层完整教程</strong></a> ·
   <a href="https://neonbanana.xyz"><strong>⚡ NeonBanana 免费生图站</strong></a> ·
   <a href="README.md">English</a> ·
   <a href="README.zh-CN.md"><strong>简体中文</strong></a> ·
@@ -15,18 +16,18 @@
 </p>
 
 <p>
-  <a href="https://neonbanana.xyz/nano-banana-3d-layers?lang=zh"><img src="https://img.shields.io/badge/在线体验-neonbanana.xyz-e5ff00?style=flat-square&labelColor=050608" alt="在线体验 neonbanana.xyz 3D 画廊" /></a>
+  <a href="https://neonbanana.xyz/zh-TW/nano-banana-3d-layers"><img src="https://img.shields.io/badge/在线体验-neonbanana.xyz-e5ff00?style=flat-square&labelColor=050608" alt="在线体验 neonbanana.xyz 3D 画廊" /></a>
   <img src="https://img.shields.io/badge/Model-gemini--nano--banana--3-38bdf8?style=flat-square&labelColor=050608" alt="Nano Banana 3" />
   <img src="https://img.shields.io/badge/精选%203D%20场景-5-22c55e?style=flat-square&labelColor=050608" alt="场景数量" />
   <img src="https://img.shields.io/badge/运行时-%3C25KB%20零WebGL依赖-a855f7?style=flat-square&labelColor=050608" alt="极简轻量" />
-  <a href="https://github.com/NeoXue-ai/awesome-nano-banana-3d/blob/main/LICENSE"><img src="https://img.shields.io/badge/License-MIT-f4f4f5?style=flat-square&labelColor=050608" alt="MIT 协议" /></a>
+  <a href="https://github.com/NeoXue-ai/awesome-neonbanana-3d/blob/main/LICENSE"><img src="https://img.shields.io/badge/License-MIT-f4f4f5?style=flat-square&labelColor=050608" alt="MIT 协议" /></a>
 </p>
 
 </div>
 
 <p align="center">
-  <a href="https://neonbanana.xyz/nano-banana-3d-layers?explode=1&lang=zh">
-    <img src="assets/hero-demo.gif" alt="Awesome Nano Banana 3D — 多层 3D 视差与分层爆炸视图演示" width="780" />
+  <a href="https://neonbanana.xyz/zh-TW/nano-banana-3d-layers?explode=1">
+    <img src="assets/hero-demo.gif" alt="Awesome NeonBanana 3D — 多层 3D 视差与分层爆炸视图演示" width="780" />
   </a>
 </p>
 
@@ -43,8 +44,8 @@
 - **零后端拖拽 DIY 工坊 + 单文件导出**：直接把你的 Nano Banana 3 多层透明 PNG 拖进网页调景深，一键导出 **< 6KB 运行时的独立单文件 `.html` 3D 卡片**（可嵌入任意博客/作品集）或 PR 配置文件。
 
 <p align="center">
-  <a href="https://neonbanana.xyz/nano-banana-3d-layers?scene=kyoto-lantern-bridge&explode=1&lang=zh">
-    <img src="assets/breakdown-workflow.png" alt="Nano Banana 3 1+4 透明分层拆解流程图" width="780" />
+  <a href="https://neonbanana.xyz/zh-TW/nano-banana-3d-layers?scene=kyoto-lantern-bridge&explode=1">
+    <img src="assets/breakdown-workflow.png" alt="NeonBanana / Nano Banana 3 1+4 透明分层拆解流程图" width="780" />
   </a>
 </p>
 
@@ -52,17 +53,17 @@
 
 ## 🖼️ 精选多层 3D 交互画廊（100% 真机 `gemini-nano-banana-3` 生成拆层）
 
-> **以下全部 5 组电影级作品均由真机 `gemini-nano-banana-3` 生成并通过「逐层剥离补全 + 语义 Alpha 蒙版」拆解为 4 张全画布对齐透明 PNG**（连人物背后被遮挡的木桥、天台与吧台都完整无损补全！）。点击任意作品卡片直达 **[neonbanana.xyz/nano-banana-3d-layers](https://neonbanana.xyz/nano-banana-3d-layers?lang=zh)** 实时旋转体验！
+> **以下全部 5 组电影级作品均由真机 `gemini-nano-banana-3` 生成并通过「逐层剥离补全 + 语义 Alpha 蒙版」拆解为 4 张全画布对齐透明 PNG**（连人物背后被遮挡的木桥、天台与吧台都完整无损补全！）。点击任意作品卡片直达 **[neonbanana.xyz/zh-TW/nano-banana-3d-layers](https://neonbanana.xyz/zh-TW/nano-banana-3d-layers)** 实时旋转体验！
 
 <table>
   <tr>
-    <td align="center" width="33%"><a href="https://neonbanana.xyz/nano-banana-3d-layers?scene=cyber-shibuya-samurai&explode=1&lang=zh"><img src="scenes/cyber-shibuya-samurai/preview.png" alt="赛博涩谷光刃浪人" width="240" /></a><br/><b><a href="https://neonbanana.xyz/nano-banana-3d-layers?scene=cyber-shibuya-samurai&explode=1&lang=zh">赛博涩谷光刃浪人</a></b><br/><code>cyberpunk</code> · <sub>4 层透明 PNG</sub></td>
-    <td align="center" width="33%"><a href="https://neonbanana.xyz/nano-banana-3d-layers?scene=jade-dragon-sanctuary&explode=1&lang=zh"><img src="scenes/jade-dragon-sanctuary/preview.png" alt="云海玉龙仙阁" width="240" /></a><br/><b><a href="https://neonbanana.xyz/nano-banana-3d-layers?scene=jade-dragon-sanctuary&explode=1&lang=zh">云海玉龙仙阁</a></b><br/><code>fantasy</code> · <sub>4 层透明 PNG</sub></td>
-    <td align="center" width="33%"><a href="https://neonbanana.xyz/nano-banana-3d-layers?scene=kyoto-lantern-bridge&explode=1&lang=zh"><img src="scenes/kyoto-lantern-bridge/preview.png" alt="千灯古桥夜行" width="240" /></a><br/><b><a href="https://neonbanana.xyz/nano-banana-3d-layers?scene=kyoto-lantern-bridge&explode=1&lang=zh">千灯古桥夜行</a></b><br/><code>anime</code> · <sub>4 层透明 PNG</sub></td>
+    <td align="center" width="33%"><a href="https://neonbanana.xyz/zh-TW/nano-banana-3d-layers?scene=cyber-shibuya-samurai&explode=1"><img src="scenes/cyber-shibuya-samurai/preview.png" alt="赛博涩谷光刃浪人" width="240" /></a><br/><b><a href="https://neonbanana.xyz/zh-TW/nano-banana-3d-layers?scene=cyber-shibuya-samurai&explode=1">赛博涩谷光刃浪人</a></b><br/><code>cyberpunk</code> · <sub>4 层透明 PNG</sub></td>
+    <td align="center" width="33%"><a href="https://neonbanana.xyz/zh-TW/nano-banana-3d-layers?scene=jade-dragon-sanctuary&explode=1"><img src="scenes/jade-dragon-sanctuary/preview.png" alt="云海玉龙仙阁" width="240" /></a><br/><b><a href="https://neonbanana.xyz/zh-TW/nano-banana-3d-layers?scene=jade-dragon-sanctuary&explode=1">云海玉龙仙阁</a></b><br/><code>fantasy</code> · <sub>4 层透明 PNG</sub></td>
+    <td align="center" width="33%"><a href="https://neonbanana.xyz/zh-TW/nano-banana-3d-layers?scene=kyoto-lantern-bridge&explode=1"><img src="scenes/kyoto-lantern-bridge/preview.png" alt="千灯古桥夜行" width="240" /></a><br/><b><a href="https://neonbanana.xyz/zh-TW/nano-banana-3d-layers?scene=kyoto-lantern-bridge&explode=1">千灯古桥夜行</a></b><br/><code>anime</code> · <sub>4 层透明 PNG</sub></td>
   </tr>
   <tr>
-    <td align="center" width="33%"><a href="https://neonbanana.xyz/nano-banana-3d-layers?scene=midnight-sakura-ramen-cat&explode=1&lang=zh"><img src="scenes/midnight-sakura-ramen-cat/preview.png" alt="樱夜拉面花猫" width="240" /></a><br/><b><a href="https://neonbanana.xyz/nano-banana-3d-layers?scene=midnight-sakura-ramen-cat&explode=1&lang=zh">樱夜拉面花猫</a></b><br/><code>diorama</code> · <sub>4 层透明 PNG</sub></td>
-    <td align="center" width="33%"><a href="https://neonbanana.xyz/nano-banana-3d-layers?scene=orbital-crystal-astronaut&explode=1&lang=zh"><img src="scenes/orbital-crystal-astronaut/preview.png" alt="晶碎星云宇航员" width="240" /></a><br/><b><a href="https://neonbanana.xyz/nano-banana-3d-layers?scene=orbital-crystal-astronaut&explode=1&lang=zh">晶碎星云宇航员</a></b><br/><code>scifi</code> · <sub>4 层透明 PNG</sub></td>
+    <td align="center" width="33%"><a href="https://neonbanana.xyz/zh-TW/nano-banana-3d-layers?scene=midnight-sakura-ramen-cat&explode=1"><img src="scenes/midnight-sakura-ramen-cat/preview.png" alt="樱夜拉面花猫" width="240" /></a><br/><b><a href="https://neonbanana.xyz/zh-TW/nano-banana-3d-layers?scene=midnight-sakura-ramen-cat&explode=1">樱夜拉面花猫</a></b><br/><code>diorama</code> · <sub>4 层透明 PNG</sub></td>
+    <td align="center" width="33%"><a href="https://neonbanana.xyz/zh-TW/nano-banana-3d-layers?scene=orbital-crystal-astronaut&explode=1"><img src="scenes/orbital-crystal-astronaut/preview.png" alt="晶碎星云宇航员" width="240" /></a><br/><b><a href="https://neonbanana.xyz/zh-TW/nano-banana-3d-layers?scene=orbital-crystal-astronaut&explode=1">晶碎星云宇航员</a></b><br/><code>scifi</code> · <sub>4 层透明 PNG</sub></td>
     <td width="33%"></td>
   </tr>
 </table>
@@ -84,11 +85,11 @@
 
 ## 🚀 本地运行画廊与 DIY 工坊
 
-直接前往官网体验在线 3D 画廊与拖拽 DIY 工坊：**[neonbanana.xyz/nano-banana-3d-layers](https://neonbanana.xyz/nano-banana-3d-layers?lang=zh)**（由 [NeonBanana.xyz](https://neonbanana.xyz) 强力驱动），或在本地 10 秒跑起开发环境：
+直接前往官网体验在线 3D 画廊与拖拽 DIY 工坊：**[neonbanana.xyz/zh-TW/nano-banana-3d-layers](https://neonbanana.xyz/zh-TW/nano-banana-3d-layers)**（由 [NeonBanana.xyz](https://neonbanana.xyz) 强力驱动），或在本地 10 秒跑起开发环境：
 
 ```bash
-git clone https://github.com/NeoXue-ai/awesome-nano-banana-3d.git
-cd awesome-nano-banana-3d
+git clone https://github.com/NeoXue-ai/awesome-neonbanana-3d.git
+cd awesome-neonbanana-3d
 npm install
 npm run dev
 ```

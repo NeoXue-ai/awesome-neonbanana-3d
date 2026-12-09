@@ -122,7 +122,7 @@ ${layerHtml}
     <div class="nb-bar">
       <button class="nb-btn" id="toggleExplode" type="button">Explode Layers</button>
     </div>
-    <p class="nb-meta">${safeTitle} · Crafted with awesome-nano-banana-3d</p>
+    <p class="nb-meta">${safeTitle} · Crafted with awesome-neonbanana-3d</p>
   </div>
   <script>
     (function () {
@@ -217,7 +217,7 @@ export function generatePrSceneJson(scene: Partial<SceneSpec>): string {
     sourceType: 'community-studio',
     prompt:
       scene.prompt ||
-      'Created with Nano Banana 3 native Layer Decomposition and tuned in Awesome Nano Banana 3D DIY Studio.',
+      'Created with Nano Banana 3 native Layer Decomposition and tuned in Awesome NeonBanana 3D DIY Studio.',
     decompositionNotes: scene.decompositionNotes || 'Multi-plane RGBA PNG stack tuned for interactive 3D parallax.',
     layers: (scene.layers || []).map((l, idx) => ({
       file: l.file || `layer-${idx}.png`,
