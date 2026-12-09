@@ -14,7 +14,8 @@ const __dirname = path.dirname(fileURLToPath(import.meta.url));
 const ROOT = path.resolve(__dirname, '..');
 const REPO_SLUG = 'NeoXue-ai/awesome-nano-banana-3d';
 const REPO_URL = `https://github.com/${REPO_SLUG}`;
-const LIVE_URL = 'https://neoxue-ai.github.io/awesome-nano-banana-3d/';
+const SITE_URL = 'https://neonbanana.xyz';
+const LIVE_URL = 'https://neonbanana.xyz/3d';
 
 function loadJson(relPath) {
   return JSON.parse(fs.readFileSync(path.join(ROOT, relPath), 'utf8'));
@@ -99,19 +100,20 @@ function renderReadmeEn(scenes, resources) {
 <p>Curated artworks, prompt blueprints, CLI tooling, and open-source 2.5D/3D engines built around <strong>Google Nano Banana 3</strong> (<code>gemini-nano-banana-3</code> / Neon Banana) native <strong>Layer Decomposition</strong>.</p>
 
 <p>
-  <a href="${LIVE_URL}"><strong>🚀 Live 3D Gallery</strong></a> ·
-  <a href="${LIVE_URL}?studio=1"><strong>🛠️ Open DIY Studio</strong></a> ·
+  <a href="${LIVE_URL}"><strong>🚀 Live 3D Gallery (neonbanana.xyz/3d)</strong></a> ·
+  <a href="${LIVE_URL}?studio=1"><strong>🛠️ DIY 3D Studio</strong></a> ·
+  <a href="${SITE_URL}"><strong>⚡ NeonBanana AI Studio</strong></a> ·
   <a href="README.md"><strong>English</strong></a> ·
   <a href="README.zh-CN.md">简体中文</a> ·
   <a href="CONTRIBUTING.md">Submit Your 3D Scene (PR)</a>
 </p>
 
 <p>
-  <a href="${LIVE_URL}"><img src="https://img.shields.io/badge/Live%20Demo-Interactive%203D%20Gallery-eaff4a?style=flat-square&labelColor=09090b" alt="Live 3D Gallery" /></a>
-  <img src="https://img.shields.io/badge/Model-gemini--nano--banana--3-38bdf8?style=flat-square&labelColor=09090b" alt="Nano Banana 3" />
-  <img src="https://img.shields.io/badge/Curated%203D%20Scenes-${scenes.length}-22c55e?style=flat-square&labelColor=09090b" alt="Scenes count" />
-  <img src="https://img.shields.io/badge/Runtime-%3C25KB%20Zero--WebGL-a855f7?style=flat-square&labelColor=09090b" alt="Lightweight Runtime" />
-  <a href="${REPO_URL}/blob/main/LICENSE"><img src="https://img.shields.io/badge/License-MIT-f4f4f5?style=flat-square&labelColor=09090b" alt="MIT License" /></a>
+  <a href="${LIVE_URL}"><img src="https://img.shields.io/badge/Live%20Demo-neonbanana.xyz%2F3d-e5ff00?style=flat-square&labelColor=050608" alt="Live 3D Gallery on neonbanana.xyz" /></a>
+  <img src="https://img.shields.io/badge/Model-gemini--nano--banana--3-38bdf8?style=flat-square&labelColor=050608" alt="Nano Banana 3" />
+  <img src="https://img.shields.io/badge/Curated%203D%20Scenes-${scenes.length}-22c55e?style=flat-square&labelColor=050608" alt="Scenes count" />
+  <img src="https://img.shields.io/badge/Runtime-%3C25KB%20Zero--WebGL-a855f7?style=flat-square&labelColor=050608" alt="Lightweight Runtime" />
+  <a href="${REPO_URL}/blob/main/LICENSE"><img src="https://img.shields.io/badge/License-MIT-f4f4f5?style=flat-square&labelColor=050608" alt="MIT License" /></a>
 </p>
 
 </div>
@@ -146,7 +148,7 @@ ${buildLayerRecipeList(scenes, 'en')}
 
 ## 🚀 Live 3D Gallery & DIY Studio
 
-Run the interactive museum gallery & drag-and-drop DIY studio locally in 10 seconds (or enable **GitHub Pages** via Actions using the included \`.github/workflows/deploy.yml\`):
+Try the interactive museum gallery & drag-and-drop DIY studio live at **[neonbanana.xyz/3d](${LIVE_URL})** (powered by [NeonBanana.xyz](${SITE_URL})), or run it locally in 10 seconds:
 
 \`\`\`bash
 git clone ${REPO_URL}.git
@@ -219,19 +221,20 @@ function renderReadmeZh(scenes, resources) {
 <p>围绕 <strong>Google Nano Banana 3</strong>（<code>gemini-nano-banana-3</code>，社区常称 Neon Banana）原生<strong>图层分解（Layer Decomposition）</strong>新玩法打造的精选开源画廊、Prompt 配方、拆层 CLI 与轻量 3D 引擎合集。</p>
 
 <p>
-  <a href="${LIVE_URL}?lang=zh"><strong>🚀 在线体验 3D 画廊</strong></a> ·
+  <a href="${LIVE_URL}?lang=zh"><strong>🚀 在线体验 3D 画廊 (neonbanana.xyz/3d)</strong></a> ·
   <a href="${LIVE_URL}?studio=1&lang=zh"><strong>🛠️ 打开 DIY 3D 工坊</strong></a> ·
+  <a href="${SITE_URL}"><strong>⚡ NeonBanana 免费生图站</strong></a> ·
   <a href="README.md">English</a> ·
   <a href="README.zh-CN.md"><strong>简体中文</strong></a> ·
   <a href="CONTRIBUTING.md">提交你的 3D 作品 (PR)</a>
 </p>
 
 <p>
-  <a href="${LIVE_URL}?lang=zh"><img src="https://img.shields.io/badge/在线体验-3D%20交互画廊-eaff4a?style=flat-square&labelColor=09090b" alt="在线体验 3D 画廊" /></a>
-  <img src="https://img.shields.io/badge/Model-gemini--nano--banana--3-38bdf8?style=flat-square&labelColor=09090b" alt="Nano Banana 3" />
-  <img src="https://img.shields.io/badge/精选%203D%20场景-${scenes.length}-22c55e?style=flat-square&labelColor=09090b" alt="场景数量" />
-  <img src="https://img.shields.io/badge/运行时-%3C25KB%20零WebGL依赖-a855f7?style=flat-square&labelColor=09090b" alt="极简轻量" />
-  <a href="${REPO_URL}/blob/main/LICENSE"><img src="https://img.shields.io/badge/License-MIT-f4f4f5?style=flat-square&labelColor=09090b" alt="MIT 协议" /></a>
+  <a href="${LIVE_URL}?lang=zh"><img src="https://img.shields.io/badge/在线体验-neonbanana.xyz%2F3d-e5ff00?style=flat-square&labelColor=050608" alt="在线体验 neonbanana.xyz/3d" /></a>
+  <img src="https://img.shields.io/badge/Model-gemini--nano--banana--3-38bdf8?style=flat-square&labelColor=050608" alt="Nano Banana 3" />
+  <img src="https://img.shields.io/badge/精选%203D%20场景-${scenes.length}-22c55e?style=flat-square&labelColor=050608" alt="场景数量" />
+  <img src="https://img.shields.io/badge/运行时-%3C25KB%20零WebGL依赖-a855f7?style=flat-square&labelColor=050608" alt="极简轻量" />
+  <a href="${REPO_URL}/blob/main/LICENSE"><img src="https://img.shields.io/badge/License-MIT-f4f4f5?style=flat-square&labelColor=050608" alt="MIT 协议" /></a>
 </p>
 
 </div>
@@ -266,7 +269,7 @@ ${buildLayerRecipeList(scenes, 'zh')}
 
 ## 🚀 本地运行画廊与 DIY 工坊
 
-只需 10 秒即可在本地跑起完整交互画廊，仓库同时内置 \`.github/workflows/deploy.yml\`，在 GitHub 仓库开启 Pages 即可自动上线：
+直接前往官网体验在线 3D 画廊与拖拽 DIY 工坊：**[neonbanana.xyz/3d](${LIVE_URL}?lang=zh)**（由 [NeonBanana.xyz](${SITE_URL}) 强力驱动），或在本地 10 秒跑起开发环境：
 
 \`\`\`bash
 git clone ${REPO_URL}.git

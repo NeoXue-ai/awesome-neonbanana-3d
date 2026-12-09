@@ -6,25 +6,26 @@
 <p>Curated artworks, prompt blueprints, CLI tooling, and open-source 2.5D/3D engines built around <strong>Google Nano Banana 3</strong> (<code>gemini-nano-banana-3</code> / Neon Banana) native <strong>Layer Decomposition</strong>.</p>
 
 <p>
-  <a href="https://neoxue-ai.github.io/awesome-nano-banana-3d/"><strong>🚀 Live 3D Gallery</strong></a> ·
-  <a href="https://neoxue-ai.github.io/awesome-nano-banana-3d/?studio=1"><strong>🛠️ Open DIY Studio</strong></a> ·
+  <a href="https://neonbanana.xyz/3d"><strong>🚀 Live 3D Gallery (neonbanana.xyz/3d)</strong></a> ·
+  <a href="https://neonbanana.xyz/3d?studio=1"><strong>🛠️ DIY 3D Studio</strong></a> ·
+  <a href="https://neonbanana.xyz"><strong>⚡ NeonBanana AI Studio</strong></a> ·
   <a href="README.md"><strong>English</strong></a> ·
   <a href="README.zh-CN.md">简体中文</a> ·
   <a href="CONTRIBUTING.md">Submit Your 3D Scene (PR)</a>
 </p>
 
 <p>
-  <a href="https://neoxue-ai.github.io/awesome-nano-banana-3d/"><img src="https://img.shields.io/badge/Live%20Demo-Interactive%203D%20Gallery-eaff4a?style=flat-square&labelColor=09090b" alt="Live 3D Gallery" /></a>
-  <img src="https://img.shields.io/badge/Model-gemini--nano--banana--3-38bdf8?style=flat-square&labelColor=09090b" alt="Nano Banana 3" />
-  <img src="https://img.shields.io/badge/Curated%203D%20Scenes-5-22c55e?style=flat-square&labelColor=09090b" alt="Scenes count" />
-  <img src="https://img.shields.io/badge/Runtime-%3C25KB%20Zero--WebGL-a855f7?style=flat-square&labelColor=09090b" alt="Lightweight Runtime" />
-  <a href="https://github.com/NeoXue-ai/awesome-nano-banana-3d/blob/main/LICENSE"><img src="https://img.shields.io/badge/License-MIT-f4f4f5?style=flat-square&labelColor=09090b" alt="MIT License" /></a>
+  <a href="https://neonbanana.xyz/3d"><img src="https://img.shields.io/badge/Live%20Demo-neonbanana.xyz%2F3d-e5ff00?style=flat-square&labelColor=050608" alt="Live 3D Gallery on neonbanana.xyz" /></a>
+  <img src="https://img.shields.io/badge/Model-gemini--nano--banana--3-38bdf8?style=flat-square&labelColor=050608" alt="Nano Banana 3" />
+  <img src="https://img.shields.io/badge/Curated%203D%20Scenes-5-22c55e?style=flat-square&labelColor=050608" alt="Scenes count" />
+  <img src="https://img.shields.io/badge/Runtime-%3C25KB%20Zero--WebGL-a855f7?style=flat-square&labelColor=050608" alt="Lightweight Runtime" />
+  <a href="https://github.com/NeoXue-ai/awesome-nano-banana-3d/blob/main/LICENSE"><img src="https://img.shields.io/badge/License-MIT-f4f4f5?style=flat-square&labelColor=050608" alt="MIT License" /></a>
 </p>
 
 </div>
 
 <p align="center">
-  <a href="https://neoxue-ai.github.io/awesome-nano-banana-3d/?explode=1">
+  <a href="https://neonbanana.xyz/3d?explode=1">
     <img src="assets/hero-demo.gif" alt="Awesome Nano Banana 3D — Interactive Multi-Layer 3D Tilt & Exploded View Demo" width="780" />
   </a>
 </p>
@@ -49,13 +50,13 @@ Stack those transparent slices along the Z-axis and any static AI image becomes 
 
 <table>
   <tr>
-    <td align="center" width="33%"><a href="https://neoxue-ai.github.io/awesome-nano-banana-3d/?scene=alpine-paper-diorama&explode=1"><img src="scenes/alpine-paper-diorama/preview.png" alt="Alpine Paper Shadowbox" width="240" /></a><br/><b><a href="https://neoxue-ai.github.io/awesome-nano-banana-3d/?scene=alpine-paper-diorama&explode=1">Alpine Paper Shadowbox</a></b><br/><code>papercut</code> · <sub>5 RGBA layers</sub></td>
-    <td align="center" width="33%"><a href="https://neoxue-ai.github.io/awesome-nano-banana-3d/?scene=deep-sea-observatory&explode=1"><img src="scenes/deep-sea-observatory/preview.png" alt="Deep Sea Observatory" width="240" /></a><br/><b><a href="https://neoxue-ai.github.io/awesome-nano-banana-3d/?scene=deep-sea-observatory&explode=1">Deep Sea Observatory</a></b><br/><code>scifi</code> · <sub>5 RGBA layers</sub></td>
-    <td align="center" width="33%"><a href="https://neoxue-ai.github.io/awesome-nano-banana-3d/?scene=floating-torii-island&explode=1"><img src="scenes/floating-torii-island/preview.png" alt="Floating Torii Island" width="240" /></a><br/><b><a href="https://neoxue-ai.github.io/awesome-nano-banana-3d/?scene=floating-torii-island&explode=1">Floating Torii Island</a></b><br/><code>diorama</code> · <sub>5 RGBA layers</sub></td>
+    <td align="center" width="33%"><a href="https://neonbanana.xyz/3d?scene=alpine-paper-diorama&explode=1"><img src="scenes/alpine-paper-diorama/preview.png" alt="Alpine Paper Shadowbox" width="240" /></a><br/><b><a href="https://neonbanana.xyz/3d?scene=alpine-paper-diorama&explode=1">Alpine Paper Shadowbox</a></b><br/><code>papercut</code> · <sub>5 RGBA layers</sub></td>
+    <td align="center" width="33%"><a href="https://neonbanana.xyz/3d?scene=deep-sea-observatory&explode=1"><img src="scenes/deep-sea-observatory/preview.png" alt="Deep Sea Observatory" width="240" /></a><br/><b><a href="https://neonbanana.xyz/3d?scene=deep-sea-observatory&explode=1">Deep Sea Observatory</a></b><br/><code>scifi</code> · <sub>5 RGBA layers</sub></td>
+    <td align="center" width="33%"><a href="https://neonbanana.xyz/3d?scene=floating-torii-island&explode=1"><img src="scenes/floating-torii-island/preview.png" alt="Floating Torii Island" width="240" /></a><br/><b><a href="https://neonbanana.xyz/3d?scene=floating-torii-island&explode=1">Floating Torii Island</a></b><br/><code>diorama</code> · <sub>5 RGBA layers</sub></td>
   </tr>
   <tr>
-    <td align="center" width="33%"><a href="https://neoxue-ai.github.io/awesome-nano-banana-3d/?scene=neon-tokyo-alley&explode=1"><img src="scenes/neon-tokyo-alley/preview.png" alt="Neon Tokyo Rain Alley" width="240" /></a><br/><b><a href="https://neoxue-ai.github.io/awesome-nano-banana-3d/?scene=neon-tokyo-alley&explode=1">Neon Tokyo Rain Alley</a></b><br/><code>cyberpunk</code> · <sub>5 RGBA layers</sub></td>
-    <td align="center" width="33%"><a href="https://neoxue-ai.github.io/awesome-nano-banana-3d/?scene=swiss-vinyl-editorial&explode=1"><img src="scenes/swiss-vinyl-editorial/preview.png" alt="Swiss Vinyl Edition 03" width="240" /></a><br/><b><a href="https://neoxue-ai.github.io/awesome-nano-banana-3d/?scene=swiss-vinyl-editorial&explode=1">Swiss Vinyl Edition 03</a></b><br/><code>editorial</code> · <sub>5 RGBA layers</sub></td>
+    <td align="center" width="33%"><a href="https://neonbanana.xyz/3d?scene=neon-tokyo-alley&explode=1"><img src="scenes/neon-tokyo-alley/preview.png" alt="Neon Tokyo Rain Alley" width="240" /></a><br/><b><a href="https://neonbanana.xyz/3d?scene=neon-tokyo-alley&explode=1">Neon Tokyo Rain Alley</a></b><br/><code>cyberpunk</code> · <sub>5 RGBA layers</sub></td>
+    <td align="center" width="33%"><a href="https://neonbanana.xyz/3d?scene=swiss-vinyl-editorial&explode=1"><img src="scenes/swiss-vinyl-editorial/preview.png" alt="Swiss Vinyl Edition 03" width="240" /></a><br/><b><a href="https://neonbanana.xyz/3d?scene=swiss-vinyl-editorial&explode=1">Swiss Vinyl Edition 03</a></b><br/><code>editorial</code> · <sub>5 RGBA layers</sub></td>
     <td width="33%"></td>
   </tr>
 </table>
@@ -77,7 +78,7 @@ Stack those transparent slices along the Z-axis and any static AI image becomes 
 
 ## 🚀 Live 3D Gallery & DIY Studio
 
-Run the interactive museum gallery & drag-and-drop DIY studio locally in 10 seconds (or enable **GitHub Pages** via Actions using the included `.github/workflows/deploy.yml`):
+Try the interactive museum gallery & drag-and-drop DIY studio live at **[neonbanana.xyz/3d](https://neonbanana.xyz/3d)** (powered by [NeonBanana.xyz](https://neonbanana.xyz)), or run it locally in 10 seconds:
 
 ```bash
 git clone https://github.com/NeoXue-ai/awesome-nano-banana-3d.git
