@@ -33,22 +33,6 @@ export async function loadGalleryData(): Promise<{
     })),
   }));
 
-  // Order real Nano Banana 3 flagship film masterpieces first
-  const priority = [
-    'kyoto-lantern-bridge',
-    'cyber-shibuya-samurai',
-    'orbital-crystal-astronaut',
-    'jade-dragon-sanctuary',
-    'midnight-sakura-ramen-cat',
-  ];
-  scenes.sort((a, b) => {
-    const ia = priority.indexOf(a.id);
-    const ib = priority.indexOf(b.id);
-    if (ia === -1 && ib === -1) return a.id.localeCompare(b.id);
-    if (ia === -1) return 1;
-    if (ib === -1) return -1;
-    return ia - ib;
-  });
-
+  // Preserve the curated flagship order from data/scenes-manifest.json
   return { scenes, resources };
 }

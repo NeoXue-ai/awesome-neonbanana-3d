@@ -87,25 +87,32 @@
   ],
   "promptRecipes": [
     {
-      "id": "clean-5-plane-diorama",
-      "title": "5-Plane Layered Diorama Blueprint",
-      "titleZh": "5 层清晰景深立体场景模板",
-      "badge": "Best for Exploded View",
-      "prompt": "Create a dramatic 4:5 vertical scene designed explicitly for 5-layer depth separation: (Layer 0) expansive atmospheric sky & distant horizon mist with zero foreground clutter, (Layer 1) silhouetted far architecture or mountain ridge, (Layer 2) luminous midground focal landscape, (Layer 3) razor-sharp hero subject centered with clean outer silhouette and rim lighting, (Layer 4) floating foreground framing elements, bokeh particles, or drifting petals at the edges. Cinema lighting, cohesive color grade, crisp object boundaries."
+      "id": "clean-4-plane-anime",
+      "title": "4-Plane Anime Cinema Parallax (Kyoto / Ghibli)",
+      "titleZh": "4 层电影级日漫视差模板（京都 / 吉卜力风）",
+      "badge": "Best for 2.5D Reel",
+      "prompt": "Masterpiece Makoto Shinkai and Studio Ghibli anime film still, vertical 3:4 portrait composition with strong 4-plane depth separation: (L3 Foreground) young girl in a crimson kimono seen from three-quarter back with crisp outer silhouette; (L2 Near Frame) weathered wooden bridge railing spanning diagonally across the lower foreground; (L1 Midground) glowing riverside bathhouses and warm floating river lanterns; (L0 Backdrop) misty forested mountains under a starry Milky Way sky filled with golden sky lanterns."
+    },
+    {
+      "id": "luxury-product-float",
+      "title": "Luxury Commercial Floating Product (Watch / Sneaker / Perfume)",
+      "titleZh": "高奢商业悬浮产品 3D 模板（腕表 / 潮鞋 / 香水）",
+      "badge": "High-Conversion Commercial",
+      "prompt": "Ultra-luxury commercial photography, vertical 3:4 portrait engineered for 4-layer 3D depth separation: (L3 Foreground) floating exploded golden tourbillon gear ring and sapphire crystal bezel closest to the lens; (L2 Hero) matte-black titanium skeleton wristwatch suspended at a dramatic 3/4 angle with champagne rim lighting; (L1 Midground) chiseled black obsidian pedestal with levitating water droplets; (L0 Backdrop) moody charcoal studio gradient with warm champagne volumetric light beams."
+    },
+    {
+      "id": "dunhuang-guofeng-silk",
+      "title": "Neo-Chinese Dunhuang Silk & Gold-Leaf",
+      "titleZh": "新中式敦煌飞天金箔 4 层立体模板",
+      "badge": "Viral Editorial",
+      "prompt": "Museum-grade Neo-Chinese Dunhuang mineral-pigment and antique gold-leaf painting, vertical 3:4 composition with transcendent 4-plane depth separation: (L3) ethereal flying apsara dancer playing a gilded pipa lute with sweeping turquoise-and-vermilion silk ribbons; (L2) carved crimson-and-gold Tang wooden pagoda eaves and drifting golden lotus petals framing the lower corners; (L1) sunlit Mogao sandstone cliff grottoes and swirling mineral clouds; (L0) opulent lapis-lazuli and gold-leaf crescent moon twilight sky."
     },
     {
       "id": "shadowbox-papercut",
-      "title": "Physical Shadowbox Paper-Cut",
-      "titleZh": "实体光影剪纸立体灯箱",
+      "title": "Physical Backlit Paper-Cut Shadowbox",
+      "titleZh": "实体透光剪纸立体灯箱",
       "badge": "Zero Matting Halo",
-      "prompt": "Luxury museum backlit paper-cut shadowbox diorama in 5 distinct depth planes, fine matte cotton cardstock texture, each plane clearly separated in Z-depth from glowing aurora backplate through layered mountain silhouettes, pine canopy, warm backlit cabin centerpiece, to a dark silhouetted foreground frame. Crisp die-cut edges ideal for clean RGBA layer decomposition."
-    },
-    {
-      "id": "editorial-floating-poster",
-      "title": "Neo-Swiss Floating Typography Poster",
-      "titleZh": "新瑞士立体悬浮海报",
-      "badge": "Editable Text + Layers",
-      "prompt": "High-fashion Swiss editorial exhibition poster structured in 5 independent visual planes: subtle archival paper backdrop with diagonal spotlight, bold geometric color arc, floating glossy hero object with soft cast separation, razor-sharp oversized grotesque headline typography, and foreground translucent optical glass prism flare. Clean spatial separation for interactive 3D card parallax."
+      "prompt": "Museum-grade physical backlit paper-cut shadowbox diorama in 4 crisp tactile depth planes, fine matte cotton cardstock texture: (L3) dark navy pine-branch frame and leaping white die-cut stag; (L2) warm cream cardstock Nordic cabin with glowing amber windows on a snowy ridge; (L1) tiered frost-blue and indigo paper mountain peaks; (L0) luminous emerald-and-violet aurora borealis glowing across a starry midnight-blue paper sky."
     }
   ]
 }
